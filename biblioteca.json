@@ -1,0 +1,5244 @@
+{
+  "descricao": "Cadastro permanente de todos os mods que ja passaram pelo servidor PJ.",
+  "total": 122,
+  "mods": [
+    {
+      "nome": "accelerated-decay-neoforge-26.1.2.4.jar",
+      "ids": [
+        "accelerateddecay"
+      ],
+      "versao": "26.1.2.4",
+      "nome_exibicao": "Accelerated Decay",
+      "sha256": "581ec979c1f0665241de5a4611f9111c61b41d90141415b9bcae6363bd23a356",
+      "tamanho": 10544,
+      "classificacao": "ambos",
+      "motivo_classificacao": "Modrinth: cliente required, servidor required",
+      "url": "https://cdn.modrinth.com/data/laX5CckD/versions/BSBkvx2x/accelerated-decay-neoforge-26.1.2.4.jar",
+      "origem_url": "modrinth",
+      "deps": [
+        {
+          "de": "accelerateddecay",
+          "modId": "neoforge",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1.2.22-beta,27.0)"
+        },
+        {
+          "de": "accelerateddecay",
+          "modId": "minecraft",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1,27.0)"
+        }
+      ],
+      "primeira_vez": "2026-11-29T20:14:59-03:00",
+      "projeto_modrinth": "accelerated-decay"
+    },
+    {
+      "nome": "AchievementOptimizer-neoforge-26.1.2-2.1.2.jar",
+      "ids": [
+        "achiopt"
+      ],
+      "versao": "2.1.2",
+      "nome_exibicao": "AchievementOptimizer",
+      "sha256": "dcab53515bd4a6ee06e1e1e8c1e287dd7323d0ffc359639ac3b57d729018404b",
+      "tamanho": 15595,
+      "classificacao": "ambos",
+      "motivo_classificacao": "Modrinth: cliente optional, servidor required",
+      "url": "https://cdn.modrinth.com/data/SvXrP8rT/versions/hK5jDfqJ/AchievementOptimizer-neoforge-26.1.2-2.1.2.jar",
+      "origem_url": "modrinth",
+      "deps": [
+        {
+          "de": "achiopt",
+          "modId": "neoforge",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26,)"
+        },
+        {
+          "de": "achiopt",
+          "modId": "minecraft",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1.2,)"
+        },
+        {
+          "de": "achiopt",
+          "modId": "architectury",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[20.0.5,)"
+        }
+      ],
+      "primeira_vez": "2026-11-29T20:14:58-03:00",
+      "projeto_modrinth": "achievements-optimizer"
+    },
+    {
+      "nome": "AI-Improvements-26.1.1-0.5.4.jar",
+      "ids": [
+        "aiimprovements"
+      ],
+      "versao": "0.5.4",
+      "nome_exibicao": "AI-Improvements",
+      "sha256": "4d7ab708ec4f99092e5ec83b21c4e038f04f94644211d61b9576bcb726ddbf4e",
+      "tamanho": 28684,
+      "classificacao": "servidor",
+      "motivo_classificacao": "Modrinth: nao suportado no cliente",
+      "url": "https://cdn.modrinth.com/data/DSVgwcji/versions/2N8rYJgE/AI-Improvements-26.1.1-0.5.4.jar",
+      "origem_url": "modrinth",
+      "deps": [
+        {
+          "de": "aiimprovements",
+          "modId": "neoforge",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26,)"
+        },
+        {
+          "de": "aiimprovements",
+          "modId": "minecraft",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26,)"
+        }
+      ],
+      "primeira_vez": "2026-11-29T20:14:58-03:00",
+      "projeto_modrinth": "ai-improvements"
+    },
+    {
+      "nome": "almanac-neoforge-26.1.2-1.26.11.1.jar",
+      "ids": [
+        "almanac"
+      ],
+      "versao": "1.26.11.1",
+      "nome_exibicao": "Almanac",
+      "sha256": "bce2e67704a8c700710ffbf5bb08842ae4bdf630fce8cd3cb01a032fa0507c54",
+      "tamanho": 424432,
+      "classificacao": "servidor",
+      "motivo_classificacao": "Modrinth: nao suportado no cliente",
+      "url": "https://cdn.modrinth.com/data/Gi02250Z/versions/IH3uTpgm/almanac-neoforge-26.1.2-1.26.11.1.jar",
+      "origem_url": "modrinth",
+      "deps": [
+        {
+          "de": "almanac",
+          "modId": "neoforge",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1.2.117,)"
+        },
+        {
+          "de": "almanac",
+          "modId": "dungeonconfig",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[1.26.11.1,)"
+        },
+        {
+          "de": "almanac",
+          "modId": "minecraft",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1.2,26.2)"
+        }
+      ],
+      "embutidos": [
+        {
+          "arquivo": "DungeonConfig-26.1.x-neoforge-1.26.11.1.jar",
+          "ids": [
+            "dungeonconfig"
+          ],
+          "versao": "1.26.11.1",
+          "deps": [
+            {
+              "de": "dungeonconfig",
+              "modId": "neoforge",
+              "tipo": "required",
+              "lado": "BOTH",
+              "versao": "[26.1.2,)"
+            },
+            {
+              "de": "dungeonconfig",
+              "modId": "minecraft",
+              "tipo": "required",
+              "lado": "BOTH",
+              "versao": "[26.1.2,26.2)"
+            }
+          ]
+        }
+      ],
+      "primeira_vez": "2026-11-29T20:14:59-03:00",
+      "projeto_modrinth": "almanac"
+    },
+    {
+      "nome": "alternate_current-mc26.1-1.9.0.jar",
+      "ids": [
+        "alternate_current"
+      ],
+      "versao": "1.9.0",
+      "nome_exibicao": "Alternate Current",
+      "sha256": "08babfd7a3cc750a9ede287925b13f0ffebfdc9ad10ab79bd29deac3f888042c",
+      "tamanho": 51729,
+      "classificacao": "servidor",
+      "motivo_classificacao": "Modrinth: nao suportado no cliente",
+      "url": "https://cdn.modrinth.com/data/r0v8vy1s/versions/ZyKpKsQZ/alternate_current-mc26.1-1.9.0.jar",
+      "origem_url": "modrinth",
+      "deps": [
+        {
+          "de": "alternate_current",
+          "modId": "neoforge",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1.0.19-beta,)"
+        },
+        {
+          "de": "alternate_current",
+          "modId": "minecraft",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1,)"
+        }
+      ],
+      "primeira_vez": "2026-11-29T20:14:59-03:00",
+      "projeto_modrinth": "alternate-current"
+    },
+    {
+      "nome": "ancient_remnants-neoforge-26.1-1.3.1.jar",
+      "ids": [
+        "ancient_remnants"
+      ],
+      "versao": "1.3.1",
+      "nome_exibicao": "Ancient Remnants",
+      "sha256": "2f169e57597e4c9c701fb59e79f3e7ad38636abc949c9038540506094e7adae2",
+      "tamanho": 12690874,
+      "classificacao": "ambos",
+      "motivo_classificacao": "Modrinth: cliente required, servidor required",
+      "url": "https://raw.githubusercontent.com/Guihe/pj-launcher-modpack/main/mods/ancient_remnants-neoforge-26.1-1.3.1.jar",
+      "origem_url": "manifesto anterior",
+      "deps": [
+        {
+          "de": "ancient_remnants",
+          "modId": "minecraft",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1, 26.2)"
+        },
+        {
+          "de": "ancient_remnants",
+          "modId": "neoforge",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1.0.1-beta,)"
+        },
+        {
+          "de": "ancient_remnants",
+          "modId": "fragmentum",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[4.0.5,)"
+        }
+      ],
+      "primeira_vez": "2026-11-29T20:15:00-03:00",
+      "projeto_modrinth": "ancient-remnants"
+    },
+    {
+      "nome": "apexcore-26.1.4.jar",
+      "ids": [
+        "apexcore"
+      ],
+      "versao": "26.1.4",
+      "nome_exibicao": "ApexCore",
+      "sha256": "c7036ed0986d22e90de917cd5a4e87883af6dfb4b30658777f58dd95878cb3d6",
+      "tamanho": 314502,
+      "classificacao": "ambos",
+      "motivo_classificacao": "Modrinth: cliente required, servidor required",
+      "url": "https://raw.githubusercontent.com/Guihe/pj-launcher-modpack/main/mods/apexcore-26.1.4.jar",
+      "origem_url": "manifesto anterior",
+      "deps": [
+        {
+          "de": "apexcore",
+          "modId": "minecraft",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1,26.2)"
+        },
+        {
+          "de": "apexcore",
+          "modId": "neoforge",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1.2.54-alpha,26.2)"
+        }
+      ],
+      "embutidos": [
+        {
+          "arquivo": "registree-26.1.0.jar",
+          "ids": [
+            "registree"
+          ],
+          "versao": "26.1.0",
+          "deps": []
+        }
+      ],
+      "primeira_vez": "2026-11-29T20:15:00-03:00",
+      "projeto_modrinth": "apexcore"
+    },
+    {
+      "nome": "archers-neoforge-3.1.3.002+26.1.2.jar",
+      "ids": [
+        "archers"
+      ],
+      "versao": "3.1.3.002",
+      "nome_exibicao": "Archers (RPG Series)",
+      "sha256": "ec1c9f213a3c9b4725ebfdd471b9ce54e2be448dec4e840e28fa3850c2e0087f",
+      "tamanho": 946783,
+      "classificacao": "ambos",
+      "motivo_classificacao": "Modrinth: cliente required, servidor required",
+      "url": "https://raw.githubusercontent.com/Guihe/pj-launcher-modpack/main/mods/archers-neoforge-3.1.3.002%2B26.1.2.jar",
+      "origem_url": "manifesto anterior",
+      "deps": [
+        {
+          "de": "archers",
+          "modId": "neoforge",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1,)"
+        },
+        {
+          "de": "archers",
+          "modId": "minecraft",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1,)"
+        },
+        {
+          "de": "archers",
+          "modId": "armor_model_api",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[1.1.0,)"
+        },
+        {
+          "de": "archers",
+          "modId": "spell_engine",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[1.10.5,)"
+        },
+        {
+          "de": "archers",
+          "modId": "bundleapi",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[3.0.0,)"
+        },
+        {
+          "de": "archers",
+          "modId": "ranged_weapon_api",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[4.0.0,)"
+        },
+        {
+          "de": "archers",
+          "modId": "curios",
+          "tipo": "optional",
+          "lado": "BOTH",
+          "versao": "[15.0.0,)"
+        }
+      ],
+      "primeira_vez": "2026-11-29T20:15:00-03:00",
+      "projeto_modrinth": "archers"
+    },
+    {
+      "nome": "architectury-neoforge-20.1.17.jar",
+      "ids": [
+        "architectury"
+      ],
+      "versao": "20.1.17",
+      "nome_exibicao": "Architectury",
+      "sha256": "3b425ea322750cb62ca66ff5d090a6ab8381b218dc9fd961bd98cf3a148422ad",
+      "tamanho": 618823,
+      "classificacao": "ambos",
+      "motivo_classificacao": "Modrinth: cliente required, servidor required",
+      "url": "https://raw.githubusercontent.com/Guihe/pj-launcher-modpack/main/mods/architectury-neoforge-20.1.17.jar",
+      "origem_url": "manifesto anterior",
+      "deps": [
+        {
+          "de": "architectury",
+          "modId": "minecraft",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1.2,)"
+        },
+        {
+          "de": "architectury",
+          "modId": "neoforge",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1.2.99,)"
+        }
+      ],
+      "primeira_vez": "2026-11-29T20:15:00-03:00",
+      "projeto_modrinth": "architectury-api"
+    },
+    {
+      "nome": "armor_model_api-neoforge-1.1.2+26.1.2.jar",
+      "ids": [
+        "armor_model_api"
+      ],
+      "versao": "1.1.2",
+      "nome_exibicao": "Armor Model API",
+      "sha256": "09a7ce8f84d393d90821ae9bcb5c796a3587f9127add7a316a03106e19a47cc3",
+      "tamanho": 99540,
+      "classificacao": "ambos",
+      "motivo_classificacao": "Modrinth: cliente required, servidor required",
+      "url": "https://raw.githubusercontent.com/Guihe/pj-launcher-modpack/main/mods/armor_model_api-neoforge-1.1.2%2B26.1.2.jar",
+      "origem_url": "manifesto anterior",
+      "deps": [
+        {
+          "de": "armor_model_api",
+          "modId": "neoforge",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1,)"
+        },
+        {
+          "de": "armor_model_api",
+          "modId": "minecraft",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1,)"
+        }
+      ],
+      "primeira_vez": "2026-11-29T20:15:00-03:00",
+      "projeto_modrinth": "armor-model-api"
+    },
+    {
+      "nome": "artifacts-neoforge-15.1.3.jar",
+      "ids": [
+        "artifacts"
+      ],
+      "versao": "15.1.3",
+      "nome_exibicao": "Artifacts",
+      "sha256": "9284f552b722637e6951d7d49723fb96f58c5a93f868d7ac58e9633be5a30209",
+      "tamanho": 1233255,
+      "classificacao": "ambos",
+      "motivo_classificacao": "Modrinth: cliente required, servidor required",
+      "url": "https://raw.githubusercontent.com/Guihe/pj-launcher-modpack/main/mods/artifacts-neoforge-15.1.3.jar",
+      "origem_url": "manifesto anterior",
+      "deps": [
+        {
+          "de": "artifacts",
+          "modId": "neoforge",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1.2.100,)"
+        },
+        {
+          "de": "artifacts",
+          "modId": "minecraft",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1, 26.2)"
+        },
+        {
+          "de": "artifacts",
+          "modId": "curios",
+          "tipo": "optional",
+          "lado": "BOTH",
+          "versao": "*"
+        },
+        {
+          "de": "artifacts",
+          "modId": "accessories",
+          "tipo": "optional",
+          "lado": "BOTH",
+          "versao": "*"
+        },
+        {
+          "de": "artifacts",
+          "modId": "trinkets_updated",
+          "tipo": "optional",
+          "lado": "BOTH",
+          "versao": "*"
+        },
+        {
+          "de": "artifacts",
+          "modId": "cloth_config",
+          "tipo": "optional",
+          "lado": "CLIENT",
+          "versao": "*"
+        }
+      ],
+      "embutidos": [
+        {
+          "arquivo": "expandability-neoforge-14.0.2.jar",
+          "ids": [
+            "expandability"
+          ],
+          "versao": "14.0.2",
+          "deps": [
+            {
+              "de": "expandability",
+              "modId": "neoforge",
+              "tipo": "required",
+              "lado": "BOTH",
+              "versao": "[26.1.2.100,)"
+            },
+            {
+              "de": "expandability",
+              "modId": "minecraft",
+              "tipo": "required",
+              "lado": "BOTH",
+              "versao": "[26.1,26.2)"
+            }
+          ]
+        }
+      ],
+      "primeira_vez": "2026-11-29T20:15:00-03:00",
+      "projeto_modrinth": "artifacts"
+    },
+    {
+      "nome": "astras-trim-bonuses-1.2.1.jar",
+      "ids": [
+        "mr_astras_trimbonuses"
+      ],
+      "versao": "1.2.1",
+      "nome_exibicao": "Astra's Trim Bonuses",
+      "sha256": "fa46d7a8076ef20b24bfa676a844b741994dbec04aec1d3311baa64ec9735295",
+      "tamanho": 106546,
+      "classificacao": "ambos",
+      "motivo_classificacao": "Modrinth: cliente optional, servidor required",
+      "url": "https://cdn.modrinth.com/data/ERDKt6fD/versions/L0yCrdi3/astras-trim-bonuses-1.2.1.jar",
+      "origem_url": "modrinth",
+      "primeira_vez": "2026-11-29T20:15:00-03:00",
+      "projeto_modrinth": "astras-trim-bonuses"
+    },
+    {
+      "nome": "async-neoforge-0.2.5+alpha-26.1.2.jar",
+      "ids": [
+        "async"
+      ],
+      "versao": "0.2.5+alpha-26.1.2",
+      "nome_exibicao": "Async",
+      "sha256": "5ebde39f962999ffd5a268552cd64eeb324415e9dbac953c78797829d1583b1b",
+      "tamanho": 382394,
+      "classificacao": "servidor",
+      "motivo_classificacao": "Modrinth: nao suportado no cliente",
+      "url": "https://cdn.modrinth.com/data/vEC2jm6I/versions/x1IwuaAF/async-neoforge-0.2.5%2Balpha-26.1.2.jar",
+      "origem_url": "modrinth",
+      "deps": [
+        {
+          "de": "async",
+          "modId": "minecraft",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1.2]"
+        },
+        {
+          "de": "async",
+          "modId": "moonrise",
+          "tipo": "incompatible",
+          "lado": "BOTH",
+          "versao": ""
+        },
+        {
+          "de": "async",
+          "modId": "openpartiesandclaims",
+          "tipo": "incompatible",
+          "lado": "BOTH",
+          "versao": ""
+        },
+        {
+          "de": "async",
+          "modId": "acceleratedrecoiling",
+          "tipo": "incompatible",
+          "lado": "BOTH",
+          "versao": ""
+        }
+      ],
+      "embutidos": [
+        {
+          "arquivo": "mixinsquared-neoforge-0.3.7-beta.1.jar",
+          "ids": [],
+          "versao": "",
+          "deps": []
+        },
+        {
+          "arquivo": "MixinSquared-0.3.7-beta.1.jar",
+          "ids": [],
+          "versao": "",
+          "deps": []
+        },
+        {
+          "arquivo": "io.github.axalotldev.async-api-1.0.7.jar",
+          "ids": [],
+          "versao": "",
+          "deps": []
+        }
+      ],
+      "primeira_vez": "2026-11-29T20:15:00-03:00",
+      "projeto_modrinth": "async"
+    },
+    {
+      "nome": "athena-4.7.3.jar",
+      "ids": [
+        "athena"
+      ],
+      "versao": "4.7.3",
+      "nome_exibicao": "Athena",
+      "sha256": "e0cf1eb366d8ada36c3f03cddae01be2b11b90a6684849e829b89c0ffac15888",
+      "tamanho": 105020,
+      "classificacao": "cliente",
+      "motivo_classificacao": "Modrinth: so cliente",
+      "url": "https://raw.githubusercontent.com/Guihe/pj-launcher-modpack/main/mods/athena-4.7.3.jar",
+      "origem_url": "manifesto anterior",
+      "deps": [
+        {
+          "de": "athena",
+          "modId": "neoforge",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[21.3.0-beta,)"
+        },
+        {
+          "de": "athena",
+          "modId": "minecraft",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[1.21.3,)"
+        }
+      ],
+      "primeira_vez": "2026-11-29T20:15:00-03:00",
+      "projeto_modrinth": "athena-ctm"
+    },
+    {
+      "nome": "ATi Structures Vanilla V1.4.7.jar",
+      "ids": [
+        "mr_ati_structuresvanillaedition"
+      ],
+      "versao": "1.4.5",
+      "nome_exibicao": "ATi Structures - Vanilla Edition",
+      "sha256": "e7de7e898d3d107b7ac204b327fd9fcabd4acd3ef7a4c86e9dace3c4b6c3d3cc",
+      "tamanho": 8264794,
+      "classificacao": "ambos",
+      "motivo_classificacao": "Modrinth: cliente optional, servidor required",
+      "url": "https://raw.githubusercontent.com/Guihe/pj-launcher-modpack/main/mods/ATi%20Structures%20Vanilla%20V1.4.7.jar",
+      "origem_url": "manifesto anterior",
+      "primeira_vez": "2026-11-29T20:14:58-03:00",
+      "projeto_modrinth": "ati-structures-vanilla-edition"
+    },
+    {
+      "nome": "baguettelib-26.1.2-NeoForge-2.0.7.jar",
+      "ids": [
+        "baguettelib"
+      ],
+      "versao": "2.0.7",
+      "nome_exibicao": "BaguetteLib",
+      "sha256": "a7430f74b6d36ab6ce92a52e726f9d1c821f6e1dec9893021675258d6ec28e36",
+      "tamanho": 111750,
+      "classificacao": "servidor",
+      "motivo_classificacao": "Modrinth: nao suportado no cliente",
+      "url": "https://cdn.modrinth.com/data/OfKzpbRU/versions/cbReuxq7/baguettelib-26.1.2-NeoForge-2.0.7.jar",
+      "origem_url": "modrinth",
+      "deps": [
+        {
+          "de": "baguettelib",
+          "modId": "neoforge",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1.2.10-beta,)"
+        },
+        {
+          "de": "baguettelib",
+          "modId": "minecraft",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1.2,)"
+        }
+      ],
+      "primeira_vez": "2026-11-29T20:15:00-03:00",
+      "projeto_modrinth": "baguettelib"
+    },
+    {
+      "nome": "balm-neoforge-26.1.2-26.1.2.15.jar",
+      "ids": [
+        "balm"
+      ],
+      "versao": "26.1.2.15",
+      "nome_exibicao": "Balm",
+      "sha256": "0dbe6d1714ea60558e8ab978205b8b69b5b3cd0004eb455bcff8831234259d6e",
+      "tamanho": 1072715,
+      "classificacao": "ambos",
+      "motivo_classificacao": "Modrinth: cliente optional, servidor optional",
+      "url": "https://raw.githubusercontent.com/Guihe/pj-launcher-modpack/main/mods/balm-neoforge-26.1.2-26.1.2.15.jar",
+      "origem_url": "manifesto anterior",
+      "deps": [
+        {
+          "de": "balm",
+          "modId": "neoforge",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1.2.93,)"
+        },
+        {
+          "de": "balm",
+          "modId": "minecraft",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1-,26.2)"
+        }
+      ],
+      "embutidos": [
+        {
+          "arquivo": "kuma-api-neoforge-26.1.2.2.jar",
+          "ids": [
+            "kuma_api"
+          ],
+          "versao": "26.1.2.2",
+          "deps": [
+            {
+              "de": "kuma_api",
+              "modId": "neoforge",
+              "tipo": "required",
+              "lado": "BOTH",
+              "versao": "[26.1.1.15-beta,)"
+            },
+            {
+              "de": "kuma_api",
+              "modId": "minecraft",
+              "tipo": "required",
+              "lado": "BOTH",
+              "versao": "[26.1-,26.2)"
+            }
+          ]
+        }
+      ],
+      "primeira_vez": "2026-11-29T20:15:00-03:00",
+      "projeto_modrinth": "balm"
+    },
+    {
+      "nome": "better_lib-neoforge-26.1-2.1.3.jar",
+      "ids": [
+        "better_lib"
+      ],
+      "versao": "2.1.3",
+      "nome_exibicao": "Better Lib",
+      "sha256": "d55da87e81aa411d43d5688e1cf9e4123814bde90ec47c3e304aa3c7a2e68559",
+      "tamanho": 2590729,
+      "classificacao": "ambos",
+      "motivo_classificacao": "Modrinth: cliente required, servidor required",
+      "url": "https://raw.githubusercontent.com/Guihe/pj-launcher-modpack/main/mods/better_lib-neoforge-26.1-2.1.3.jar",
+      "origem_url": "manifesto anterior",
+      "deps": [
+        {
+          "de": "better_lib",
+          "modId": "neoforge",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1.0.19-beta,)"
+        },
+        {
+          "de": "better_lib",
+          "modId": "minecraft",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1, 26.3)"
+        }
+      ],
+      "primeira_vez": "2026-11-29T20:15:00-03:00",
+      "projeto_modrinth": "better-library"
+    },
+    {
+      "nome": "bettercombat-neoforge-3.2.2+26.1.2.jar",
+      "ids": [
+        "bettercombat"
+      ],
+      "versao": "3.2.2",
+      "nome_exibicao": "Better Combat",
+      "sha256": "c353d9ce4f5c4ac037317de76770b53f02b59b24d45916550be955de1b23ac64",
+      "tamanho": 1043101,
+      "classificacao": "ambos",
+      "motivo_classificacao": "Modrinth: cliente required, servidor required",
+      "url": "https://raw.githubusercontent.com/Guihe/pj-launcher-modpack/main/mods/bettercombat-neoforge-3.2.2%2B26.1.2.jar",
+      "origem_url": "manifesto anterior",
+      "deps": [
+        {
+          "de": "bettercombat",
+          "modId": "neoforge",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1,)"
+        },
+        {
+          "de": "bettercombat",
+          "modId": "minecraft",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1,)"
+        },
+        {
+          "de": "bettercombat",
+          "modId": "player_animation_library",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[1.2.5,)"
+        },
+        {
+          "de": "bettercombat",
+          "modId": "cloth_config",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1.0,)"
+        }
+      ],
+      "embutidos": [
+        {
+          "arquivo": "tiny-config-4.0.0-neoforge.jar",
+          "ids": [
+            "tiny_config"
+          ],
+          "versao": "4.0.0",
+          "deps": [
+            {
+              "de": "tiny_config",
+              "modId": "neoforge",
+              "tipo": "required",
+              "lado": "BOTH",
+              "versao": "[26.1,)"
+            },
+            {
+              "de": "tiny_config",
+              "modId": "minecraft",
+              "tipo": "required",
+              "lado": "BOTH",
+              "versao": "[26.1,)"
+            }
+          ]
+        }
+      ],
+      "primeira_vez": "2026-11-29T20:15:00-03:00",
+      "projeto_modrinth": "better-combat"
+    },
+    {
+      "nome": "blooming-biosphere-v1.1.14.jar",
+      "ids": [
+        "mr_blooming_biosphere"
+      ],
+      "versao": "1.1.14",
+      "nome_exibicao": "Blooming Biosphere",
+      "sha256": "ea9d39035e8f86bc78e81bf00797339017ccb3fdfa74972ac2c2234c065d21bf",
+      "tamanho": 607710,
+      "classificacao": "ambos",
+      "motivo_classificacao": "Modrinth: cliente optional, servidor required",
+      "url": "https://cdn.modrinth.com/data/Ds9FyUc7/versions/ZdjVZvLW/blooming-biosphere-v1.1.14.jar",
+      "origem_url": "modrinth",
+      "primeira_vez": "2026-11-29T20:15:00-03:00",
+      "projeto_modrinth": "blooming-biosphere"
+    },
+    {
+      "nome": "bundle-api-neoforge-3.0.0+26.1.2.jar",
+      "ids": [
+        "bundleapi"
+      ],
+      "versao": "3.0.0",
+      "nome_exibicao": "BundleAPI",
+      "sha256": "be1931a448203d22c13c9685b851b1c6c9121b63e072bc9999e72dec94b8fe27",
+      "tamanho": 110075,
+      "classificacao": "ambos",
+      "motivo_classificacao": "Modrinth: cliente required, servidor required",
+      "url": "https://raw.githubusercontent.com/Guihe/pj-launcher-modpack/main/mods/bundle-api-neoforge-3.0.0%2B26.1.2.jar",
+      "origem_url": "manifesto anterior",
+      "deps": [
+        {
+          "de": "bundleapi",
+          "modId": "neoforge",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1,)"
+        },
+        {
+          "de": "bundleapi",
+          "modId": "minecraft",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1,)"
+        }
+      ],
+      "primeira_vez": "2026-11-29T20:15:00-03:00",
+      "projeto_modrinth": "bundle-api"
+    },
+    {
+      "nome": "c2me-neoforge-mc26.1.2-0.4.0-alpha.0.102.jar",
+      "ids": [
+        "c2me"
+      ],
+      "versao": "0.4.0-alpha.0.102+26.1.2",
+      "nome_exibicao": "Concurrent Chunk Management Engine",
+      "sha256": "8de64e5175b0f526fd31a33f4561ac03e64300d9e92cc0ba84c9f0d65c6b55d6",
+      "tamanho": 3727179,
+      "classificacao": "ambos",
+      "motivo_classificacao": "Modrinth: cliente optional, servidor required",
+      "url": "https://cdn.modrinth.com/data/COlSi5iR/versions/U68CNTHF/c2me-neoforge-mc26.1.2-0.4.0-alpha.0.102.jar",
+      "origem_url": "modrinth",
+      "deps": [
+        {
+          "de": "c2me",
+          "modId": "minecraft",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[1.21.6-rc1,)"
+        },
+        {
+          "de": "c2me",
+          "modId": "dynview",
+          "tipo": "discouraged",
+          "lado": "BOTH",
+          "versao": ""
+        },
+        {
+          "de": "c2me",
+          "modId": "betterchunkloading",
+          "tipo": "discouraged",
+          "lado": "BOTH",
+          "versao": ""
+        }
+      ],
+      "embutidos": [
+        {
+          "arquivo": "c2me-neoforge-fixes-chunkio-threading-issues-mc26.1.2-0.4.0-alpha.0.102.jar",
+          "ids": [
+            "c2me_fixes_chunkio_threading_issues"
+          ],
+          "versao": "0.4.0-alpha.0.102+26.1.2",
+          "deps": [
+            {
+              "de": "c2me_fixes_chunkio_threading_issues",
+              "modId": "minecraft",
+              "tipo": "required",
+              "lado": "BOTH",
+              "versao": "*"
+            },
+            {
+              "de": "c2me_fixes_chunkio_threading_issues",
+              "modId": "c2me_base",
+              "tipo": "required",
+              "lado": "BOTH",
+              "versao": "*"
+            }
+          ]
+        },
+        {
+          "arquivo": "mixinsquared-neoforge-0.3.7-beta.1.jar",
+          "ids": [],
+          "versao": "",
+          "deps": []
+        },
+        {
+          "arquivo": "MixinSquared-0.3.7-beta.1.jar",
+          "ids": [],
+          "versao": "",
+          "deps": []
+        },
+        {
+          "arquivo": "c2me-neoforge-opts-natives-math-mc26.1.2-0.4.0-alpha.0.102.jar",
+          "ids": [
+            "c2me_opts_natives_math"
+          ],
+          "versao": "0.4.0-alpha.0.102+26.1.2",
+          "deps": [
+            {
+              "de": "c2me_opts_natives_math",
+              "modId": "minecraft",
+              "tipo": "required",
+              "lado": "BOTH",
+              "versao": "*"
+            },
+            {
+              "de": "c2me_opts_natives_math",
+              "modId": "c2me_base",
+              "tipo": "required",
+              "lado": "BOTH",
+              "versao": "*"
+            }
+          ]
+        },
+        {
+          "arquivo": "c2me-neoforge-opts-math-mc26.1.2-0.4.0-alpha.0.102.jar",
+          "ids": [
+            "c2me_opts_math"
+          ],
+          "versao": "0.4.0-alpha.0.102+26.1.2",
+          "deps": [
+            {
+              "de": "c2me_opts_math",
+              "modId": "minecraft",
+              "tipo": "required",
+              "lado": "BOTH",
+              "versao": "*"
+            },
+            {
+              "de": "c2me_opts_math",
+              "modId": "c2me_base",
+              "tipo": "required",
+              "lado": "BOTH",
+              "versao": "*"
+            }
+          ]
+        },
+        {
+          "arquivo": "c2me-neoforge-rewrites-chunk-serializer-mc26.1.2-0.4.0-alpha.0.102.jar",
+          "ids": [
+            "c2me_rewrites_chunk_serializer"
+          ],
+          "versao": "0.4.0-alpha.0.102+26.1.2",
+          "deps": [
+            {
+              "de": "c2me_rewrites_chunk_serializer",
+              "modId": "minecraft",
+              "tipo": "required",
+              "lado": "BOTH",
+              "versao": "*"
+            },
+            {
+              "de": "c2me_rewrites_chunk_serializer",
+              "modId": "c2me_base",
+              "tipo": "required",
+              "lado": "BOTH",
+              "versao": "*"
+            }
+          ]
+        },
+        {
+          "arquivo": "c2me-neoforge-opts-scheduling-mc26.1.2-0.4.0-alpha.0.102.jar",
+          "ids": [
+            "c2me_opts_scheduling"
+          ],
+          "versao": "0.4.0-alpha.0.102+26.1.2",
+          "deps": [
+            {
+              "de": "c2me_opts_scheduling",
+              "modId": "minecraft",
+              "tipo": "required",
+              "lado": "BOTH",
+              "versao": "*"
+            },
+            {
+              "de": "c2me_opts_scheduling",
+              "modId": "c2me_base",
+              "tipo": "required",
+              "lado": "BOTH",
+              "versao": "*"
+            }
+          ]
+        },
+        {
+          "arquivo": "asyncutil-0.1.0.jar",
+          "ids": [],
+          "versao": "",
+          "deps": []
+        },
+        {
+          "arquivo": "reactive-streams-1.0.4.jar",
+          "ids": [],
+          "versao": "",
+          "deps": []
+        },
+        {
+          "arquivo": "c2me-neoforge-notickvd-mc26.1.2-0.4.0-alpha.0.102.jar",
+          "ids": [
+            "c2me_notickvd"
+          ],
+          "versao": "0.4.0-alpha.0.102+26.1.2",
+          "deps": [
+            {
+              "de": "c2me_notickvd",
+              "modId": "minecraft",
+              "tipo": "required",
+              "lado": "BOTH",
+              "versao": "*"
+            },
+            {
+              "de": "c2me_notickvd",
+              "modId": "c2me_base",
+              "tipo": "required",
+              "lado": "BOTH",
+              "versao": "*"
+            }
+          ]
+        },
+        {
+          "arquivo": "c2me-neoforge-fixes-general-threading-issues-mc26.1.2-0.4.0-alpha.0.102.jar",
+          "ids": [
+            "c2me_fixes_general_threading_issues"
+          ],
+          "versao": "0.4.0-alpha.0.102+26.1.2",
+          "deps": [
+            {
+              "de": "c2me_fixes_general_threading_issues",
+              "modId": "minecraft",
+              "tipo": "required",
+              "lado": "BOTH",
+              "versao": "*"
+            },
+            {
+              "de": "c2me_fixes_general_threading_issues",
+              "modId": "c2me_base",
+              "tipo": "required",
+              "lado": "BOTH",
+              "versao": "*"
+            }
+          ]
+        },
+        {
+          "arquivo": "exp4j-0.4.8.jar",
+          "ids": [],
+          "versao": "",
+          "deps": []
+        },
+        {
+          "arquivo": "c2me-neoforge-rewrites-chunk-system-mc26.1.2-0.4.0-alpha.0.102.jar",
+          "ids": [
+            "c2me_rewrites_chunk_system"
+          ],
+          "versao": "0.4.0-alpha.0.102+26.1.2",
+          "deps": [
+            {
+              "de": "c2me_rewrites_chunk_system",
+              "modId": "minecraft",
+              "tipo": "required",
+              "lado": "BOTH",
+              "versao": "*"
+            },
+            {
+              "de": "c2me_rewrites_chunk_system",
+              "modId": "c2me_base",
+              "tipo": "required",
+              "lado": "BOTH",
+              "versao": "*"
+            }
+          ]
+        },
+        {
+          "arquivo": "c2me-neoforge-base-mc26.1.2-0.4.0-alpha.0.102-all.jar",
+          "ids": [
+            "c2me_base"
+          ],
+          "versao": "0.4.0-alpha.0.102+26.1.2",
+          "deps": [
+            {
+              "de": "c2me_base",
+              "modId": "minecraft",
+              "tipo": "required",
+              "lado": "BOTH",
+              "versao": "*"
+            }
+          ]
+        },
+        {
+          "arquivo": "c2me-neoforge-server-utils-mc26.1.2-0.4.0-alpha.0.102.jar",
+          "ids": [
+            "c2me_server_utils"
+          ],
+          "versao": "0.4.0-alpha.0.102+26.1.2",
+          "deps": [
+            {
+              "de": "c2me_server_utils",
+              "modId": "minecraft",
+              "tipo": "required",
+              "lado": "BOTH",
+              "versao": "*"
+            },
+            {
+              "de": "c2me_server_utils",
+              "modId": "c2me_base",
+              "tipo": "required",
+              "lado": "BOTH",
+              "versao": "*"
+            }
+          ]
+        },
+        {
+          "arquivo": "jctools-core-4.0.5.jar",
+          "ids": [],
+          "versao": "",
+          "deps": []
+        },
+        {
+          "arquivo": "c2me-neoforge-opts-worldgen-vanilla-mc26.1.2-0.4.0-alpha.0.102.jar",
+          "ids": [
+            "c2me_opts_worldgen_vanilla"
+          ],
+          "versao": "0.4.0-alpha.0.102+26.1.2",
+          "deps": [
+            {
+              "de": "c2me_opts_worldgen_vanilla",
+              "modId": "minecraft",
+              "tipo": "required",
+              "lado": "BOTH",
+              "versao": "*"
+            },
+            {
+              "de": "c2me_opts_worldgen_vanilla",
+              "modId": "c2me_base",
+              "tipo": "required",
+              "lado": "BOTH",
+              "versao": "*"
+            },
+            {
+              "de": "c2me_opts_worldgen_vanilla",
+              "modId": "c2me_opts_worldgen_general",
+              "tipo": "required",
+              "lado": "BOTH",
+              "versao": "*"
+            }
+          ]
+        },
+        {
+          "arquivo": "c2me-neoforge-opts-chunkio-mc26.1.2-0.4.0-alpha.0.102.jar",
+          "ids": [
+            "c2me_opts_chunkio"
+          ],
+          "versao": "0.4.0-alpha.0.102+26.1.2",
+          "deps": [
+            {
+              "de": "c2me_opts_chunkio",
+              "modId": "minecraft",
+              "tipo": "required",
+              "lado": "BOTH",
+              "versao": "*"
+            },
+            {
+              "de": "c2me_opts_chunkio",
+              "modId": "c2me_base",
+              "tipo": "required",
+              "lado": "BOTH",
+              "versao": "*"
+            }
+          ]
+        },
+        {
+          "arquivo": "c2me-neoforge-rewrites-chunkio-mc26.1.2-0.4.0-alpha.0.102.jar",
+          "ids": [
+            "c2me_rewrites_chunkio"
+          ],
+          "versao": "0.4.0-alpha.0.102+26.1.2",
+          "deps": [
+            {
+              "de": "c2me_rewrites_chunkio",
+              "modId": "minecraft",
+              "tipo": "required",
+              "lado": "BOTH",
+              "versao": "*"
+            },
+            {
+              "de": "c2me_rewrites_chunkio",
+              "modId": "c2me_base",
+              "tipo": "required",
+              "lado": "BOTH",
+              "versao": "*"
+            }
+          ]
+        },
+        {
+          "arquivo": "c2me-neoforge-fixes-worldgen-threading-issues-mc26.1.2-0.4.0-alpha.0.102.jar",
+          "ids": [
+            "c2me_fixes_worldgen_threading_issues"
+          ],
+          "versao": "0.4.0-alpha.0.102+26.1.2",
+          "deps": [
+            {
+              "de": "c2me_fixes_worldgen_threading_issues",
+              "modId": "minecraft",
+              "tipo": "required",
+              "lado": "BOTH",
+              "versao": "*"
+            },
+            {
+              "de": "c2me_fixes_worldgen_threading_issues",
+              "modId": "c2me_base",
+              "tipo": "required",
+              "lado": "BOTH",
+              "versao": "*"
+            },
+            {
+              "de": "c2me_fixes_worldgen_threading_issues",
+              "modId": "c2me_fixes_general_threading_issues",
+              "tipo": "required",
+              "lado": "BOTH",
+              "versao": "*"
+            }
+          ]
+        },
+        {
+          "arquivo": "c2me-neoforge-threading-lighting-mc26.1.2-0.4.0-alpha.0.102.jar",
+          "ids": [
+            "c2me_threading_lighting"
+          ],
+          "versao": "0.4.0-alpha.0.102+26.1.2",
+          "deps": [
+            {
+              "de": "c2me_threading_lighting",
+              "modId": "minecraft",
+              "tipo": "required",
+              "lado": "BOTH",
+              "versao": "*"
+            },
+            {
+              "de": "c2me_threading_lighting",
+              "modId": "c2me_base",
+              "tipo": "required",
+              "lado": "BOTH",
+              "versao": "*"
+            }
+          ]
+        },
+        {
+          "arquivo": "caffeine-3.2.1.jar",
+          "ids": [],
+          "versao": "",
+          "deps": []
+        },
+        {
+          "arquivo": "c2me-neoforge-opts-allocs-mc26.1.2-0.4.0-alpha.0.102.jar",
+          "ids": [
+            "c2me_opts_allocs"
+          ],
+          "versao": "0.4.0-alpha.0.102+26.1.2",
+          "deps": [
+            {
+              "de": "c2me_opts_allocs",
+              "modId": "minecraft",
+              "tipo": "required",
+              "lado": "BOTH",
+              "versao": "*"
+            },
+            {
+              "de": "c2me_opts_allocs",
+              "modId": "c2me_base",
+              "tipo": "required",
+              "lado": "BOTH",
+              "versao": "*"
+            }
+          ]
+        },
+        {
+          "arquivo": "rxjava-3.1.12.jar",
+          "ids": [],
+          "versao": "",
+          "deps": []
+        },
+        {
+          "arquivo": "c2me-neoforge-fixes-worldgen-vanilla-bugs-mc26.1.2-0.4.0-alpha.0.102.jar",
+          "ids": [
+            "c2me_fixes_worldgen_vanilla_bugs"
+          ],
+          "versao": "0.4.0-alpha.0.102+26.1.2",
+          "deps": [
+            {
+              "de": "c2me_fixes_worldgen_vanilla_bugs",
+              "modId": "minecraft",
+              "tipo": "required",
+              "lado": "BOTH",
+              "versao": "*"
+            },
+            {
+              "de": "c2me_fixes_worldgen_vanilla_bugs",
+              "modId": "c2me_base",
+              "tipo": "required",
+              "lado": "BOTH",
+              "versao": "*"
+            }
+          ]
+        },
+        {
+          "arquivo": "c2me-neoforge-client-uncapvd-mc26.1.2-0.4.0-alpha.0.102.jar",
+          "ids": [
+            "c2me_client_uncapvd"
+          ],
+          "versao": "0.4.0-alpha.0.102+26.1.2",
+          "deps": [
+            {
+              "de": "c2me_client_uncapvd",
+              "modId": "minecraft",
+              "tipo": "required",
+              "lado": "CLIENT",
+              "versao": "*"
+            },
+            {
+              "de": "c2me_client_uncapvd",
+              "modId": "c2me_base",
+              "tipo": "required",
+              "lado": "CLIENT",
+              "versao": "*"
+            }
+          ]
+        },
+        {
+          "arquivo": "c2me-neoforge-opts-worldgen-general-mc26.1.2-0.4.0-alpha.0.102.jar",
+          "ids": [
+            "c2me_opts_worldgen_general"
+          ],
+          "versao": "0.4.0-alpha.0.102+26.1.2",
+          "deps": [
+            {
+              "de": "c2me_opts_worldgen_general",
+              "modId": "minecraft",
+              "tipo": "required",
+              "lado": "BOTH",
+              "versao": "*"
+            },
+            {
+              "de": "c2me_opts_worldgen_general",
+              "modId": "c2me_base",
+              "tipo": "required",
+              "lado": "BOTH",
+              "versao": "*"
+            }
+          ]
+        },
+        {
+          "arquivo": "c2me-neoforge-opts-dfc-mc26.1.2-0.4.0-alpha.0.102.jar",
+          "ids": [
+            "c2me_opts_dfc"
+          ],
+          "versao": "0.4.0-alpha.0.102+26.1.2",
+          "deps": [
+            {
+              "de": "c2me_opts_dfc",
+              "modId": "minecraft",
+              "tipo": "required",
+              "lado": "BOTH",
+              "versao": "*"
+            },
+            {
+              "de": "c2me_opts_dfc",
+              "modId": "c2me_base",
+              "tipo": "required",
+              "lado": "BOTH",
+              "versao": "*"
+            }
+          ]
+        }
+      ],
+      "primeira_vez": "2026-11-29T20:15:00-03:00",
+      "projeto_modrinth": "c2me-neoforge"
+    },
+    {
+      "nome": "Chipped-5.0.0.jar",
+      "ids": [
+        "chipped"
+      ],
+      "versao": "5.0.0",
+      "nome_exibicao": "Chipped: Legacy",
+      "sha256": "df16b70f86a1a13069f193093d25f38f2aebc55424d3167e8d2a4599131ce096",
+      "tamanho": 13946137,
+      "classificacao": "ambos",
+      "motivo_classificacao": "adiciona texturas/modelos/idiomas (blocos, itens ou entidades)",
+      "url": "https://raw.githubusercontent.com/Guihe/pj-launcher-modpack/main/mods/Chipped-5.0.0.jar",
+      "origem_url": "manifesto anterior",
+      "deps": [
+        {
+          "de": "chipped",
+          "modId": "neoforge",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[21,)"
+        },
+        {
+          "de": "chipped",
+          "modId": "minecraft",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[1.21,)"
+        },
+        {
+          "de": "chipped",
+          "modId": "resourcefullib",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[3.0.0,)"
+        },
+        {
+          "de": "chipped",
+          "modId": "athena",
+          "tipo": "required",
+          "lado": "CLIENT",
+          "versao": "[4.0.0,)"
+        },
+        {
+          "de": "chipped",
+          "modId": "jei",
+          "tipo": "optional",
+          "lado": "CLIENT",
+          "versao": "[19.19.3,)"
+        }
+      ],
+      "primeira_vez": "2026-11-29T20:14:58-03:00"
+    },
+    {
+      "nome": "cloth-config-26.1.154.jar",
+      "ids": [
+        "cloth_config"
+      ],
+      "versao": "26.1.154",
+      "nome_exibicao": "Cloth Config v26.1 API",
+      "sha256": "d9147c8549fedad478bd18e2ddeef172ef290a081f80bd4d242d54e027ecd9d8",
+      "tamanho": 1135993,
+      "classificacao": "ambos",
+      "motivo_classificacao": "Modrinth: cliente optional, servidor optional",
+      "url": "https://raw.githubusercontent.com/Guihe/pj-launcher-modpack/main/mods/cloth-config-26.1.154.jar",
+      "origem_url": "manifesto anterior",
+      "deps": [
+        {
+          "de": "cloth_config",
+          "modId": "neoforge",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1.0-beta,)"
+        }
+      ],
+      "primeira_vez": "2026-11-29T20:15:00-03:00",
+      "projeto_modrinth": "cloth-config"
+    },
+    {
+      "nome": "collective-26.1.2-8.87.jar",
+      "ids": [
+        "collective"
+      ],
+      "versao": "8.87",
+      "nome_exibicao": "Collective",
+      "sha256": "2719a607e61ba13836f7da9fdd0dfd02a7ccc7f65a65eddf7f917c13cffef6af",
+      "tamanho": 1663611,
+      "classificacao": "ambos",
+      "motivo_classificacao": "Modrinth: cliente optional, servidor optional",
+      "url": "https://raw.githubusercontent.com/Guihe/pj-launcher-modpack/main/mods/collective-26.1.2-8.87.jar",
+      "origem_url": "manifesto anterior",
+      "deps": [
+        {
+          "de": "collective",
+          "modId": "minecraft",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1.2]"
+        }
+      ],
+      "primeira_vez": "2026-11-29T20:15:00-03:00",
+      "projeto_modrinth": "collective"
+    },
+    {
+      "nome": "corpse-neoforge-1.1.22+26.1.2.jar",
+      "ids": [
+        "corpse"
+      ],
+      "versao": "1.1.22+26.1.2",
+      "nome_exibicao": "Corpse",
+      "sha256": "83615733e05c229fb23d41bc0e79f6ff273ad0b4846b30f0f1f0470c1cf30fbd",
+      "tamanho": 257903,
+      "classificacao": "ambos",
+      "motivo_classificacao": "Modrinth: cliente required, servidor required",
+      "url": "https://raw.githubusercontent.com/Guihe/pj-launcher-modpack/main/mods/corpse-neoforge-1.1.22%2B26.1.2.jar",
+      "origem_url": "manifesto anterior",
+      "deps": [
+        {
+          "de": "corpse",
+          "modId": "neoforge",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1.0.1-beta,)"
+        },
+        {
+          "de": "corpse",
+          "modId": "minecraft",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1,26.2)"
+        },
+        {
+          "de": "corpse",
+          "modId": "jade",
+          "tipo": "optional",
+          "lado": "BOTH",
+          "versao": "*"
+        }
+      ],
+      "primeira_vez": "2026-11-29T20:15:00-03:00",
+      "projeto_modrinth": "corpse"
+    },
+    {
+      "nome": "corpsecurioscompat-26.1-NeoForge-4.2.1.jar",
+      "ids": [
+        "corpsecurioscompat"
+      ],
+      "versao": "4.2.1",
+      "nome_exibicao": "Corpse Curios Compatibility",
+      "sha256": "1b802dc4720beb5bd00d91e0b325e54238e247f387ee3f31e34937caad84efeb",
+      "tamanho": 19491,
+      "classificacao": "servidor",
+      "motivo_classificacao": "Modrinth: nao suportado no cliente",
+      "url": "https://cdn.modrinth.com/data/pJGcKPh1/versions/S4IjRk6m/corpsecurioscompat-26.2-NeoForge-4.2.1.jar",
+      "origem_url": "modrinth",
+      "deps": [
+        {
+          "de": "corpsecurioscompat",
+          "modId": "neoforge",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[4,)"
+        },
+        {
+          "de": "corpsecurioscompat",
+          "modId": "minecraft",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "*"
+        },
+        {
+          "de": "corpsecurioscompat",
+          "modId": "corpse",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "*"
+        },
+        {
+          "de": "corpsecurioscompat",
+          "modId": "curios",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "*"
+        },
+        {
+          "de": "corpsecurioscompat",
+          "modId": "baguettelib",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "*"
+        }
+      ],
+      "primeira_vez": "2026-11-29T20:15:00-03:00",
+      "projeto_modrinth": "corpse-x-curios-api-compat"
+    },
+    {
+      "nome": "crashexploitfixer-neoforge-2.0.0+26.1.2.jar",
+      "ids": [
+        "crashexploitfixer"
+      ],
+      "versao": "2.0.0",
+      "nome_exibicao": "CrashExploitFixer",
+      "sha256": "c13c6be67700be66255b3ab3581dcd58c946bc761ff14cbd1adf7e18cfaf98f2",
+      "tamanho": 696936,
+      "classificacao": "servidor",
+      "motivo_classificacao": "Modrinth: nao suportado no cliente",
+      "url": "https://cdn.modrinth.com/data/Z5GdSH3X/versions/OwIBxYpI/crashexploitfixer-neoforge-2.0.0%2B26.1.2.jar",
+      "origem_url": "modrinth",
+      "primeira_vez": "2026-11-29T20:15:00-03:00",
+      "projeto_modrinth": "crashexploitfixer"
+    },
+    {
+      "nome": "crazy-chambers-v1.3.0-mc26.3.jar",
+      "ids": [
+        "crazy_chambers"
+      ],
+      "versao": "1.3.0",
+      "nome_exibicao": "Crazy Chambers",
+      "sha256": "a3ec9e1861ad02057480297117f7f188646c8fbca76c83733ed4374b28688927",
+      "tamanho": 1544566,
+      "classificacao": "ambos",
+      "motivo_classificacao": "Modrinth: cliente optional, servidor required",
+      "url": "https://raw.githubusercontent.com/Guihe/pj-launcher-modpack/main/mods/crazy-chambers-v1.3.0-mc26.3.jar",
+      "origem_url": "manifesto anterior",
+      "primeira_vez": "2026-11-29T20:15:00-03:00",
+      "projeto_modrinth": "crazy-chambers"
+    },
+    {
+      "nome": "CreativeCore_NEOFORGE_v2.14.16_mc26.1.2.jar",
+      "ids": [
+        "creativecore"
+      ],
+      "versao": "2.14.16",
+      "nome_exibicao": "CreativeCore",
+      "sha256": "db2596754d9b1ae49997d57030dafe0cad47b07e00a1314ff3522c553c14b5bc",
+      "tamanho": 1345477,
+      "classificacao": "ambos",
+      "motivo_classificacao": "Modrinth: cliente required, servidor optional",
+      "url": "https://raw.githubusercontent.com/Guihe/pj-launcher-modpack/main/mods/CreativeCore_NEOFORGE_v2.14.16_mc26.1.2.jar",
+      "origem_url": "manifesto anterior",
+      "deps": [
+        {
+          "de": "creativecore",
+          "modId": "neoforge",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1.2.10-beta,)"
+        },
+        {
+          "de": "creativecore",
+          "modId": "minecraft",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1.2,)"
+        }
+      ],
+      "primeira_vez": "2026-11-29T20:14:58-03:00",
+      "projeto_modrinth": "creativecore"
+    },
+    {
+      "nome": "curios-neoforge-15.0.0+26.1.2.jar",
+      "ids": [
+        "curios"
+      ],
+      "versao": "15.0.0+26.1.2",
+      "nome_exibicao": "Curios API",
+      "sha256": "ea1e92cd9dbfb93d2d363e2aced406a1749a4ed3e47bf06cce463903a99fd267",
+      "tamanho": 441630,
+      "classificacao": "ambos",
+      "motivo_classificacao": "Modrinth: cliente required, servidor required",
+      "url": "https://raw.githubusercontent.com/Guihe/pj-launcher-modpack/main/mods/curios-neoforge-15.0.0%2B26.1.2.jar",
+      "origem_url": "manifesto anterior",
+      "deps": [
+        {
+          "de": "curios",
+          "modId": "neoforge",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1.0.0,)"
+        },
+        {
+          "de": "curios",
+          "modId": "minecraft",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1,)"
+        }
+      ],
+      "primeira_vez": "2026-11-29T20:15:00-03:00",
+      "projeto_modrinth": "curios"
+    },
+    {
+      "nome": "Custom Nether Portals - Neoforge - MC 26.1.2- 2.0.0.jar",
+      "ids": [
+        "customnetherportals"
+      ],
+      "versao": "2.0.0",
+      "nome_exibicao": "Custom Nether Portals",
+      "sha256": "73d62731d630d3cd583b93a3f7e16b4044bf6065c164ecf295652246a9ff2364",
+      "tamanho": 68727,
+      "classificacao": "ambos",
+      "motivo_classificacao": "Modrinth: cliente required, servidor required",
+      "url": "https://raw.githubusercontent.com/Guihe/pj-launcher-modpack/main/mods/Custom%20Nether%20Portals%20-%20Neoforge%20-%20MC%2026.1.2-%202.0.0.jar",
+      "origem_url": "manifesto anterior",
+      "deps": [
+        {
+          "de": "customnetherportals",
+          "modId": "neoforge",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26,)"
+        },
+        {
+          "de": "customnetherportals",
+          "modId": "minecraft",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1,26.1.3)"
+        },
+        {
+          "de": "customnetherportals",
+          "modId": "architectury",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[20.0.4,)"
+        }
+      ],
+      "primeira_vez": "2026-11-29T20:14:58-03:00",
+      "projeto_modrinth": "custom-nether-portal"
+    },
+    {
+      "nome": "dawnoftimebuilder-neoforge-26.1.2-0.10.0.jar",
+      "ids": [
+        "dawnoftimebuilder"
+      ],
+      "versao": "0.10.0",
+      "nome_exibicao": "Dawn Of Time",
+      "sha256": "1340ce896c70efc761a5cd097c96f262b882583f363d2f739259b8cbd462b2f6",
+      "tamanho": 3583078,
+      "classificacao": "ambos",
+      "motivo_classificacao": "Modrinth: cliente required, servidor required",
+      "url": "https://raw.githubusercontent.com/Guihe/pj-launcher-modpack/main/mods/dawnoftimebuilder-neoforge-26.1.2-0.10.0.jar",
+      "origem_url": "manifesto anterior",
+      "deps": [
+        {
+          "de": "dawnoftimebuilder",
+          "modId": "neoforge",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1.2.114,)"
+        },
+        {
+          "de": "dawnoftimebuilder",
+          "modId": "minecraft",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1.2, 26.2)"
+        },
+        {
+          "de": "dawnoftimebuilder",
+          "modId": "fusion",
+          "tipo": "optional",
+          "lado": "CLIENT",
+          "versao": "[1.0.0,2.0.0)"
+        }
+      ],
+      "primeira_vez": "2026-11-29T20:15:00-03:00",
+      "projeto_modrinth": "dawn-of-time"
+    },
+    {
+      "nome": "endrem-neoforge-26.1-6.2.0.jar",
+      "ids": [
+        "endrem"
+      ],
+      "versao": "6.2.0",
+      "nome_exibicao": "End Remastered",
+      "sha256": "735da307e41677dfba8f9cc83ad6409292670b87cb8ec017e6f56c402d5f4459",
+      "tamanho": 934854,
+      "classificacao": "ambos",
+      "motivo_classificacao": "Modrinth: cliente required, servidor required",
+      "url": "https://raw.githubusercontent.com/Guihe/pj-launcher-modpack/main/mods/endrem-neoforge-26.1-6.2.0.jar",
+      "origem_url": "manifesto anterior",
+      "deps": [
+        {
+          "de": "endrem",
+          "modId": "neoforge",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1.0.19-beta,)"
+        },
+        {
+          "de": "endrem",
+          "modId": "minecraft",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1, 26.2)"
+        }
+      ],
+      "primeira_vez": "2026-11-29T20:15:01-03:00",
+      "projeto_modrinth": "endrem"
+    },
+    {
+      "nome": "entity-cleaner-0.5.jar",
+      "ids": [
+        "mr_entity_cleaner"
+      ],
+      "versao": "0.5",
+      "nome_exibicao": "Entity Cleaner",
+      "sha256": "66a217bc5ff885d92dcd496d52f41aca2b2596200ed272f66c8b23150e4d8505",
+      "tamanho": 2855747,
+      "classificacao": "ambos",
+      "motivo_classificacao": "Modrinth: cliente optional, servidor required",
+      "url": "https://cdn.modrinth.com/data/XQPnGl6s/versions/lPDfBBop/entity-cleaner-0.5.jar",
+      "origem_url": "modrinth",
+      "primeira_vez": "2026-11-29T20:15:01-03:00",
+      "projeto_modrinth": "entity-cleaner"
+    },
+    {
+      "nome": "EternalNether-v26.1.4-mc26.1.x-NeoForge.jar",
+      "ids": [
+        "eternalnether"
+      ],
+      "versao": "26.1.4",
+      "nome_exibicao": "Eternal Nether",
+      "sha256": "d865f7a2e76c09a704396bb8cc3fe2afd687394882fbdd7c0378911cf0372492",
+      "tamanho": 7368000,
+      "classificacao": "ambos",
+      "motivo_classificacao": "Modrinth: cliente required, servidor required",
+      "url": "https://raw.githubusercontent.com/Guihe/pj-launcher-modpack/main/mods/EternalNether-v26.1.4-mc26.1.x-NeoForge.jar",
+      "origem_url": "manifesto anterior",
+      "deps": [
+        {
+          "de": "eternalnether",
+          "modId": "minecraft",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1,26.2)"
+        },
+        {
+          "de": "eternalnether",
+          "modId": "neoforge",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1.2.58,)"
+        },
+        {
+          "de": "eternalnether",
+          "modId": "puzzleslib",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1.7,)"
+        }
+      ],
+      "primeira_vez": "2026-11-29T20:14:59-03:00",
+      "projeto_modrinth": "eternal-nether"
+    },
+    {
+      "nome": "fast-ip-ping-v1.0.12-mc26.1.2.jar",
+      "ids": [
+        "fastipping"
+      ],
+      "versao": "1.0.12",
+      "nome_exibicao": "Fast IP Ping",
+      "sha256": "820a4503c2b4677e97fd485111936a404815e5f3ef96546c49e6da98abfed019",
+      "tamanho": 11321,
+      "classificacao": "cliente",
+      "motivo_classificacao": "Modrinth: so cliente",
+      "url": "https://cdn.modrinth.com/data/9mtu0sUO/versions/DVeo5EO0/fast-ip-ping-v1.0.12-mc26.1.2.jar",
+      "origem_url": "modrinth",
+      "deps": [
+        {
+          "de": "fastipping",
+          "modId": "minecraft",
+          "tipo": "required",
+          "lado": "CLIENT",
+          "versao": "[26.1, 26.2)"
+        }
+      ],
+      "primeira_vez": "2026-11-29T20:15:01-03:00",
+      "projeto_modrinth": "fast-ip-ping"
+    },
+    {
+      "nome": "FastFurnace-26.1.2-10.0.0.jar",
+      "ids": [
+        "fastfurnace"
+      ],
+      "versao": "10.0.0",
+      "nome_exibicao": "FastFurnace",
+      "sha256": "c3fa81c5725a9ea7d33f5e925e1d458df5f8cb21c4301cab0e1d551cd0fc95bc",
+      "tamanho": 4547,
+      "classificacao": "ambos",
+      "motivo_classificacao": "Modrinth: cliente required, servidor required",
+      "url": "https://cdn.modrinth.com/data/9X0318ev/versions/rdeBAwZw/FastFurnace-26.1.2-10.0.0.jar",
+      "origem_url": "manifesto anterior",
+      "deps": [
+        {
+          "de": "fastfurnace",
+          "modId": "minecraft",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1.2,)"
+        },
+        {
+          "de": "fastfurnace",
+          "modId": "neoforge",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1.2.76,)"
+        },
+        {
+          "de": "fastfurnace",
+          "modId": "placebo",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[10.0.1,)"
+        }
+      ],
+      "primeira_vez": "2026-11-29T20:14:59-03:00",
+      "projeto_modrinth": "fastfurnace"
+    },
+    {
+      "nome": "FastSuite-26.1.2-7.0.0.jar",
+      "ids": [
+        "fastsuite"
+      ],
+      "versao": "7.0.0",
+      "nome_exibicao": "Fast Suite",
+      "sha256": "f03a1f4f7f9d65a76c451792542f2173a74ef21d5ef8be8b8c6f7577f203a7ee",
+      "tamanho": 17905,
+      "classificacao": "ambos",
+      "motivo_classificacao": "Modrinth: cliente required, servidor required",
+      "url": "https://cdn.modrinth.com/data/roccmqou/versions/EpILnClf/FastSuite-26.1.2-7.0.0.jar",
+      "origem_url": "manifesto anterior",
+      "deps": [
+        {
+          "de": "fastsuite",
+          "modId": "minecraft",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1.2,)"
+        },
+        {
+          "de": "fastsuite",
+          "modId": "neoforge",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1.2.76,)"
+        },
+        {
+          "de": "fastsuite",
+          "modId": "placebo",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[10.0.1,)"
+        }
+      ],
+      "primeira_vez": "2026-11-29T20:14:59-03:00",
+      "projeto_modrinth": "fastsuite"
+    },
+    {
+      "nome": "FastWorkbench-26.1.2-10.0.0.jar",
+      "ids": [
+        "fastbench"
+      ],
+      "versao": "10.0.0",
+      "nome_exibicao": "Fast Workbench",
+      "sha256": "aebf738cd92ff4fb466e312dd607d18a24b748ccd177dfd05a7dfca2c48a7a3a",
+      "tamanho": 27679,
+      "classificacao": "ambos",
+      "motivo_classificacao": "Modrinth: cliente required, servidor required",
+      "url": "https://cdn.modrinth.com/data/5NYPwQRn/versions/5a0ClntQ/FastWorkbench-26.1.2-10.0.0.jar",
+      "origem_url": "manifesto anterior",
+      "deps": [
+        {
+          "de": "fastbench",
+          "modId": "minecraft",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1.2,)"
+        },
+        {
+          "de": "fastbench",
+          "modId": "neoforge",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1.2.64-beta,)"
+        },
+        {
+          "de": "fastbench",
+          "modId": "placebo",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[10.0.0,)"
+        }
+      ],
+      "primeira_vez": "2026-11-29T20:14:59-03:00",
+      "projeto_modrinth": "fastworkbench"
+    },
+    {
+      "nome": "ferritecore-9.0.0-neoforge.jar",
+      "ids": [
+        "ferritecore"
+      ],
+      "versao": "9.0.0",
+      "nome_exibicao": "Ferrite Core",
+      "sha256": "a3292dadb1caf7ad220d3a4b68abff2ad58592ddd372160f9cf66c57d159b539",
+      "tamanho": 71947,
+      "classificacao": "ambos",
+      "motivo_classificacao": "Modrinth: cliente optional, servidor optional",
+      "url": "https://cdn.modrinth.com/data/uXXizFIs/versions/LtVvw4uS/ferritecore-9.0.0-neoforge.jar",
+      "origem_url": "manifesto anterior",
+      "deps": [
+        {
+          "de": "ferritecore",
+          "modId": "neoforge",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1.0.1-beta,)"
+        },
+        {
+          "de": "ferritecore",
+          "modId": "minecraft",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1,27)"
+        }
+      ],
+      "primeira_vez": "2026-11-29T20:15:01-03:00",
+      "projeto_modrinth": "ferrite-core"
+    },
+    {
+      "nome": "fragmentum-neoforge-26.1-4.1.0.jar",
+      "ids": [
+        "fragmentum"
+      ],
+      "versao": "4.1.0",
+      "nome_exibicao": "Fragmentum",
+      "sha256": "2160866310e4fb0e850b61d5c75de4563b40d365dc40f0598f43acb37443a073",
+      "tamanho": 1376047,
+      "classificacao": "ambos",
+      "motivo_classificacao": "Modrinth: cliente required, servidor required",
+      "url": "https://raw.githubusercontent.com/Guihe/pj-launcher-modpack/main/mods/fragmentum-neoforge-26.1-4.1.0.jar",
+      "origem_url": "manifesto anterior",
+      "deps": [
+        {
+          "de": "fragmentum",
+          "modId": "minecraft",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1, 26.2)"
+        },
+        {
+          "de": "fragmentum",
+          "modId": "neoforge",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1.0.1-beta,)"
+        }
+      ],
+      "embutidos": [
+        {
+          "arquivo": "yet-another-config-lib-3.9.3+26.1-neoforge.jar",
+          "ids": [
+            "yet_another_config_lib_v3"
+          ],
+          "versao": "3.9.3+26.1-neoforge",
+          "deps": []
+        },
+        {
+          "arquivo": "common-image-3.12.0.jar",
+          "ids": [],
+          "versao": "",
+          "deps": []
+        },
+        {
+          "arquivo": "common-io-3.12.0.jar",
+          "ids": [],
+          "versao": "",
+          "deps": []
+        },
+        {
+          "arquivo": "common-lang-3.12.0.jar",
+          "ids": [],
+          "versao": "",
+          "deps": []
+        },
+        {
+          "arquivo": "imageio-core-3.12.0.jar",
+          "ids": [],
+          "versao": "",
+          "deps": []
+        },
+        {
+          "arquivo": "imageio-metadata-3.12.0.jar",
+          "ids": [],
+          "versao": "",
+          "deps": []
+        },
+        {
+          "arquivo": "imageio-webp-3.12.0.jar",
+          "ids": [],
+          "versao": "",
+          "deps": []
+        },
+        {
+          "arquivo": "gson-0.2.1.jar",
+          "ids": [],
+          "versao": "",
+          "deps": []
+        },
+        {
+          "arquivo": "json-0.2.1.jar",
+          "ids": [],
+          "versao": "",
+          "deps": []
+        }
+      ],
+      "primeira_vez": "2026-11-29T20:15:01-03:00",
+      "projeto_modrinth": "fragmentum"
+    },
+    {
+      "nome": "framework-neoforge-26.1.2-0.13.23.jar",
+      "ids": [
+        "framework"
+      ],
+      "versao": "0.13.23",
+      "nome_exibicao": "Framework",
+      "sha256": "5c5a51df7236e456fe5e62c757839e3e13a34c8ba96c306139114f1a4b7a8b71",
+      "tamanho": 514297,
+      "classificacao": "ambos",
+      "motivo_classificacao": "adiciona texturas/modelos/idiomas (blocos, itens ou entidades)",
+      "url": "https://raw.githubusercontent.com/Guihe/pj-launcher-modpack/main/mods/framework-neoforge-26.1.2-0.13.23.jar",
+      "origem_url": "manifesto anterior",
+      "deps": [
+        {
+          "de": "framework",
+          "modId": "neoforge",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1.2.4-beta,)"
+        },
+        {
+          "de": "framework",
+          "modId": "minecraft",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1.2,)"
+        }
+      ],
+      "primeira_vez": "2026-11-29T20:15:01-03:00"
+    },
+    {
+      "nome": "furniture_mod_tools_refurbished-1.0.0-neoforge-26.1.1.jar",
+      "ids": [
+        "furniture_mod_tools_refurbished"
+      ],
+      "versao": "1.0.0-neoforge-26.1.1",
+      "nome_exibicao": "MrCrayfish's Furniture Mod Tools: Refurbished",
+      "sha256": "ea804a1cd924c832faa90ed9d1f7a8df28b23df0b252a2a220a1a2a1d3a163a8",
+      "tamanho": 233189,
+      "classificacao": "ambos",
+      "motivo_classificacao": "Modrinth: cliente required, servidor required",
+      "url": "https://raw.githubusercontent.com/Guihe/pj-launcher-modpack/main/mods/furniture_mod_tools_refurbished-1.0.0-neoforge-26.1.1.jar",
+      "origem_url": "manifesto anterior",
+      "deps": [
+        {
+          "de": "furniture_mod_tools_refurbished",
+          "modId": "neoforge",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1.1.15-beta,)"
+        },
+        {
+          "de": "furniture_mod_tools_refurbished",
+          "modId": "refurbished_furniture",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "*"
+        },
+        {
+          "de": "furniture_mod_tools_refurbished",
+          "modId": "framework",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "*"
+        },
+        {
+          "de": "furniture_mod_tools_refurbished",
+          "modId": "minecraft",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": ">=26.1.1 <=26.1.2"
+        }
+      ],
+      "primeira_vez": "2026-11-29T20:15:01-03:00",
+      "projeto_modrinth": "mrcrayfishs-furniture-mod-tools-refurbished"
+    },
+    {
+      "nome": "fusion-1.3.16-neoforge-mc26.1.jar",
+      "ids": [
+        "fusion"
+      ],
+      "versao": "1.3.16",
+      "nome_exibicao": "Fusion",
+      "sha256": "39894deae0c8fae5ff3b28cf87e1578335017da8b6892b50198e5580e1ad33c7",
+      "tamanho": 935257,
+      "classificacao": "cliente",
+      "motivo_classificacao": "Modrinth: so cliente",
+      "url": "https://raw.githubusercontent.com/Guihe/pj-launcher-modpack/main/mods/fusion-1.3.16-neoforge-mc26.1.jar",
+      "origem_url": "manifesto anterior",
+      "deps": [
+        {
+          "de": "fusion",
+          "modId": "neoforge",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "*"
+        },
+        {
+          "de": "fusion",
+          "modId": "minecraft",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1,26.2)"
+        }
+      ],
+      "primeira_vez": "2026-11-29T20:15:01-03:00",
+      "projeto_modrinth": "fusion-connected-textures"
+    },
+    {
+      "nome": "geckolib-neoforge-26.1.2-5.5.2.jar",
+      "ids": [
+        "geckolib"
+      ],
+      "versao": "5.5.2",
+      "nome_exibicao": "GeckoLib 5",
+      "sha256": "e335e5392274016c0e50d52f867b8975c6ee9d21035b45e4baf853a4d2d9dd2d",
+      "tamanho": 664146,
+      "classificacao": "ambos",
+      "motivo_classificacao": "Modrinth: cliente required, servidor optional",
+      "url": "https://raw.githubusercontent.com/Guihe/pj-launcher-modpack/main/mods/geckolib-neoforge-26.1.2-5.5.2.jar",
+      "origem_url": "manifesto anterior",
+      "deps": [
+        {
+          "de": "geckolib",
+          "modId": "neoforge",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1.2.0,)"
+        },
+        {
+          "de": "geckolib",
+          "modId": "minecraft",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1.2,)"
+        }
+      ],
+      "primeira_vez": "2026-11-29T20:15:01-03:00",
+      "projeto_modrinth": "geckolib"
+    },
+    {
+      "nome": "Glodium-26.1-1.2-neoforge.jar",
+      "ids": [
+        "glodium"
+      ],
+      "versao": "26.1-1.2-neoforge",
+      "nome_exibicao": "Glodium",
+      "sha256": "522b6898cf76f3636cdd1b71ac55ce1eb7d0b47b793c5cb146374759b1d4a107",
+      "tamanho": 77175,
+      "classificacao": "ambos",
+      "motivo_classificacao": "Modrinth: cliente required, servidor required",
+      "url": "https://raw.githubusercontent.com/Guihe/pj-launcher-modpack/main/mods/Glodium-26.1-1.2-neoforge.jar",
+      "origem_url": "manifesto anterior",
+      "deps": [
+        {
+          "de": "glodium",
+          "modId": "neoforge",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1.2.21-beta,)"
+        },
+        {
+          "de": "glodium",
+          "modId": "minecraft",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1,)"
+        }
+      ],
+      "primeira_vez": "2026-11-29T20:14:59-03:00",
+      "projeto_modrinth": "glodium"
+    },
+    {
+      "nome": "graveyard-NEOFORGE-4.0.0+mc26.1.2.jar",
+      "ids": [
+        "graveyard"
+      ],
+      "versao": "4.0.0+mc26.1.2",
+      "nome_exibicao": "The Graveyard",
+      "sha256": "8061cc96bee85bccea3f74ffda85f35bfac8ad7d9b92feef9d9301aa4e152463",
+      "tamanho": 11142165,
+      "classificacao": "ambos",
+      "motivo_classificacao": "Modrinth: cliente required, servidor required",
+      "url": "https://raw.githubusercontent.com/Guihe/pj-launcher-modpack/main/mods/graveyard-NEOFORGE-4.0.0%2Bmc26.1.2.jar",
+      "origem_url": "manifesto anterior",
+      "deps": [
+        {
+          "de": "graveyard",
+          "modId": "neoforge",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1.2.0,26.2.0)"
+        },
+        {
+          "de": "graveyard",
+          "modId": "minecraft",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1.2,26.2)"
+        },
+        {
+          "de": "graveyard",
+          "modId": "geckolib",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[5.5.2,6)"
+        },
+        {
+          "de": "graveyard",
+          "modId": "villagertradingplus",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[1.1.0,2)"
+        }
+      ],
+      "primeira_vez": "2026-11-29T20:15:01-03:00",
+      "projeto_modrinth": "the-graveyard-fabric"
+    },
+    {
+      "nome": "heavy-core-duplication-1.11.jar",
+      "ids": [
+        "mr_heavy_coreduplication"
+      ],
+      "versao": "1.11",
+      "nome_exibicao": "Heavy Core Duplication",
+      "sha256": "70358c55b10ee890d75d53838485e3e2b758c385fe853d66f82ef39f02f84318",
+      "tamanho": 643553,
+      "classificacao": "ambos",
+      "motivo_classificacao": "Modrinth: cliente optional, servidor required",
+      "url": "https://raw.githubusercontent.com/Guihe/pj-launcher-modpack/main/mods/heavy-core-duplication-1.11.jar",
+      "origem_url": "manifesto anterior",
+      "primeira_vez": "2026-11-29T20:15:01-03:00",
+      "projeto_modrinth": "heavy-core-duplication"
+    },
+    {
+      "nome": "immersive_gateways-neoforge-0.0.7.jar",
+      "ids": [
+        "immersive_gateways"
+      ],
+      "versao": "0.0.7",
+      "nome_exibicao": "Immersive Gateways",
+      "sha256": "6a534465cb9226205e2160eb6dd0ddeca49d5bce2fe3532d800d243058947453",
+      "tamanho": 509125,
+      "classificacao": "ambos",
+      "motivo_classificacao": "Modrinth: cliente required, servidor required",
+      "url": "https://raw.githubusercontent.com/Guihe/pj-launcher-modpack/main/mods/immersive_gateways-neoforge-0.0.7.jar",
+      "origem_url": "manifesto anterior",
+      "deps": [
+        {
+          "de": "immersive_gateways",
+          "modId": "neoforge",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1.2.108,)"
+        },
+        {
+          "de": "immersive_gateways",
+          "modId": "minecraft",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1.2, 26.2)"
+        }
+      ],
+      "primeira_vez": "2026-11-29T20:15:01-03:00",
+      "projeto_modrinth": "immersive-gateways"
+    },
+    {
+      "nome": "immersive_optimization-neoforge-26.1.2-0.2.0.jar",
+      "ids": [
+        "immersive_optimization"
+      ],
+      "versao": "0.2.0",
+      "nome_exibicao": "Immersive Optimization",
+      "sha256": "be348e0c8f0bc756863898af690e3da6ecbe200c2f161ba96d88d9fac5f286cb",
+      "tamanho": 57905,
+      "classificacao": "servidor",
+      "motivo_classificacao": "Modrinth: nao suportado no cliente",
+      "url": "https://cdn.modrinth.com/data/vNZgQmjg/versions/Jx7y1KvM/immersive_optimization-neoforge-26.1.2-0.2.0.jar",
+      "origem_url": "modrinth",
+      "deps": [
+        {
+          "de": "immersive_optimization",
+          "modId": "neoforge",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1,)"
+        },
+        {
+          "de": "immersive_optimization",
+          "modId": "minecraft",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1.2, 26.2)"
+        }
+      ],
+      "primeira_vez": "2026-11-29T20:15:01-03:00",
+      "projeto_modrinth": "immersive-optimization"
+    },
+    {
+      "nome": "irons_lib-26.1.2-2.4.0.jar",
+      "ids": [
+        "irons_lib"
+      ],
+      "versao": "26.1.2-2.4.0",
+      "nome_exibicao": "Iron's Lib",
+      "sha256": "99ae377ef18faadad669e1cf413ad2fccfb94188036dd3871cfee0ba6ace629c",
+      "tamanho": 420821,
+      "classificacao": "ambos",
+      "motivo_classificacao": "Modrinth: cliente required, servidor required",
+      "url": "https://raw.githubusercontent.com/Guihe/pj-launcher-modpack/main/mods/irons_lib-26.1.2-2.4.0.jar",
+      "origem_url": "manifesto anterior",
+      "deps": [
+        {
+          "de": "irons_lib",
+          "modId": "neoforge",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1.2.84,)"
+        },
+        {
+          "de": "irons_lib",
+          "modId": "minecraft",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1.2]"
+        },
+        {
+          "de": "irons_lib",
+          "modId": "geckolib",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[5.5.2,)"
+        },
+        {
+          "de": "irons_lib",
+          "modId": "irons_patreon_lib",
+          "tipo": "incompatible",
+          "lado": "BOTH",
+          "versao": ""
+        }
+      ],
+      "embutidos": [
+        {
+          "arquivo": "atlas_api-26.1.2-1.2.0.jar",
+          "ids": [
+            "atlas_api"
+          ],
+          "versao": "26.1.2-1.2.0",
+          "deps": [
+            {
+              "de": "atlas_api",
+              "modId": "neoforge",
+              "tipo": "required",
+              "lado": "BOTH",
+              "versao": "[26.1.2,)"
+            },
+            {
+              "de": "atlas_api",
+              "modId": "minecraft",
+              "tipo": "required",
+              "lado": "BOTH",
+              "versao": "[26.1.2]"
+            }
+          ]
+        }
+      ],
+      "primeira_vez": "2026-11-29T20:15:01-03:00",
+      "projeto_modrinth": "irons-lib"
+    },
+    {
+      "nome": "IRONSS.jar",
+      "ids": [
+        "irons_spellbooks"
+      ],
+      "versao": "26.1.2-3.16.4",
+      "nome_exibicao": "Iron's Spells 'n Spellbooks",
+      "sha256": "545584a6e17c46ca7a56e6adc0245f4e523f587f101d9932a1ae4e9860bdee4f",
+      "tamanho": 14035432,
+      "classificacao": "ambos",
+      "motivo_classificacao": "adiciona texturas/modelos/idiomas (blocos, itens ou entidades)",
+      "url": "https://github.com/Guihe/pj-launcher-modpack/releases/download/biblioteca/IRONSS.jar",
+      "origem_url": "github-release",
+      "deps": [
+        {
+          "de": "irons_spellbooks",
+          "modId": "neoforge",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1.2.0,)"
+        },
+        {
+          "de": "irons_spellbooks",
+          "modId": "minecraft",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1.2,26.2)"
+        },
+        {
+          "de": "irons_spellbooks",
+          "modId": "geckolib",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[5.5.2,)"
+        },
+        {
+          "de": "irons_spellbooks",
+          "modId": "player_animation_library",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[1.2.9,)"
+        },
+        {
+          "de": "irons_spellbooks",
+          "modId": "curios",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[15.0.0,)"
+        },
+        {
+          "de": "irons_spellbooks",
+          "modId": "irons_lib",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1.2-2.4,26.1.2-3)"
+        }
+      ],
+      "primeira_vez": "2026-11-29T20:14:59-03:00"
+    },
+    {
+      "nome": "katters-structures-2.4.jar",
+      "ids": [
+        "mr_katters_structures"
+      ],
+      "versao": "2.4",
+      "nome_exibicao": "Katters Structures",
+      "sha256": "fec06072050ecb5fc4ae8e154d9792c595bd81896831c43a56801d3fe93ace8f",
+      "tamanho": 13456730,
+      "classificacao": "ambos",
+      "motivo_classificacao": "Modrinth: cliente optional, servidor required",
+      "url": "https://raw.githubusercontent.com/Guihe/pj-launcher-modpack/main/mods/katters-structures-2.4.jar",
+      "origem_url": "manifesto anterior",
+      "primeira_vez": "2026-11-29T20:15:01-03:00",
+      "projeto_modrinth": "katters-structures"
+    },
+    {
+      "nome": "kreno-neoforge-26.1.2-26.3.2-26.1.2.jar",
+      "ids": [
+        "kreno"
+      ],
+      "versao": "26.3.2-26.1.2",
+      "nome_exibicao": "Krypton Reno",
+      "sha256": "cdc83ef51d2e19ae6ab0a9763f3f6f35da48fb33108b40b3271c9829e8484c81",
+      "tamanho": 715081,
+      "classificacao": "ambos",
+      "motivo_classificacao": "Modrinth: cliente optional, servidor optional",
+      "url": "https://cdn.modrinth.com/data/JkxWVYwU/versions/5JQ4Ovsk/kreno-neoforge-26.1.2-26.3.2-26.1.2.jar",
+      "origem_url": "modrinth",
+      "deps": [
+        {
+          "de": "kreno",
+          "modId": "neoforge",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[21,)"
+        },
+        {
+          "de": "kreno",
+          "modId": "minecraft",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1.2,26.2)"
+        },
+        {
+          "de": "kreno",
+          "modId": "springlotus",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[1.0,2.0)"
+        }
+      ],
+      "embutidos": [
+        {
+          "arquivo": "velocity-native-3.4.0-SNAPSHOT.jar",
+          "ids": [],
+          "versao": "",
+          "deps": []
+        }
+      ],
+      "primeira_vez": "2026-11-29T20:15:01-03:00",
+      "projeto_modrinth": "krypton-fnp"
+    },
+    {
+      "nome": "letmedespawn-neoforge-26.1.2-1.26.11.1.jar",
+      "ids": [
+        "letmedespawn"
+      ],
+      "versao": "1.26.11.1",
+      "nome_exibicao": "LetMeDespawn",
+      "sha256": "f64905a156755fd104f8d228e212cab2ddac134bf2024b24cacc7b2abd6e1447",
+      "tamanho": 30332,
+      "classificacao": "servidor",
+      "motivo_classificacao": "Modrinth: nao suportado no cliente",
+      "url": "https://cdn.modrinth.com/data/vE2FN5qn/versions/ySwZp70c/letmedespawn-neoforge-26.1.2-1.26.11.1.jar",
+      "origem_url": "modrinth",
+      "deps": [
+        {
+          "de": "letmedespawn",
+          "modId": "neoforge",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1.2.117,)"
+        },
+        {
+          "de": "letmedespawn",
+          "modId": "minecraft",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1.2,26.2)"
+        },
+        {
+          "de": "letmedespawn",
+          "modId": "almanac",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[1.26.11.1,)"
+        },
+        {
+          "de": "letmedespawn",
+          "modId": "dungeonconfig",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[1.26.11.1,)"
+        }
+      ],
+      "primeira_vez": "2026-11-29T20:15:01-03:00",
+      "projeto_modrinth": "lmd"
+    },
+    {
+      "nome": "lithium-neoforge-0.24.7+mc26.1.2.jar",
+      "ids": [
+        "lithium"
+      ],
+      "versao": "0.24.7",
+      "nome_exibicao": "Lithium",
+      "sha256": "814b1afb97522066b83d82d76ea8150e3de03a7e346593d3e4380368972f4337",
+      "tamanho": 904051,
+      "classificacao": "ambos",
+      "motivo_classificacao": "Modrinth: cliente optional, servidor optional",
+      "url": "https://cdn.modrinth.com/data/gvQqBUqZ/versions/eZ0KJiEA/lithium-neoforge-0.24.7%2Bmc26.1.2.jar",
+      "origem_url": "manifesto anterior",
+      "deps": [
+        {
+          "de": "lithium",
+          "modId": "minecraft",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1, 26.2)"
+        }
+      ],
+      "primeira_vez": "2026-11-29T20:15:01-03:00",
+      "projeto_modrinth": "lithium"
+    },
+    {
+      "nome": "lootr-neoforge-26.1.2-1.23.38.123.jar",
+      "ids": [
+        "lootr"
+      ],
+      "versao": "1.23.38.123",
+      "nome_exibicao": "Lootr",
+      "sha256": "ee1b35b0ddb890936795031859ad99a2cc1b6f88a46769303bca8e0b4b1ac048",
+      "tamanho": 1514826,
+      "classificacao": "ambos",
+      "motivo_classificacao": "Modrinth: cliente required, servidor required",
+      "url": "https://raw.githubusercontent.com/Guihe/pj-launcher-modpack/main/mods/lootr-neoforge-26.1.2-1.23.38.123.jar",
+      "origem_url": "manifesto anterior",
+      "deps": [
+        {
+          "de": "lootr",
+          "modId": "minecraft",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "26.1.2"
+        },
+        {
+          "de": "lootr",
+          "modId": "neoforge",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1.2.22-beta,)"
+        }
+      ],
+      "embutidos": [
+        {
+          "arquivo": "resourcefulconfig-neoforge-26.1-4.0.1.jar",
+          "ids": [
+            "resourcefulconfig"
+          ],
+          "versao": "4.0.1",
+          "deps": [
+            {
+              "de": "resourcefulconfig",
+              "modId": "neoforge",
+              "tipo": "required",
+              "lado": "BOTH",
+              "versao": "[26.1.0.1-beta,)"
+            }
+          ]
+        }
+      ],
+      "primeira_vez": "2026-11-29T20:15:01-03:00",
+      "projeto_modrinth": "lootr"
+    },
+    {
+      "nome": "ly-clumps-v1.1.0.jar",
+      "ids": [
+        "mr_ly_clumps"
+      ],
+      "versao": "1-v1.1.0",
+      "nome_exibicao": "Clumps",
+      "sha256": "b6795cdf7e7b28993972a6bedc38629476f7ad5639a4d566600caccf3607063a",
+      "tamanho": 80753,
+      "classificacao": "ambos",
+      "motivo_classificacao": "Modrinth: cliente optional, servidor required",
+      "url": "https://cdn.modrinth.com/data/qm9Jw8Jg/versions/5o9ZRch5/ly-clumps-v1.1.0.jar",
+      "origem_url": "modrinth",
+      "primeira_vez": "2026-11-29T20:15:01-03:00",
+      "projeto_modrinth": "ly-clumps"
+    },
+    {
+      "nome": "medieval_buildings-neoforge-26.1.2-1.2.0.jar",
+      "ids": [
+        "medieval_buildings"
+      ],
+      "versao": "1.2.0",
+      "nome_exibicao": "Medieval Buildings",
+      "sha256": "9b7f91e56979aaac38eb1b00f35946ff0b108adf2e27ab0d8d4987e09b0157bc",
+      "tamanho": 217537,
+      "classificacao": "ambos",
+      "motivo_classificacao": "Modrinth: cliente required, servidor required",
+      "url": "https://raw.githubusercontent.com/Guihe/pj-launcher-modpack/main/mods/medieval_buildings-neoforge-26.1.2-1.2.0.jar",
+      "origem_url": "manifesto anterior",
+      "deps": [
+        {
+          "de": "medieval_buildings",
+          "modId": "neoforge",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1.2.7-beta,)"
+        },
+        {
+          "de": "medieval_buildings",
+          "modId": "minecraft",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1.2, 26.2)"
+        }
+      ],
+      "primeira_vez": "2026-11-29T20:15:01-03:00",
+      "projeto_modrinth": "medieval-buildings"
+    },
+    {
+      "nome": "medieval_end-neoforge-26.1.2-1.2.1.jar",
+      "ids": [
+        "medieval_end"
+      ],
+      "versao": "1.2.1",
+      "nome_exibicao": "Medieval Buildings [The End Edition]",
+      "sha256": "7fd2a33aaf4bea6ef5b7593578ce825d08d2ad2054eeea83026e0935b32747c6",
+      "tamanho": 476757,
+      "classificacao": "ambos",
+      "motivo_classificacao": "Modrinth: cliente required, servidor required",
+      "url": "https://raw.githubusercontent.com/Guihe/pj-launcher-modpack/main/mods/medieval_end-neoforge-26.1.2-1.2.1.jar",
+      "origem_url": "manifesto anterior",
+      "deps": [
+        {
+          "de": "medieval_end",
+          "modId": "neoforge",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1.2.7-beta,)"
+        },
+        {
+          "de": "medieval_end",
+          "modId": "minecraft",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1.2, 26.2)"
+        }
+      ],
+      "primeira_vez": "2026-11-29T20:15:01-03:00",
+      "projeto_modrinth": "medieval-buildings-end-edition"
+    },
+    {
+      "nome": "medieval_nether-neoforge-26.1.2-1.2.1.jar",
+      "ids": [
+        "medieval_nether"
+      ],
+      "versao": "1.2.1",
+      "nome_exibicao": "Medieval Buildings [The Nether Edition]",
+      "sha256": "3cfbda6e41b021747e4157b05e8a0b88f35962ab45ec1e6aae6090624514d60f",
+      "tamanho": 542832,
+      "classificacao": "ambos",
+      "motivo_classificacao": "Modrinth: cliente required, servidor required",
+      "url": "https://raw.githubusercontent.com/Guihe/pj-launcher-modpack/main/mods/medieval_nether-neoforge-26.1.2-1.2.1.jar",
+      "origem_url": "manifesto anterior",
+      "deps": [
+        {
+          "de": "medieval_nether",
+          "modId": "neoforge",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1.2.7-beta,)"
+        },
+        {
+          "de": "medieval_nether",
+          "modId": "minecraft",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1.2, 26.2)"
+        }
+      ],
+      "primeira_vez": "2026-11-29T20:15:01-03:00",
+      "projeto_modrinth": "medieval-buildings-nether-edition"
+    },
+    {
+      "nome": "midnightlib-neoforge-1.10.0+26.1.jar",
+      "ids": [
+        "midnightlib"
+      ],
+      "versao": "1.10.0",
+      "nome_exibicao": "MidnightLib",
+      "sha256": "6673fb614e699d0fafb07ed4fc5a5b73d5d36d7220584ea41c4cf780eaf3fa8d",
+      "tamanho": 66189,
+      "classificacao": "ambos",
+      "motivo_classificacao": "Modrinth: cliente optional, servidor optional",
+      "url": "https://raw.githubusercontent.com/Guihe/pj-launcher-modpack/main/mods/midnightlib-neoforge-1.10.0%2B26.1.jar",
+      "origem_url": "manifesto anterior",
+      "deps": [
+        {
+          "de": "midnightlib",
+          "modId": "neoforge",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[20.5,)"
+        },
+        {
+          "de": "midnightlib",
+          "modId": "minecraft",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1, 26.2)"
+        }
+      ],
+      "primeira_vez": "2026-11-29T20:15:01-03:00",
+      "projeto_modrinth": "midnightlib"
+    },
+    {
+      "nome": "modernfix-neoforge-5.27.27+mc26.1.2.jar",
+      "ids": [
+        "modernfix"
+      ],
+      "versao": "5.27.27+mc26.1.2",
+      "nome_exibicao": "ModernFix",
+      "sha256": "d6e9c95e173089029c54d4985d4bd89c11260b60707a1e5cff92ec22eb078329",
+      "tamanho": 529390,
+      "classificacao": "ambos",
+      "motivo_classificacao": "Modrinth: cliente optional, servidor optional",
+      "url": "https://cdn.modrinth.com/data/nmDcB62a/versions/J49h1v4I/modernfix-neoforge-5.27.27%2Bmc26.1.2.jar",
+      "origem_url": "manifesto anterior",
+      "deps": [
+        {
+          "de": "modernfix",
+          "modId": "neoforge",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.0,)"
+        },
+        {
+          "de": "modernfix",
+          "modId": "jei",
+          "tipo": "optional",
+          "lado": "CLIENT",
+          "versao": "[15.8.0.11,)"
+        }
+      ],
+      "primeira_vez": "2026-11-29T20:15:01-03:00",
+      "projeto_modrinth": "modernfix"
+    },
+    {
+      "nome": "ModularBees-26.1.2-1.0-neoforge.jar",
+      "ids": [
+        "modularbees"
+      ],
+      "versao": "26.1.2-1.0-neoforge",
+      "nome_exibicao": "ModularBees",
+      "sha256": "cf7507503b0df266111a8ab5189e7e5da2e3cec03f17302e4eabb7a43359c00b",
+      "tamanho": 569257,
+      "classificacao": "ambos",
+      "motivo_classificacao": "adiciona texturas/modelos/idiomas (blocos, itens ou entidades)",
+      "url": "https://raw.githubusercontent.com/Guihe/pj-launcher-modpack/main/mods/ModularBees-26.1.2-1.0-neoforge.jar",
+      "origem_url": "manifesto anterior",
+      "deps": [
+        {
+          "de": "modularbees",
+          "modId": "neoforge",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1.2.59-beta,)"
+        },
+        {
+          "de": "modularbees",
+          "modId": "minecraft",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1.2,)"
+        },
+        {
+          "de": "modularbees",
+          "modId": "glodium",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1-1.2-neoforge,)"
+        },
+        {
+          "de": "modularbees",
+          "modId": "productivebees",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1.2-14.6.0,)"
+        },
+        {
+          "de": "modularbees",
+          "modId": "kubejs",
+          "tipo": "optional",
+          "lado": "BOTH",
+          "versao": "[26.1.2-8.0.2,)"
+        }
+      ],
+      "primeira_vez": "2026-11-29T20:14:59-03:00"
+    },
+    {
+      "nome": "MoogsEndStructures-universal-1.21-2.1.1.jar",
+      "ids": [
+        "mes"
+      ],
+      "versao": "2.1.1",
+      "nome_exibicao": "MoogsEndStructures",
+      "sha256": "00726445a0b2aaa9ab61ac5fa8a165280a45a0e22f1d67898d0b4934614729d5",
+      "tamanho": 2285901,
+      "classificacao": "servidor",
+      "motivo_classificacao": "Modrinth: nao suportado no cliente",
+      "url": "https://cdn.modrinth.com/data/r4PuRGfV/versions/S7bUhX4n/MoogsEndStructures-universal-1.21-2.1.1.jar",
+      "origem_url": "modrinth",
+      "deps": [
+        {
+          "de": "mes",
+          "modId": "moogs_structures",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[1.1.0,)"
+        }
+      ],
+      "primeira_vez": "2026-11-29T20:14:59-03:00",
+      "projeto_modrinth": "mes-moogs-end-structures"
+    },
+    {
+      "nome": "MoogsMineshaftsReimagined-universal-1.21-1.1.0.jar",
+      "ids": [
+        "mmr"
+      ],
+      "versao": "1.1.0",
+      "nome_exibicao": "MoogsMineshaftsReimagined",
+      "sha256": "b61ce4ebc26edaec74bdf7a19a9128b46f943d45aa04b29abc74419b9ceec9b4",
+      "tamanho": 5067871,
+      "classificacao": "servidor",
+      "motivo_classificacao": "Modrinth: nao suportado no cliente",
+      "url": "https://cdn.modrinth.com/data/z25hqseO/versions/JJc7pNHb/MoogsMineshaftsReimagined-universal-1.21-1.1.0.jar",
+      "origem_url": "modrinth",
+      "deps": [
+        {
+          "de": "mmr",
+          "modId": "moogs_structures",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[3.4.0,)"
+        }
+      ],
+      "primeira_vez": "2026-11-29T20:14:59-03:00",
+      "projeto_modrinth": "mmr-moogs-mineshafts-reimagined"
+    },
+    {
+      "nome": "MoogsNetherStructures-universal-1.21-3.1.1.jar",
+      "ids": [
+        "mns"
+      ],
+      "versao": "3.1.1",
+      "nome_exibicao": "MoogsNetherStructures",
+      "sha256": "46e0506264bd66df1ec6fb031f75d6b7f4660ad5f874b5df446dc1a3beebe7f6",
+      "tamanho": 3916038,
+      "classificacao": "servidor",
+      "motivo_classificacao": "Modrinth: nao suportado no cliente",
+      "url": "https://cdn.modrinth.com/data/nGUXvjTa/versions/OLTqXnsN/MoogsNetherStructures-universal-1.21-3.1.1.jar",
+      "origem_url": "modrinth",
+      "deps": [
+        {
+          "de": "mns",
+          "modId": "moogs_structures",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[3.3.0,)"
+        }
+      ],
+      "primeira_vez": "2026-11-29T20:14:59-03:00",
+      "projeto_modrinth": "mns-moogs-nether-structures"
+    },
+    {
+      "nome": "MoogsOceanStructures-universal-1.21-1.1.1.jar",
+      "ids": [
+        "mos"
+      ],
+      "versao": "1.1.1",
+      "nome_exibicao": "MoogsOceanStructures",
+      "sha256": "9a6010b3f8776ab3cf6218da05a0176d0548ad88f046915e4f1578e687615228",
+      "tamanho": 1590700,
+      "classificacao": "servidor",
+      "motivo_classificacao": "Modrinth: nao suportado no cliente",
+      "url": "https://cdn.modrinth.com/data/ZKBkklMv/versions/QfMITqh9/MoogsOceanStructures-universal-1.21-1.1.1.jar",
+      "origem_url": "modrinth",
+      "deps": [
+        {
+          "de": "mos",
+          "modId": "moogs_structures",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[1.0.0,)"
+        }
+      ],
+      "primeira_vez": "2026-11-29T20:14:59-03:00",
+      "projeto_modrinth": "mos-moogs-ocean-structures"
+    },
+    {
+      "nome": "MoogsSoaringStructures-universal-1.21-2.2.0.jar",
+      "ids": [
+        "mss"
+      ],
+      "versao": "2.2.0",
+      "nome_exibicao": "MoogsSoaringStructures",
+      "sha256": "2caca5b2dab3ea4541eb3207bab9d5efcc034e3bf7d89788fd95d7b582d24ed2",
+      "tamanho": 5022443,
+      "classificacao": "servidor",
+      "motivo_classificacao": "Modrinth: nao suportado no cliente",
+      "url": "https://cdn.modrinth.com/data/RJCLIx7k/versions/O20bIWkj/MoogsSoaringStructures-universal-1.21-2.2.0.jar",
+      "origem_url": "modrinth",
+      "deps": [
+        {
+          "de": "mss",
+          "modId": "moogs_structures",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[3.0.0,)"
+        }
+      ],
+      "primeira_vez": "2026-11-29T20:14:59-03:00",
+      "projeto_modrinth": "mss-moogs-soaring-structures"
+    },
+    {
+      "nome": "MoogsStructureLib-neoforge-26.1.2-3.4.2.jar",
+      "ids": [
+        "moogs_structures"
+      ],
+      "versao": "3.4.2",
+      "nome_exibicao": "Moog's Structure Lib",
+      "sha256": "76534ab157aa32100fb985d41cb4dd5640a96dcfa8cd03e0762e7234e7511f5e",
+      "tamanho": 1097251,
+      "classificacao": "servidor",
+      "motivo_classificacao": "Modrinth: nao suportado no cliente",
+      "url": "https://cdn.modrinth.com/data/1oUDhxuy/versions/xK8AFMA5/MoogsStructureLib-neoforge-26.1.2-3.4.2.jar",
+      "origem_url": "modrinth",
+      "deps": [
+        {
+          "de": "moogs_structures",
+          "modId": "minecraft",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1.0,26.1.2]"
+        },
+        {
+          "de": "moogs_structures",
+          "modId": "neoforge",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1.0.0-beta,)"
+        }
+      ],
+      "embutidos": [
+        {
+          "arquivo": "mixinextras-neoforge-0.5.3.jar",
+          "ids": [
+            "mixinextras.neoforge"
+          ],
+          "versao": "",
+          "deps": []
+        }
+      ],
+      "primeira_vez": "2026-11-29T20:14:59-03:00",
+      "projeto_modrinth": "moogs-structure-lib"
+    },
+    {
+      "nome": "more_lights-1.4-neoforge-26.2.jar",
+      "ids": [
+        "more_lights"
+      ],
+      "versao": "1.4",
+      "nome_exibicao": "More Lights",
+      "sha256": "7f75ade5f205fc326db0297b435b372f360681f29cfa6f974c7af8dabbf7e023",
+      "tamanho": 722813,
+      "classificacao": "ambos",
+      "motivo_classificacao": "Modrinth: cliente required, servidor required",
+      "url": "https://raw.githubusercontent.com/Guihe/pj-launcher-modpack/main/mods/more_lights-1.4-neoforge-26.2.jar",
+      "origem_url": "manifesto anterior",
+      "deps": [
+        {
+          "de": "more_lights",
+          "modId": "neoforge",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1.0.1-beta,)"
+        },
+        {
+          "de": "more_lights",
+          "modId": "minecraft",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1, 26.3)"
+        }
+      ],
+      "primeira_vez": "2026-11-29T20:15:01-03:00",
+      "projeto_modrinth": "more-lights"
+    },
+    {
+      "nome": "NeoEnchant-5.15.1.jar",
+      "ids": [
+        "mr_neoenchant"
+      ],
+      "versao": "5.15.1",
+      "nome_exibicao": "NeoEnchant",
+      "sha256": "92e845066c2cb381fefb6d543630688d1ed164a617d42883fdf71d7bc79bc1dd",
+      "tamanho": 742690,
+      "classificacao": "ambos",
+      "motivo_classificacao": "Modrinth: cliente optional, servidor required",
+      "url": "https://cdn.modrinth.com/data/BynmO8IO/versions/s9HzePgb/NeoEnchant-5.15.1.jar",
+      "origem_url": "modrinth",
+      "primeira_vez": "2026-11-29T20:14:59-03:00",
+      "projeto_modrinth": "neoenchant"
+    },
+    {
+      "nome": "norollback-2.2.0+26.3.jar",
+      "ids": [
+        "mr_norollback"
+      ],
+      "versao": "2.2.0",
+      "nome_exibicao": "NoRollback",
+      "sha256": "eea8a51fc50f2724525b320d2394f767a6c124a7db8f3a433dbcd1071437d0fd",
+      "tamanho": 67296,
+      "classificacao": "ambos",
+      "motivo_classificacao": "Modrinth: cliente optional, servidor required",
+      "url": "https://cdn.modrinth.com/data/K4Ytaql5/versions/Cct3hGkt/norollback-2.2.0%2B26.3.jar",
+      "origem_url": "modrinth",
+      "primeira_vez": "2026-11-29T20:15:01-03:00",
+      "projeto_modrinth": "norollback"
+    },
+    {
+      "nome": "NotEnoughTrials-1.21.11-v6.0.jar",
+      "ids": [
+        "notenoughtrials"
+      ],
+      "versao": "6.0",
+      "nome_exibicao": "Not Enough Trials",
+      "sha256": "edd3ae321454694eb9d9a857a6f3e6c729ede53b3b5292b5757d1d9217b21b75",
+      "tamanho": 5068087,
+      "classificacao": "ambos",
+      "motivo_classificacao": "Modrinth: cliente optional, servidor required",
+      "url": "https://raw.githubusercontent.com/Guihe/pj-launcher-modpack/main/mods/NotEnoughTrials-1.21.11-v6.0.jar",
+      "origem_url": "manifesto anterior",
+      "deps": [
+        {
+          "de": "notenoughtrials",
+          "modId": "neoforge",
+          "tipo": "optional",
+          "lado": "BOTH",
+          "versao": "[21.11,)"
+        },
+        {
+          "de": "notenoughtrials",
+          "modId": "minecraft",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[1.21.11,26.1.2]"
+        }
+      ],
+      "primeira_vez": "2026-11-29T20:14:59-03:00",
+      "projeto_modrinth": "not-enough-trials"
+    },
+    {
+      "nome": "Nullscape_26.1.2_v1.2.20.jar",
+      "ids": [
+        "nullscape"
+      ],
+      "versao": "1.2.20",
+      "nome_exibicao": "Nullscape",
+      "sha256": "fcbf81f4a1e683242b269c1d09bf7cd274d58072ce5571c634cb8c5e8f6fe128",
+      "tamanho": 346778,
+      "classificacao": "ambos",
+      "motivo_classificacao": "Modrinth: cliente optional, servidor required",
+      "url": "https://raw.githubusercontent.com/Guihe/pj-launcher-modpack/main/mods/Nullscape_26.1.2_v1.2.20.jar",
+      "origem_url": "manifesto anterior",
+      "deps": [
+        {
+          "de": "nullscape",
+          "modId": "minecraft",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1,)"
+        }
+      ],
+      "primeira_vez": "2026-11-29T20:14:59-03:00",
+      "projeto_modrinth": "nullscape"
+    },
+    {
+      "nome": "packetfixer-neoforge-3.3.4-26.1.jar",
+      "ids": [
+        "packetfixer"
+      ],
+      "versao": "3.3.4",
+      "nome_exibicao": "PacketFixer",
+      "sha256": "20b292a42573995efb6b1842114476dd934c3b8edfe478a0af3327a21419c69a",
+      "tamanho": 29133,
+      "classificacao": "ambos",
+      "motivo_classificacao": "Modrinth: cliente optional, servidor optional",
+      "url": "https://www.curseforge.com/api/v1/mods/689467/files/7812297/download",
+      "origem_url": "manifesto anterior",
+      "deps": [
+        {
+          "de": "packetfixer",
+          "modId": "neoforge",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[0,)"
+        },
+        {
+          "de": "packetfixer",
+          "modId": "minecraft",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1,26.2)"
+        }
+      ],
+      "primeira_vez": "2026-11-29T20:15:01-03:00",
+      "projeto_modrinth": "packet-fixer"
+    },
+    {
+      "nome": "paladins-neoforge-3.1.3.002+26.1.2.jar",
+      "ids": [
+        "paladins"
+      ],
+      "versao": "3.1.3.002",
+      "nome_exibicao": "Paladins & Priests (RPG Series)",
+      "sha256": "b28276744c5d41fa3a9b62ee20584c617b1a30962f19152d2fecf4b5e111bf59",
+      "tamanho": 3107395,
+      "classificacao": "ambos",
+      "motivo_classificacao": "Modrinth: cliente required, servidor required",
+      "url": "https://raw.githubusercontent.com/Guihe/pj-launcher-modpack/main/mods/paladins-neoforge-3.1.3.002%2B26.1.2.jar",
+      "origem_url": "manifesto anterior",
+      "deps": [
+        {
+          "de": "paladins",
+          "modId": "neoforge",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1,)"
+        },
+        {
+          "de": "paladins",
+          "modId": "minecraft",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1,)"
+        },
+        {
+          "de": "paladins",
+          "modId": "armor_model_api",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[1.1.0,)"
+        },
+        {
+          "de": "paladins",
+          "modId": "spell_engine",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[1.10.5,)"
+        },
+        {
+          "de": "paladins",
+          "modId": "runes",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[1.3.2,)"
+        }
+      ],
+      "primeira_vez": "2026-11-29T20:15:01-03:00",
+      "projeto_modrinth": "paladins-and-priests"
+    },
+    {
+      "nome": "PlacablePlants-Expanded-NeoForge-26.1.x-v1.1.0.jar",
+      "ids": [
+        "placeable"
+      ],
+      "versao": "1.1.0",
+      "nome_exibicao": "Placeable Plants: Expanded",
+      "sha256": "14c3257e586e6593960a3fcab751aefae7e9d6fbbb1e38ba37edba9ed6304fa5",
+      "tamanho": 111226,
+      "classificacao": "ambos",
+      "motivo_classificacao": "adiciona texturas/modelos/idiomas (blocos, itens ou entidades)",
+      "url": "https://raw.githubusercontent.com/Guihe/pj-launcher-modpack/main/mods/PlacablePlants-Expanded-NeoForge-26.1.x-v1.1.0.jar",
+      "origem_url": "manifesto anterior",
+      "deps": [
+        {
+          "de": "placeable",
+          "modId": "neoforge",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1.0,)"
+        },
+        {
+          "de": "placeable",
+          "modId": "minecraft",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1,26.2)"
+        }
+      ],
+      "primeira_vez": "2026-11-29T20:14:59-03:00"
+    },
+    {
+      "nome": "Placebo-26.1.2-10.0.2.jar",
+      "ids": [
+        "placebo"
+      ],
+      "versao": "10.0.2",
+      "nome_exibicao": "Placebo",
+      "sha256": "a328ba5ec1b291e2afd87f42ad43491f55dcdd353ee757e96c2e02c3c0a34b3a",
+      "tamanho": 363015,
+      "classificacao": "ambos",
+      "motivo_classificacao": "Modrinth: cliente optional, servidor optional",
+      "url": "https://cdn.modrinth.com/data/tCkE8p2N/versions/c4uzJQYp/Placebo-26.1.2-10.0.2.jar",
+      "origem_url": "manifesto anterior",
+      "deps": [
+        {
+          "de": "placebo",
+          "modId": "minecraft",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1.2,)"
+        },
+        {
+          "de": "placebo",
+          "modId": "neoforge",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1.2.64-beta,)"
+        }
+      ],
+      "primeira_vez": "2026-11-29T20:14:59-03:00",
+      "projeto_modrinth": "placebo"
+    },
+    {
+      "nome": "PlayerAnimationLibMerged-1.2.9+mc.26.1.jar",
+      "ids": [
+        "player_animation_library"
+      ],
+      "versao": "1.2.9+mc.26.1",
+      "nome_exibicao": "Player Animation Library",
+      "sha256": "17c0b0e40ab7c5f3b93655567d7f6e6dfdc630a2e45f573848e14ba87ff5d277",
+      "tamanho": 401515,
+      "classificacao": "ambos",
+      "motivo_classificacao": "Modrinth: cliente required, servidor optional",
+      "url": "https://raw.githubusercontent.com/Guihe/pj-launcher-modpack/main/mods/PlayerAnimationLibMerged-1.2.9%2Bmc.26.1.jar",
+      "origem_url": "manifesto anterior",
+      "deps": [
+        {
+          "de": "player_animation_library",
+          "modId": "neoforge",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1.0.1-beta,)"
+        },
+        {
+          "de": "player_animation_library",
+          "modId": "minecraft",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1,)"
+        }
+      ],
+      "embutidos": [
+        {
+          "arquivo": "services-1.2.8.jar",
+          "ids": [],
+          "versao": "",
+          "deps": []
+        },
+        {
+          "arquivo": "parser-6.2.0.jar",
+          "ids": [],
+          "versao": "",
+          "deps": []
+        },
+        {
+          "arquivo": "lexer-6.2.0.jar",
+          "ids": [],
+          "versao": "",
+          "deps": []
+        },
+        {
+          "arquivo": "runtime-6.2.0.jar",
+          "ids": [],
+          "versao": "",
+          "deps": []
+        }
+      ],
+      "primeira_vez": "2026-11-29T20:14:59-03:00",
+      "projeto_modrinth": "player-animation-library"
+    },
+    {
+      "nome": "PlayerRevive_NEOFORGE_v2.1.2_mc26.1.2.jar",
+      "ids": [
+        "playerrevive"
+      ],
+      "versao": "2.1.2",
+      "nome_exibicao": "PlayerRevive",
+      "sha256": "08d530466939f1017fa5ae96fe9c520e12c68eceb76cffdef863131c9b3ac731",
+      "tamanho": 5305936,
+      "classificacao": "ambos",
+      "motivo_classificacao": "Modrinth: cliente required, servidor required",
+      "url": "https://raw.githubusercontent.com/Guihe/pj-launcher-modpack/main/mods/PlayerRevive_NEOFORGE_v2.1.2_mc26.1.2.jar",
+      "origem_url": "manifesto anterior",
+      "deps": [
+        {
+          "de": "playerrevive",
+          "modId": "neoforge",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1.2.10-beta,)"
+        },
+        {
+          "de": "playerrevive",
+          "modId": "minecraft",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1.2,)"
+        },
+        {
+          "de": "playerrevive",
+          "modId": "creativecore",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[2.14.10,)"
+        }
+      ],
+      "primeira_vez": "2026-11-29T20:14:59-03:00",
+      "projeto_modrinth": "playerrevive"
+    },
+    {
+      "nome": "productivebees-26.1.2-15.5.0.jar",
+      "ids": [
+        "productivebees"
+      ],
+      "versao": "26.1.2-15.5.0",
+      "nome_exibicao": "Productive Bees",
+      "sha256": "72b874462ad4ebbc32160887f771cec52b6489df38581b165468db57b1acbb97",
+      "tamanho": 5914520,
+      "classificacao": "ambos",
+      "motivo_classificacao": "adiciona texturas/modelos/idiomas (blocos, itens ou entidades)",
+      "url": "https://raw.githubusercontent.com/Guihe/pj-launcher-modpack/main/mods/productivebees-26.1.2-15.5.0.jar",
+      "origem_url": "manifesto anterior",
+      "deps": [
+        {
+          "de": "productivebees",
+          "modId": "neoforge",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1.2.59-beta,)"
+        },
+        {
+          "de": "productivebees",
+          "modId": "minecraft",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1,]"
+        },
+        {
+          "de": "productivebees",
+          "modId": "productivelib",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1.2-0.4.10,26.1.2-0.5.0)"
+        },
+        {
+          "de": "productivebees",
+          "modId": "geckolib",
+          "tipo": "optional",
+          "lado": "BOTH",
+          "versao": "[5.5.1,)"
+        }
+      ],
+      "embutidos": [
+        {
+          "arquivo": "productivelib-26.1.2-0.4.10.jar",
+          "ids": [
+            "productivelib"
+          ],
+          "versao": "26.1.2-0.4.10",
+          "deps": [
+            {
+              "de": "productivelib",
+              "modId": "neoforge",
+              "tipo": "required",
+              "lado": "BOTH",
+              "versao": "[26.1.2.10-beta,)"
+            },
+            {
+              "de": "productivelib",
+              "modId": "minecraft",
+              "tipo": "required",
+              "lado": "BOTH",
+              "versao": "[26.1.2]"
+            }
+          ]
+        }
+      ],
+      "primeira_vez": "2026-11-29T20:15:02-03:00"
+    },
+    {
+      "nome": "puzzleslib-v26.1.16-mc26.1.x+neoforge.jar",
+      "ids": [
+        "puzzleslib"
+      ],
+      "versao": "26.1.16",
+      "nome_exibicao": "Puzzles Lib",
+      "sha256": "129df40bd8f4dd95eb22e401ba8f1b7c8057ebe680038db64b887995b3b6270f",
+      "tamanho": 1077103,
+      "classificacao": "ambos",
+      "motivo_classificacao": "Modrinth: cliente optional, servidor optional",
+      "url": "https://raw.githubusercontent.com/Guihe/pj-launcher-modpack/main/mods/puzzleslib-v26.1.16-mc26.1.x%2Bneoforge.jar",
+      "origem_url": "manifesto anterior",
+      "deps": [
+        {
+          "de": "puzzleslib",
+          "modId": "minecraft",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1,26.2)"
+        },
+        {
+          "de": "puzzleslib",
+          "modId": "neoforge",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1.2.99,)"
+        }
+      ],
+      "primeira_vez": "2026-11-29T20:15:02-03:00",
+      "projeto_modrinth": "puzzles-lib"
+    },
+    {
+      "nome": "quick-pack-neoforge-1.5.1+26.1.2.jar",
+      "ids": [
+        "quick_pack"
+      ],
+      "versao": "1.5.1",
+      "nome_exibicao": "quick-pack",
+      "sha256": "6457af008f9c8d32420c7b1053fd99c8399d7a47c6e021348b13b7674146110d",
+      "tamanho": 21768,
+      "classificacao": "ambos",
+      "motivo_classificacao": "Modrinth: cliente optional, servidor optional",
+      "url": "https://cdn.modrinth.com/data/pSISfJ4O/versions/ZUiulvtg/quick-pack-neoforge-1.5.1%2B26.1.2.jar",
+      "origem_url": "manifesto anterior",
+      "primeira_vez": "2026-11-29T20:15:02-03:00",
+      "projeto_modrinth": "quick-pack"
+    },
+    {
+      "nome": "ranged_weapon_api-neoforge-4.0.0+26.1.2.jar",
+      "ids": [
+        "ranged_weapon_api"
+      ],
+      "versao": "4.0.0",
+      "nome_exibicao": "RangedWeaponAPI",
+      "sha256": "0f2b46880702d98f706ba7265dfa6962f3a79d6a31a1a695afaabf5b1bf5fced",
+      "tamanho": 159886,
+      "classificacao": "ambos",
+      "motivo_classificacao": "Modrinth: cliente required, servidor required",
+      "url": "https://raw.githubusercontent.com/Guihe/pj-launcher-modpack/main/mods/ranged_weapon_api-neoforge-4.0.0%2B26.1.2.jar",
+      "origem_url": "manifesto anterior",
+      "deps": [
+        {
+          "de": "ranged_weapon_api",
+          "modId": "neoforge",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1,)"
+        },
+        {
+          "de": "ranged_weapon_api",
+          "modId": "minecraft",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1,)"
+        }
+      ],
+      "primeira_vez": "2026-11-29T20:15:02-03:00",
+      "projeto_modrinth": "ranged-weapon-api"
+    },
+    {
+      "nome": "rechiseled-1.2.6-neoforge-mc26.1.jar",
+      "ids": [
+        "rechiseled"
+      ],
+      "versao": "1.2.6",
+      "nome_exibicao": "Rechiseled",
+      "sha256": "3960da291c537e31f8bfca39664338bf95c794f67bfaf3de064ec1b85479f991",
+      "tamanho": 11927954,
+      "classificacao": "ambos",
+      "motivo_classificacao": "Modrinth: cliente required, servidor required",
+      "url": "https://raw.githubusercontent.com/Guihe/pj-launcher-modpack/main/mods/rechiseled-1.2.6-neoforge-mc26.1.jar",
+      "origem_url": "manifesto anterior",
+      "deps": [
+        {
+          "de": "rechiseled",
+          "modId": "neoforge",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "*"
+        },
+        {
+          "de": "rechiseled",
+          "modId": "minecraft",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1,26.2)"
+        },
+        {
+          "de": "rechiseled",
+          "modId": "supermartijn642corelib",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[1.1.20,1.2.0)"
+        },
+        {
+          "de": "rechiseled",
+          "modId": "supermartijn642configlib",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[1.1.6,)"
+        },
+        {
+          "de": "rechiseled",
+          "modId": "fusion",
+          "tipo": "required",
+          "lado": "CLIENT",
+          "versao": "[1.2.12,)"
+        }
+      ],
+      "primeira_vez": "2026-11-29T20:15:02-03:00",
+      "projeto_modrinth": "rechiseled"
+    },
+    {
+      "nome": "refurbished_furniture-neoforge-26.1.2-1.0.23.jar",
+      "ids": [
+        "refurbished_furniture"
+      ],
+      "versao": "1.0.23",
+      "nome_exibicao": "MrCrayfish's Furniture Mod: Refurbished",
+      "sha256": "99a37904af456655e05737b64e38211a36167c4d907c4d2d05fa9a877a5c6abf",
+      "tamanho": 7308119,
+      "classificacao": "ambos",
+      "motivo_classificacao": "adiciona texturas/modelos/idiomas (blocos, itens ou entidades)",
+      "url": "https://raw.githubusercontent.com/Guihe/pj-launcher-modpack/main/mods/refurbished_furniture-neoforge-26.1.2-1.0.23.jar",
+      "origem_url": "manifesto anterior",
+      "deps": [
+        {
+          "de": "refurbished_furniture",
+          "modId": "neoforge",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1.2,)"
+        },
+        {
+          "de": "refurbished_furniture",
+          "modId": "minecraft",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1.2,)"
+        },
+        {
+          "de": "refurbished_furniture",
+          "modId": "framework",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[0.13.22,)"
+        },
+        {
+          "de": "refurbished_furniture",
+          "modId": "jei",
+          "tipo": "optional",
+          "lado": "BOTH",
+          "versao": "[29.5.0.24,)"
+        }
+      ],
+      "primeira_vez": "2026-11-29T20:15:02-03:00"
+    },
+    {
+      "nome": "ResourcefulConfig-4.0.1.jar",
+      "ids": [
+        "resourcefulconfig"
+      ],
+      "versao": "4.0.1",
+      "nome_exibicao": "Resourcefulconfig",
+      "sha256": "c2725f7f2f077f2746acfc5fad997d8510319425c45ee4c1a2ea8d968db324f1",
+      "tamanho": 419772,
+      "classificacao": "ambos",
+      "motivo_classificacao": "Modrinth: cliente optional, servidor optional",
+      "url": "https://cdn.modrinth.com/data/M1953qlQ/versions/BLREkCgZ/ResourcefulConfig-4.0.1.jar",
+      "origem_url": "modrinth",
+      "deps": [
+        {
+          "de": "resourcefulconfig",
+          "modId": "neoforge",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1.0.1-beta,)"
+        }
+      ],
+      "primeira_vez": "2026-11-29T20:14:59-03:00",
+      "projeto_modrinth": "resourceful-config"
+    },
+    {
+      "nome": "ResourcefulLib-4.0.1.jar",
+      "ids": [
+        "resourcefullib"
+      ],
+      "versao": "4.0.1",
+      "nome_exibicao": "Resourceful Lib",
+      "sha256": "4ccedbc89c82a73132eb3a83a5dd3b1923c62d1373aa5cd707780dc5160e9e15",
+      "tamanho": 447035,
+      "classificacao": "ambos",
+      "motivo_classificacao": "Modrinth: cliente required, servidor required",
+      "url": "https://raw.githubusercontent.com/Guihe/pj-launcher-modpack/main/mods/ResourcefulLib-4.0.1.jar",
+      "origem_url": "manifesto anterior",
+      "deps": [
+        {
+          "de": "resourcefullib",
+          "modId": "neoforge",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[21.11.0-beta,)"
+        },
+        {
+          "de": "resourcefullib",
+          "modId": "minecraft",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[1.21.11,)"
+        }
+      ],
+      "embutidos": [
+        {
+          "arquivo": "bytecodecs-1.1.3.jar",
+          "ids": [],
+          "versao": "",
+          "deps": []
+        },
+        {
+          "arquivo": "yabn-1.0.3.jar",
+          "ids": [],
+          "versao": "",
+          "deps": []
+        }
+      ],
+      "primeira_vez": "2026-11-29T20:14:59-03:00",
+      "projeto_modrinth": "resourceful-lib"
+    },
+    {
+      "nome": "revive_through_grass-0.1.1+26.1.2-NeoForge.jar",
+      "ids": [
+        "revive_through_grass"
+      ],
+      "versao": "0.1.1+26.1.2-NeoForge",
+      "nome_exibicao": "Revive Through Grass!",
+      "sha256": "da5ce2cb660d4fb7386c4f7b4b9efe76c0fd7aed1a930bf4c0042a1cd39b0bdf",
+      "tamanho": 125477,
+      "classificacao": "ambos",
+      "motivo_classificacao": "Modrinth: cliente required, servidor required",
+      "url": "https://raw.githubusercontent.com/Guihe/pj-launcher-modpack/main/mods/revive_through_grass-0.1.1%2B26.1.2-NeoForge.jar",
+      "origem_url": "manifesto anterior",
+      "deps": [
+        {
+          "de": "revive_through_grass",
+          "modId": "neoforge",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1.2.10-beta,)"
+        },
+        {
+          "de": "revive_through_grass",
+          "modId": "minecraft",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1.2,26.1.3)"
+        },
+        {
+          "de": "revive_through_grass",
+          "modId": "playerrevive",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[2.1.2,)"
+        },
+        {
+          "de": "revive_through_grass",
+          "modId": "creativecore",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[2.14.16,)"
+        },
+        {
+          "de": "revive_through_grass",
+          "modId": "yet_another_config_lib_v3",
+          "tipo": "required",
+          "lado": "CLIENT",
+          "versao": "[3.9.5,4.0.0)"
+        }
+      ],
+      "primeira_vez": "2026-11-29T20:15:02-03:00",
+      "projeto_modrinth": "revive-through-grass"
+    },
+    {
+      "nome": "rogues-neoforge-3.1.3.002+26.1.2.jar",
+      "ids": [
+        "rogues"
+      ],
+      "versao": "3.1.3.002",
+      "nome_exibicao": "Rogues & Warriors (RPG Series)",
+      "sha256": "6405fa86bf4c168cfd3f5c70424adf034ed11bf7aedddadc6eaf5cf655b1777c",
+      "tamanho": 1781205,
+      "classificacao": "ambos",
+      "motivo_classificacao": "Modrinth: cliente required, servidor required",
+      "url": "https://raw.githubusercontent.com/Guihe/pj-launcher-modpack/main/mods/rogues-neoforge-3.1.3.002%2B26.1.2.jar",
+      "origem_url": "manifesto anterior",
+      "deps": [
+        {
+          "de": "rogues",
+          "modId": "neoforge",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1,)"
+        },
+        {
+          "de": "rogues",
+          "modId": "minecraft",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1,)"
+        },
+        {
+          "de": "rogues",
+          "modId": "armor_model_api",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[1.1.0,)"
+        },
+        {
+          "de": "rogues",
+          "modId": "spell_engine",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[1.10.5,)"
+        },
+        {
+          "de": "rogues",
+          "modId": "structure_pool_api",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "*"
+        }
+      ],
+      "primeira_vez": "2026-11-29T20:15:03-03:00",
+      "projeto_modrinth": "rogues-and-warriors"
+    },
+    {
+      "nome": "rpg_irons_compat-26.1.2-1.0.0.jar",
+      "ids": [
+        "rpg_irons_compat"
+      ],
+      "versao": "26.1.2-1.0.0",
+      "nome_exibicao": "RPG Series x Iron's Spells Compat",
+      "sha256": "30b68e2a16928dd4f398fea16d07725930334b9d064876187ad5a108b53d4a45",
+      "tamanho": 150578,
+      "classificacao": "ambos",
+      "motivo_classificacao": "adiciona texturas/modelos/idiomas (blocos, itens ou entidades)",
+      "url": "https://github.com/Guihe/pj-launcher-modpack/releases/download/biblioteca/rpg_irons_compat-26.1.2-1.0.0.jar",
+      "origem_url": "github-release",
+      "deps": [
+        {
+          "de": "rpg_irons_compat",
+          "modId": "neoforge",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1.2.0,)"
+        },
+        {
+          "de": "rpg_irons_compat",
+          "modId": "minecraft",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1.2,26.2)"
+        },
+        {
+          "de": "rpg_irons_compat",
+          "modId": "irons_spellbooks",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1.2-3.16.4,)"
+        },
+        {
+          "de": "rpg_irons_compat",
+          "modId": "spell_engine",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[1.10.9,1.11)"
+        },
+        {
+          "de": "rpg_irons_compat",
+          "modId": "spell_power",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[1.6.2,1.7)"
+        },
+        {
+          "de": "rpg_irons_compat",
+          "modId": "paladins",
+          "tipo": "optional",
+          "lado": "BOTH",
+          "versao": "[3.1.3,)"
+        },
+        {
+          "de": "rpg_irons_compat",
+          "modId": "wizards",
+          "tipo": "optional",
+          "lado": "BOTH",
+          "versao": "[3.1.3,)"
+        },
+        {
+          "de": "rpg_irons_compat",
+          "modId": "rogues",
+          "tipo": "optional",
+          "lado": "BOTH",
+          "versao": "[3.1.3,)"
+        },
+        {
+          "de": "rpg_irons_compat",
+          "modId": "archers",
+          "tipo": "optional",
+          "lado": "BOTH",
+          "versao": "[3.1.3,)"
+        },
+        {
+          "de": "rpg_irons_compat",
+          "modId": "ranged_weapon_api",
+          "tipo": "optional",
+          "lado": "BOTH",
+          "versao": "[4.0.0,)"
+        }
+      ],
+      "primeira_vez": "2026-11-29T20:15:03-03:00"
+    },
+    {
+      "nome": "runes-neoforge-1.3.2+26.1.2.jar",
+      "ids": [
+        "runes"
+      ],
+      "versao": "1.3.2",
+      "nome_exibicao": "Runes",
+      "sha256": "2ebc69b184ffa3d3f9b530063552ee8f5a50fb2c9dd3b61f453670b3f3a5d72b",
+      "tamanho": 389115,
+      "classificacao": "ambos",
+      "motivo_classificacao": "Modrinth: cliente required, servidor required",
+      "url": "https://raw.githubusercontent.com/Guihe/pj-launcher-modpack/main/mods/runes-neoforge-1.3.2%2B26.1.2.jar",
+      "origem_url": "manifesto anterior",
+      "deps": [
+        {
+          "de": "runes",
+          "modId": "neoforge",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1,)"
+        },
+        {
+          "de": "runes",
+          "modId": "minecraft",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1,)"
+        }
+      ],
+      "embutidos": [
+        {
+          "arquivo": "bundle-api-3.0.0+26.1.2-neoforge.jar",
+          "ids": [
+            "bundleapi"
+          ],
+          "versao": "3.0.0",
+          "deps": [
+            {
+              "de": "bundleapi",
+              "modId": "neoforge",
+              "tipo": "required",
+              "lado": "BOTH",
+              "versao": "[26.1,)"
+            },
+            {
+              "de": "bundleapi",
+              "modId": "minecraft",
+              "tipo": "required",
+              "lado": "BOTH",
+              "versao": "[26.1,)"
+            }
+          ]
+        }
+      ],
+      "primeira_vez": "2026-11-29T20:15:03-03:00",
+      "projeto_modrinth": "runes"
+    },
+    {
+      "nome": "ScalableLux-0.2.0+neoforge.cd0897f-all.jar",
+      "ids": [
+        "scalablelux"
+      ],
+      "versao": "0.2.0+neoforge.cd0897f",
+      "nome_exibicao": "ScalableLux",
+      "sha256": "c0ab35ba7e01cfe877d87ff616bf8bc3b2158ca4b8e7100d70bffaf1e8d81fa1",
+      "tamanho": 184270,
+      "classificacao": "ambos",
+      "motivo_classificacao": "Modrinth: cliente optional, servidor optional",
+      "url": "https://cdn.modrinth.com/data/Ps1zyz6x/versions/yUKGUtvc/ScalableLux-0.2.0%2Bneoforge.cd0897f-all.jar",
+      "origem_url": "manifesto anterior",
+      "deps": [
+        {
+          "de": "scalablelux",
+          "modId": "minecraft",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1-rc-3,)"
+        }
+      ],
+      "primeira_vez": "2026-11-29T20:14:59-03:00",
+      "projeto_modrinth": "scalablelux"
+    },
+    {
+      "nome": "servercore-neoforge-1.5.19+26.1.2.jar",
+      "ids": [
+        "servercore"
+      ],
+      "versao": "1.5.19+26.1.2",
+      "nome_exibicao": "ServerCore",
+      "sha256": "9de2abdedd8e2fac7244e9c98ce88a2d3fa8e95a82e136ca48b3fa7e48e85d21",
+      "tamanho": 1471418,
+      "classificacao": "servidor",
+      "motivo_classificacao": "Modrinth: nao suportado no cliente",
+      "url": "https://cdn.modrinth.com/data/4WWQxlQP/versions/TzrJj0Fc/servercore-neoforge-1.5.19%2B26.1.2.jar",
+      "origem_url": "modrinth",
+      "deps": [
+        {
+          "de": "servercore",
+          "modId": "minecraft",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1,)"
+        },
+        {
+          "de": "servercore",
+          "modId": "neoforge",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1.2.22-beta,)"
+        }
+      ],
+      "embutidos": [
+        {
+          "arquivo": "dazzleconf-ext-snakeyaml-1.3.0-M2.jar",
+          "ids": [],
+          "versao": "",
+          "deps": []
+        },
+        {
+          "arquivo": "dazzleconf-core-1.3.0-M2.jar",
+          "ids": [],
+          "versao": "",
+          "deps": []
+        },
+        {
+          "arquivo": "snakeyaml-2.6.jar",
+          "ids": [],
+          "versao": "",
+          "deps": []
+        }
+      ],
+      "primeira_vez": "2026-11-29T20:15:03-03:00",
+      "projeto_modrinth": "servercore"
+    },
+    {
+      "nome": "shogi-neoforge-26.1.2-26.1.2.12.jar",
+      "ids": [
+        "shogi"
+      ],
+      "versao": "26.1.2.12",
+      "nome_exibicao": "Shogi",
+      "sha256": "7a211e2899f6bbaded2c03a468f651fece0bec22c1738b907999a8fefb75e2d8",
+      "tamanho": 424108,
+      "classificacao": "ambos",
+      "motivo_classificacao": "Modrinth: cliente optional, servidor optional",
+      "url": "https://raw.githubusercontent.com/Guihe/pj-launcher-modpack/main/mods/shogi-neoforge-26.1.2-26.1.2.12.jar",
+      "origem_url": "manifesto anterior",
+      "deps": [
+        {
+          "de": "shogi",
+          "modId": "neoforge",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1.1.15-beta,)"
+        },
+        {
+          "de": "shogi",
+          "modId": "minecraft",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1-,26.2)"
+        }
+      ],
+      "embutidos": [
+        {
+          "arquivo": "net.blay09.mods.shogi-api-26.1.2.12.jar",
+          "ids": [
+            "shogi_api"
+          ],
+          "versao": "26.1.2.12",
+          "deps": [
+            {
+              "de": "shogi_api",
+              "modId": "neoforge",
+              "tipo": "required",
+              "lado": "BOTH",
+              "versao": "[26.1.1.15-beta,)"
+            },
+            {
+              "de": "shogi_api",
+              "modId": "minecraft",
+              "tipo": "required",
+              "lado": "BOTH",
+              "versao": "[26.1-,26.2)"
+            }
+          ]
+        }
+      ],
+      "primeira_vez": "2026-11-29T20:15:03-03:00",
+      "projeto_modrinth": "shogi"
+    },
+    {
+      "nome": "skinrestorer-2.11.0+26.1-neoforge.jar",
+      "ids": [
+        "skinrestorer"
+      ],
+      "versao": "2.11.0+26.1-neoforge",
+      "nome_exibicao": "SkinRestorer",
+      "sha256": "335ad9217026a7077767e04ea90fb211a3deb29c8276a1d433f7f1af92793636",
+      "tamanho": 283620,
+      "classificacao": "servidor",
+      "motivo_classificacao": "Modrinth: nao suportado no cliente",
+      "url": "https://cdn.modrinth.com/data/ghrZDhGW/versions/SIPoN63Q/skinrestorer-2.11.0%2B26.1-neoforge.jar",
+      "origem_url": "modrinth",
+      "deps": [
+        {
+          "de": "skinrestorer",
+          "modId": "neoforge",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1.0.1-beta,)"
+        },
+        {
+          "de": "skinrestorer",
+          "modId": "minecraft",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1, 27)"
+        }
+      ],
+      "embutidos": [
+        {
+          "arquivo": "java-client-3.4.0.jar",
+          "ids": [],
+          "versao": "",
+          "deps": []
+        }
+      ],
+      "primeira_vez": "2026-11-29T20:15:03-03:00",
+      "projeto_modrinth": "skinrestorer"
+    },
+    {
+      "nome": "sophisticatedbackpacks-26.1.2-3.26.20.2250.jar",
+      "ids": [
+        "sophisticatedbackpacks"
+      ],
+      "versao": "3.26.20",
+      "nome_exibicao": "Sophisticated Backpacks",
+      "sha256": "4b83d90b5cd14f3442eacf7fda35463acc3f31a4c35870173f9afac5600edcad",
+      "tamanho": 1280414,
+      "classificacao": "ambos",
+      "motivo_classificacao": "Modrinth: cliente required, servidor required",
+      "url": "https://raw.githubusercontent.com/Guihe/pj-launcher-modpack/main/mods/sophisticatedbackpacks-26.1.2-3.26.20.2250.jar",
+      "origem_url": "manifesto anterior",
+      "deps": [
+        {
+          "de": "sophisticatedbackpacks",
+          "modId": "sophisticatedcore",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[1.5.33,)"
+        },
+        {
+          "de": "sophisticatedbackpacks",
+          "modId": "neoforge",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1.2.44-beta,26.2.0)"
+        },
+        {
+          "de": "sophisticatedbackpacks",
+          "modId": "minecraft",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1.2,26.2)"
+        }
+      ],
+      "primeira_vez": "2026-11-29T20:15:03-03:00",
+      "projeto_modrinth": "sophisticated-backpacks"
+    },
+    {
+      "nome": "sophisticatedcore-26.1.2-1.5.34.2469.jar",
+      "ids": [
+        "sophisticatedcore"
+      ],
+      "versao": "1.5.34",
+      "nome_exibicao": "Sophisticated Core",
+      "sha256": "37104795aaaac005c67e24014148623b8920f52b8b94f87ce78900c4f9f9cfb3",
+      "tamanho": 1886526,
+      "classificacao": "ambos",
+      "motivo_classificacao": "Modrinth: cliente required, servidor required",
+      "url": "https://raw.githubusercontent.com/Guihe/pj-launcher-modpack/main/mods/sophisticatedcore-26.1.2-1.5.34.2469.jar",
+      "origem_url": "manifesto anterior",
+      "deps": [
+        {
+          "de": "sophisticatedcore",
+          "modId": "neoforge",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1.2.44-beta,26.2.0)"
+        },
+        {
+          "de": "sophisticatedcore",
+          "modId": "minecraft",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1.2,26.2)"
+        },
+        {
+          "de": "sophisticatedcore",
+          "modId": "jei",
+          "tipo": "optional",
+          "lado": "CLIENT",
+          "versao": "[29.5.0.24,)"
+        }
+      ],
+      "primeira_vez": "2026-11-29T20:15:03-03:00",
+      "projeto_modrinth": "sophisticated-core"
+    },
+    {
+      "nome": "sophisticatedstorage-26.1.2-1.5.130.2225.jar",
+      "ids": [
+        "sophisticatedstorage"
+      ],
+      "versao": "1.5.130",
+      "nome_exibicao": "Sophisticated Storage",
+      "sha256": "b2878c57558238099591ef0d00aaf0905c8c13d9709b8527722f817a28276dca",
+      "tamanho": 2002719,
+      "classificacao": "ambos",
+      "motivo_classificacao": "Modrinth: cliente required, servidor required",
+      "url": "https://raw.githubusercontent.com/Guihe/pj-launcher-modpack/main/mods/sophisticatedstorage-26.1.2-1.5.130.2225.jar",
+      "origem_url": "manifesto anterior",
+      "deps": [
+        {
+          "de": "sophisticatedstorage",
+          "modId": "sophisticatedcore",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[1.5.26,)"
+        },
+        {
+          "de": "sophisticatedstorage",
+          "modId": "jei",
+          "tipo": "optional",
+          "lado": "CLIENT",
+          "versao": "[27.0.0,)"
+        },
+        {
+          "de": "sophisticatedstorage",
+          "modId": "neoforge",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1.2.44-beta,26.2.0)"
+        },
+        {
+          "de": "sophisticatedstorage",
+          "modId": "minecraft",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1.2,26.2)"
+        }
+      ],
+      "primeira_vez": "2026-11-29T20:15:03-03:00",
+      "projeto_modrinth": "sophisticated-storage"
+    },
+    {
+      "nome": "spark-1.10.187-neoforge.jar",
+      "ids": [
+        "spark"
+      ],
+      "versao": "1.10.187",
+      "nome_exibicao": "spark",
+      "sha256": "88e7cc1a9ecd4c9ad22434fe2f168155baeb0ce2afba0a30269e542602e9d442",
+      "tamanho": 3910570,
+      "classificacao": "ambos",
+      "motivo_classificacao": "Modrinth: cliente optional, servidor optional",
+      "url": "https://cdn.modrinth.com/data/l6YH9Als/versions/HwHxykP9/spark-1.10.187-neoforge.jar",
+      "origem_url": "manifesto anterior",
+      "deps": [
+        {
+          "de": "spark",
+          "modId": "neoforge",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[20,)"
+        }
+      ],
+      "primeira_vez": "2026-11-29T20:15:03-03:00",
+      "projeto_modrinth": "spark"
+    },
+    {
+      "nome": "spell_engine-neoforge-1.10.9+26.1.2.jar",
+      "ids": [
+        "spell_engine"
+      ],
+      "versao": "1.10.9",
+      "nome_exibicao": "Spell Engine",
+      "sha256": "1f0b9b275e613a122f7f69039874b361d25f88fe124a2e6f1a2f4885443cab13",
+      "tamanho": 4674124,
+      "classificacao": "ambos",
+      "motivo_classificacao": "Modrinth: cliente required, servidor required",
+      "url": "https://raw.githubusercontent.com/Guihe/pj-launcher-modpack/main/mods/spell_engine-neoforge-1.10.9%2B26.1.2.jar",
+      "origem_url": "manifesto anterior",
+      "deps": [
+        {
+          "de": "spell_engine",
+          "modId": "neoforge",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1,)"
+        },
+        {
+          "de": "spell_engine",
+          "modId": "minecraft",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1,)"
+        },
+        {
+          "de": "spell_engine",
+          "modId": "cloth_config",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1.154,)"
+        },
+        {
+          "de": "spell_engine",
+          "modId": "player_animation_library",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[1.2.6,)"
+        },
+        {
+          "de": "spell_engine",
+          "modId": "spell_power",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[1.6.1,)"
+        },
+        {
+          "de": "spell_engine",
+          "modId": "curios",
+          "tipo": "optional",
+          "lado": "BOTH",
+          "versao": ""
+        }
+      ],
+      "embutidos": [
+        {
+          "arquivo": "tiny-config-4.0.0-neoforge.jar",
+          "ids": [
+            "tiny_config"
+          ],
+          "versao": "4.0.0",
+          "deps": [
+            {
+              "de": "tiny_config",
+              "modId": "neoforge",
+              "tipo": "required",
+              "lado": "BOTH",
+              "versao": "[26.1,)"
+            },
+            {
+              "de": "tiny_config",
+              "modId": "minecraft",
+              "tipo": "required",
+              "lado": "BOTH",
+              "versao": "[26.1,)"
+            }
+          ]
+        }
+      ],
+      "primeira_vez": "2026-11-29T20:15:03-03:00",
+      "projeto_modrinth": "spell-engine"
+    },
+    {
+      "nome": "spell_power-neoforge-1.6.2+26.1.2.jar",
+      "ids": [
+        "spell_power"
+      ],
+      "versao": "1.6.2",
+      "nome_exibicao": "Spell Power Attribute",
+      "sha256": "0f9cf2758a190d9975ecf64be1156b5a9b95c70c638eab35408d43b3d51d19e3",
+      "tamanho": 221715,
+      "classificacao": "ambos",
+      "motivo_classificacao": "Modrinth: cliente required, servidor required",
+      "url": "https://raw.githubusercontent.com/Guihe/pj-launcher-modpack/main/mods/spell_power-neoforge-1.6.2%2B26.1.2.jar",
+      "origem_url": "manifesto anterior",
+      "deps": [
+        {
+          "de": "spell_power",
+          "modId": "neoforge",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1,)"
+        },
+        {
+          "de": "spell_power",
+          "modId": "minecraft",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1,)"
+        }
+      ],
+      "embutidos": [
+        {
+          "arquivo": "tiny-config-4.0.0-neoforge.jar",
+          "ids": [
+            "tiny_config"
+          ],
+          "versao": "4.0.0",
+          "deps": [
+            {
+              "de": "tiny_config",
+              "modId": "neoforge",
+              "tipo": "required",
+              "lado": "BOTH",
+              "versao": "[26.1,)"
+            },
+            {
+              "de": "tiny_config",
+              "modId": "minecraft",
+              "tipo": "required",
+              "lado": "BOTH",
+              "versao": "[26.1,)"
+            }
+          ]
+        }
+      ],
+      "primeira_vez": "2026-11-29T20:15:03-03:00",
+      "projeto_modrinth": "spell-power"
+    },
+    {
+      "nome": "springlotus-neoforge-1.2.2+26.1.2.jar",
+      "ids": [
+        "springlotus"
+      ],
+      "versao": "1.2.2+26.1.2",
+      "nome_exibicao": "SpringLotus",
+      "sha256": "42b5e90151f801f7440f8c5ae850e4a4bae253db7b6b95a68a729b19010a889e",
+      "tamanho": 830172,
+      "classificacao": "ambos",
+      "motivo_classificacao": "Modrinth: cliente optional, servidor optional",
+      "url": "https://cdn.modrinth.com/data/3ExQTm0u/versions/eP3xw6Tj/springlotus-neoforge-1.2.2%2B26.1.2.jar",
+      "origem_url": "modrinth",
+      "deps": [
+        {
+          "de": "springlotus",
+          "modId": "neoforge",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26,)"
+        },
+        {
+          "de": "springlotus",
+          "modId": "minecraft",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1.2,26.2)"
+        }
+      ],
+      "embutidos": [
+        {
+          "arquivo": "sewlia-config-1.1.1-SNAPSHOT.jar",
+          "ids": [],
+          "versao": "",
+          "deps": []
+        },
+        {
+          "arquivo": "tiny-utils-2.4.0.jar",
+          "ids": [],
+          "versao": "",
+          "deps": []
+        },
+        {
+          "arquivo": "snakeyaml-2.5.jar",
+          "ids": [],
+          "versao": "",
+          "deps": []
+        }
+      ],
+      "primeira_vez": "2026-11-29T20:15:03-03:00",
+      "projeto_modrinth": "springlotus"
+    },
+    {
+      "nome": "stackable-armor-trims-neoforge-3.0.0+26.1.jar",
+      "ids": [
+        "stackabletrims"
+      ],
+      "versao": "3.0.0+26.1",
+      "nome_exibicao": "Stackable Trims",
+      "sha256": "0fb0bb006fcb5b25e2a4150483f15526d75cccde9e9f4b8ef3eb11f8ca639751",
+      "tamanho": 298215,
+      "classificacao": "ambos",
+      "motivo_classificacao": "Modrinth: cliente required, servidor required",
+      "url": "https://raw.githubusercontent.com/Guihe/pj-launcher-modpack/main/mods/stackable-armor-trims-neoforge-3.0.0%2B26.1.jar",
+      "origem_url": "manifesto anterior",
+      "deps": [
+        {
+          "de": "stackabletrims",
+          "modId": "neoforge",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1,)"
+        },
+        {
+          "de": "stackabletrims",
+          "modId": "minecraft",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1,26.2)"
+        }
+      ],
+      "primeira_vez": "2026-11-29T20:15:03-03:00",
+      "projeto_modrinth": "stackable-trims"
+    },
+    {
+      "nome": "structure_layout_optimizer-1.1.4+26.1-neoforge.jar",
+      "ids": [
+        "structure_layout_optimizer"
+      ],
+      "versao": "1.1.4+26.1-neoforge",
+      "nome_exibicao": "Structure Layout Optimizer",
+      "sha256": "31cc0f13dfd5ffa293754625f1e2c5e824fc24112668daa645da84e35564a275",
+      "tamanho": 69963,
+      "classificacao": "servidor",
+      "motivo_classificacao": "Modrinth: nao suportado no cliente",
+      "url": "https://cdn.modrinth.com/data/ayPU0OHc/versions/KghJNqLx/structure_layout_optimizer-1.1.4%2B26.1-neoforge.jar",
+      "origem_url": "modrinth",
+      "deps": [
+        {
+          "de": "structure_layout_optimizer",
+          "modId": "neoforge",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "*"
+        },
+        {
+          "de": "structure_layout_optimizer",
+          "modId": "minecraft",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1,)"
+        },
+        {
+          "de": "structure_layout_optimizer",
+          "modId": "resourcefulconfig",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "*"
+        }
+      ],
+      "primeira_vez": "2026-11-29T20:15:03-03:00",
+      "projeto_modrinth": "structure-layout-optimizer"
+    },
+    {
+      "nome": "structure_pool_api-neoforge-1.3.0+26.1.2.jar",
+      "ids": [
+        "structure_pool_api"
+      ],
+      "versao": "1.3.0",
+      "nome_exibicao": "Structure Pool API",
+      "sha256": "1e7282e01618f7a8f9a9c1f3d8b47d1e1ee1844fe09f5c03f4517a94be4f33c5",
+      "tamanho": 126659,
+      "classificacao": "servidor",
+      "motivo_classificacao": "Modrinth: nao suportado no cliente | vai para o cliente: dependencia obrigatoria de rogues-neoforge-3.1.3.002+26.1.2.jar",
+      "url": "https://raw.githubusercontent.com/Guihe/pj-launcher-modpack/main/mods/structure_pool_api-neoforge-1.3.0%2B26.1.2.jar",
+      "origem_url": "manifesto anterior",
+      "deps": [
+        {
+          "de": "structure_pool_api",
+          "modId": "neoforge",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1,)"
+        },
+        {
+          "de": "structure_pool_api",
+          "modId": "minecraft",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1,)"
+        }
+      ],
+      "primeira_vez": "2026-11-29T20:15:03-03:00",
+      "projeto_modrinth": "structure-pool-api"
+    },
+    {
+      "nome": "supermartijn642configlib-1.1.8-neoforge-mc26.1.jar",
+      "ids": [
+        "supermartijn642configlib"
+      ],
+      "versao": "1.1.8",
+      "nome_exibicao": "SuperMartijn642's Config Library",
+      "sha256": "1d54834496d013c9d307798f86a01906ea091ceb5981d8a0a9b7cfef63691621",
+      "tamanho": 206410,
+      "classificacao": "ambos",
+      "motivo_classificacao": "Modrinth: cliente optional, servidor optional",
+      "url": "https://raw.githubusercontent.com/Guihe/pj-launcher-modpack/main/mods/supermartijn642configlib-1.1.8-neoforge-mc26.1.jar",
+      "origem_url": "manifesto anterior",
+      "deps": [
+        {
+          "de": "supermartijn642configlib",
+          "modId": "neoforge",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "*"
+        },
+        {
+          "de": "supermartijn642configlib",
+          "modId": "minecraft",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1,26.2)"
+        }
+      ],
+      "primeira_vez": "2026-11-29T20:15:03-03:00",
+      "projeto_modrinth": "supermartijn642s-config-lib"
+    },
+    {
+      "nome": "supermartijn642corelib-1.1.26b-neoforge-mc26.1.jar",
+      "ids": [
+        "supermartijn642corelib"
+      ],
+      "versao": "1.1.26+b",
+      "nome_exibicao": "SuperMartijn642's Core Lib",
+      "sha256": "374c9b264d12bd22ec66e30e4de4a8145141b1fa244721e3f6fe60295e6e3153",
+      "tamanho": 635542,
+      "classificacao": "ambos",
+      "motivo_classificacao": "Modrinth: cliente required, servidor required",
+      "url": "https://raw.githubusercontent.com/Guihe/pj-launcher-modpack/main/mods/supermartijn642corelib-1.1.26b-neoforge-mc26.1.jar",
+      "origem_url": "manifesto anterior",
+      "deps": [
+        {
+          "de": "supermartijn642corelib",
+          "modId": "neoforge",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "*"
+        },
+        {
+          "de": "supermartijn642corelib",
+          "modId": "minecraft",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1,26.2)"
+        }
+      ],
+      "primeira_vez": "2026-11-29T20:15:03-03:00",
+      "projeto_modrinth": "supermartijn642s-core-lib"
+    },
+    {
+      "nome": "towers_of_chambers-neoforge-26.1.2-44.57.jar",
+      "ids": [
+        "towers_of_chambers"
+      ],
+      "versao": "44.57",
+      "nome_exibicao": "Towers of Chambers",
+      "sha256": "49be43d0fc26ef449a97b5f3463d0af46cabd65a0c19b6ca61937d9904cdc5ea",
+      "tamanho": 478734,
+      "classificacao": "ambos",
+      "motivo_classificacao": "Modrinth: cliente required, servidor required",
+      "url": "https://raw.githubusercontent.com/Guihe/pj-launcher-modpack/main/mods/towers_of_chambers-neoforge-26.1.2-44.57.jar",
+      "origem_url": "manifesto anterior",
+      "deps": [
+        {
+          "de": "towers_of_chambers",
+          "modId": "neoforge",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1.2,26.2)"
+        },
+        {
+          "de": "towers_of_chambers",
+          "modId": "minecraft",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1.2,26.2)"
+        }
+      ],
+      "primeira_vez": "2026-11-29T20:15:03-03:00",
+      "projeto_modrinth": "towers-of-chambers-neoforge"
+    },
+    {
+      "nome": "trial-glow-1.3.0.jar",
+      "ids": [
+        "mr_trial_glow"
+      ],
+      "versao": "1.3.0",
+      "nome_exibicao": "Trial Glow",
+      "sha256": "19126ad3e7ea7b058e589673baad12142726d33330adcb150d171126fdd67d1c",
+      "tamanho": 383598,
+      "classificacao": "ambos",
+      "motivo_classificacao": "Modrinth: cliente optional, servidor required",
+      "url": "https://raw.githubusercontent.com/Guihe/pj-launcher-modpack/main/mods/trial-glow-1.3.0.jar",
+      "origem_url": "manifesto anterior",
+      "primeira_vez": "2026-11-29T20:15:03-03:00",
+      "projeto_modrinth": "trial-glow"
+    },
+    {
+      "nome": "tru.e-ending-1.1.4d.jar",
+      "ids": [
+        "mr_limesplatus_ending"
+      ],
+      "versao": "1-v1.1.4d",
+      "nome_exibicao": "True Ending: Ender Dragon Overhaul",
+      "sha256": "fe6045cf75892c62b0ef87891d87d949c39126dcf5b14b705d0011802c302c92",
+      "tamanho": 5549831,
+      "classificacao": "ambos",
+      "motivo_classificacao": "Modrinth: cliente optional, servidor required",
+      "url": "https://raw.githubusercontent.com/Guihe/pj-launcher-modpack/main/mods/tru.e-ending-1.1.4d.jar",
+      "origem_url": "manifesto anterior",
+      "primeira_vez": "2026-11-29T20:15:04-03:00",
+      "projeto_modrinth": "true-ending"
+    },
+    {
+      "nome": "underground_village-neoforge-26.1-2.1.1.jar",
+      "ids": [
+        "underground_village"
+      ],
+      "versao": "2.1.1",
+      "nome_exibicao": "Underground Village, Stoneholm",
+      "sha256": "be0b37be8361defb258c90c0316f3df3f1d8f03861703972573f6c13ef58038b",
+      "tamanho": 383221,
+      "classificacao": "ambos",
+      "motivo_classificacao": "Modrinth: cliente required, servidor required",
+      "url": "https://raw.githubusercontent.com/Guihe/pj-launcher-modpack/main/mods/underground_village-neoforge-26.1-2.1.1.jar",
+      "origem_url": "manifesto anterior",
+      "deps": [
+        {
+          "de": "underground_village",
+          "modId": "neoforge",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1.0.1-beta,)"
+        },
+        {
+          "de": "underground_village",
+          "modId": "minecraft",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1, 26.3)"
+        },
+        {
+          "de": "underground_village",
+          "modId": "better_lib",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[2.1.0,)"
+        }
+      ],
+      "primeira_vez": "2026-11-29T20:15:04-03:00",
+      "projeto_modrinth": "underground-village-stoneholm"
+    },
+    {
+      "nome": "villagertradingplus-neoforge-mc26.1.2-1.1.0.jar",
+      "ids": [
+        "villagertradingplus"
+      ],
+      "versao": "1.1.0+mc26.1.2",
+      "nome_exibicao": "VillagersTradingPlus",
+      "sha256": "32571f3b06dc90e9acf71368da6a49dd2b0519addaa2660197b6c6dc4df1630d",
+      "tamanho": 260747,
+      "classificacao": "ambos",
+      "motivo_classificacao": "Modrinth: cliente required, servidor required",
+      "url": "https://raw.githubusercontent.com/Guihe/pj-launcher-modpack/main/mods/villagertradingplus-neoforge-mc26.1.2-1.1.0.jar",
+      "origem_url": "manifesto anterior",
+      "deps": [
+        {
+          "de": "villagertradingplus",
+          "modId": "neoforge",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1.2,)"
+        },
+        {
+          "de": "villagertradingplus",
+          "modId": "minecraft",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1.2,26.2)"
+        }
+      ],
+      "primeira_vez": "2026-11-29T20:15:04-03:00",
+      "projeto_modrinth": "villagerstradingplus"
+    },
+    {
+      "nome": "waystones-neoforge-26.1.2-26.1.2.17.jar",
+      "ids": [
+        "waystones"
+      ],
+      "versao": "26.1.2.17",
+      "nome_exibicao": "Waystones",
+      "sha256": "1db0a1c0cb4af83efba0fd6fb23d62a1964498036c5214bb8485a55acf9a0828",
+      "tamanho": 1172920,
+      "classificacao": "ambos",
+      "motivo_classificacao": "Modrinth: cliente required, servidor required",
+      "url": "https://raw.githubusercontent.com/Guihe/pj-launcher-modpack/main/mods/waystones-neoforge-26.1.2-26.1.2.17.jar",
+      "origem_url": "manifesto anterior",
+      "deps": [
+        {
+          "de": "waystones",
+          "modId": "neoforge",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1.1.15-beta,)"
+        },
+        {
+          "de": "waystones",
+          "modId": "minecraft",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1-,26.2)"
+        },
+        {
+          "de": "waystones",
+          "modId": "balm",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1.2.12,)"
+        },
+        {
+          "de": "waystones",
+          "modId": "shogi",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1.2.8,)"
+        }
+      ],
+      "primeira_vez": "2026-11-29T20:15:04-03:00",
+      "projeto_modrinth": "waystones"
+    },
+    {
+      "nome": "wizards-neoforge-3.1.3.002+26.1.2.jar",
+      "ids": [
+        "wizards"
+      ],
+      "versao": "3.1.3.002",
+      "nome_exibicao": "Wizards (RPG Series)",
+      "sha256": "30de0198c2d7a26e684cc4e501f83858ff532cc8d0841a81c13d525b2369294c",
+      "tamanho": 4544737,
+      "classificacao": "ambos",
+      "motivo_classificacao": "Modrinth: cliente required, servidor required",
+      "url": "https://raw.githubusercontent.com/Guihe/pj-launcher-modpack/main/mods/wizards-neoforge-3.1.3.002%2B26.1.2.jar",
+      "origem_url": "manifesto anterior",
+      "deps": [
+        {
+          "de": "wizards",
+          "modId": "neoforge",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1,)"
+        },
+        {
+          "de": "wizards",
+          "modId": "minecraft",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1,)"
+        },
+        {
+          "de": "wizards",
+          "modId": "armor_model_api",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[1.1.0,)"
+        },
+        {
+          "de": "wizards",
+          "modId": "spell_engine",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[1.10.5,)"
+        },
+        {
+          "de": "wizards",
+          "modId": "runes",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[1.3.2,)"
+        },
+        {
+          "de": "wizards",
+          "modId": "structure_pool_api",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "*"
+        }
+      ],
+      "primeira_vez": "2026-11-29T20:15:04-03:00",
+      "projeto_modrinth": "wizards"
+    },
+    {
+      "nome": "yet_another_config_lib_v3-3.9.7+26.1-neoforge.jar",
+      "ids": [
+        "yet_another_config_lib_v3"
+      ],
+      "versao": "3.9.7+26.1-neoforge",
+      "nome_exibicao": "YetAnotherConfigLib",
+      "sha256": "44fa4df4c94606360fbd4a7dcc7feecae9632e12770e71812a70de92d240d004",
+      "tamanho": 1116964,
+      "classificacao": "ambos",
+      "motivo_classificacao": "Modrinth: cliente optional, servidor optional",
+      "url": "https://raw.githubusercontent.com/Guihe/pj-launcher-modpack/main/mods/yet_another_config_lib_v3-3.9.7%2B26.1-neoforge.jar",
+      "origem_url": "manifesto anterior",
+      "embutidos": [
+        {
+          "arquivo": "common-image-3.12.0.jar",
+          "ids": [],
+          "versao": "",
+          "deps": []
+        },
+        {
+          "arquivo": "common-io-3.12.0.jar",
+          "ids": [],
+          "versao": "",
+          "deps": []
+        },
+        {
+          "arquivo": "common-lang-3.12.0.jar",
+          "ids": [],
+          "versao": "",
+          "deps": []
+        },
+        {
+          "arquivo": "imageio-core-3.12.0.jar",
+          "ids": [],
+          "versao": "",
+          "deps": []
+        },
+        {
+          "arquivo": "imageio-metadata-3.12.0.jar",
+          "ids": [],
+          "versao": "",
+          "deps": []
+        },
+        {
+          "arquivo": "imageio-webp-3.12.0.jar",
+          "ids": [],
+          "versao": "",
+          "deps": []
+        },
+        {
+          "arquivo": "gson-0.2.1.jar",
+          "ids": [],
+          "versao": "",
+          "deps": []
+        },
+        {
+          "arquivo": "json-0.2.1.jar",
+          "ids": [],
+          "versao": "",
+          "deps": []
+        }
+      ],
+      "primeira_vez": "2026-11-29T20:15:04-03:00",
+      "projeto_modrinth": "yacl"
+    },
+    {
+      "nome": "YungsApi-26.1.2-NeoForge-6.1.3.jar",
+      "ids": [
+        "yungsapi"
+      ],
+      "versao": "26.1.2-NeoForge-6.1.3",
+      "nome_exibicao": "YUNG's API",
+      "sha256": "cff0f38b3192bc0b1e89ab43a5d11bc26f10e3aafc40d7c1d5e8d20d59f7d683",
+      "tamanho": 439024,
+      "classificacao": "ambos",
+      "motivo_classificacao": "Modrinth: cliente required, servidor required",
+      "url": "https://raw.githubusercontent.com/Guihe/pj-launcher-modpack/main/mods/YungsApi-26.1.2-NeoForge-6.1.3.jar",
+      "origem_url": "manifesto anterior",
+      "deps": [
+        {
+          "de": "yungsapi",
+          "modId": "minecraft",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1,)"
+        },
+        {
+          "de": "yungsapi",
+          "modId": "neoforge",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1.1.1-beta,)"
+        }
+      ],
+      "primeira_vez": "2026-11-29T20:14:59-03:00",
+      "projeto_modrinth": "yungs-api"
+    },
+    {
+      "nome": "YungsBetterNetherFortresses-26.1.2-NeoForge-4.1.1.jar",
+      "ids": [
+        "betterfortresses"
+      ],
+      "versao": "26.1.2-NeoForge-4.1.1",
+      "nome_exibicao": "YUNG's Better Nether Fortresses",
+      "sha256": "2b9b5d3cd9df59e16e8738ebcab117391a697fbb2dc131b4f15e17568783ff66",
+      "tamanho": 607168,
+      "classificacao": "servidor",
+      "motivo_classificacao": "Modrinth: nao suportado no cliente",
+      "url": "https://cdn.modrinth.com/data/Z2mXHnxP/versions/CXSmjEju/YungsBetterNetherFortresses-26.1.2-NeoForge-4.1.1.jar",
+      "origem_url": "modrinth",
+      "deps": [
+        {
+          "de": "betterfortresses",
+          "modId": "minecraft",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1,)"
+        },
+        {
+          "de": "betterfortresses",
+          "modId": "neoforge",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1.2.75,)"
+        },
+        {
+          "de": "betterfortresses",
+          "modId": "yungsapi",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1.2-NeoForge-6.1.3,)"
+        }
+      ],
+      "primeira_vez": "2026-11-29T20:14:59-03:00",
+      "projeto_modrinth": "yungs-better-nether-fortresses"
+    },
+    {
+      "nome": "YungsBetterStrongholds-26.1.2-NeoForge-6.1.1.jar",
+      "ids": [
+        "betterstrongholds"
+      ],
+      "versao": "26.1.2-NeoForge-6.1.1",
+      "nome_exibicao": "YUNG's Better Strongholds",
+      "sha256": "86b970528f70e5fe019779a3c0ef6ddf07f476cd308640a675b1ea8514d9f22d",
+      "tamanho": 459947,
+      "classificacao": "servidor",
+      "motivo_classificacao": "Modrinth: nao suportado no cliente",
+      "url": "https://cdn.modrinth.com/data/kidLKymU/versions/jRm5H60F/YungsBetterStrongholds-26.1.2-NeoForge-6.1.1.jar",
+      "origem_url": "modrinth",
+      "deps": [
+        {
+          "de": "betterstrongholds",
+          "modId": "minecraft",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1,)"
+        },
+        {
+          "de": "betterstrongholds",
+          "modId": "neoforge",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1.2.75,)"
+        },
+        {
+          "de": "betterstrongholds",
+          "modId": "yungsapi",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1.2-NeoForge-6.1.3,)"
+        }
+      ],
+      "primeira_vez": "2026-11-29T20:14:59-03:00",
+      "projeto_modrinth": "yungs-better-strongholds"
+    },
+    {
+      "nome": "zfastnoise-1.0.40+26.1.2+neoforge.jar",
+      "ids": [
+        "zfastnoise"
+      ],
+      "versao": "1.0.40",
+      "nome_exibicao": "Fast Noise",
+      "sha256": "6cdc00f938cbea804bb7053f9a49bf90a83d1a1c58c538a8d2b843d3cfcc0325",
+      "tamanho": 97897,
+      "classificacao": "servidor",
+      "motivo_classificacao": "Modrinth: nao suportado no cliente",
+      "url": "https://cdn.modrinth.com/data/OnlVIpq5/versions/7iYx7Gsk/zfastnoise-1.0.40%2B26.1.2%2Bneoforge.jar",
+      "origem_url": "modrinth",
+      "deps": [
+        {
+          "de": "zfastnoise",
+          "modId": "neoforge",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1.2.75,)"
+        },
+        {
+          "de": "zfastnoise",
+          "modId": "minecraft",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1.2]"
+        },
+        {
+          "de": "zfastnoise",
+          "modId": "moonrise",
+          "tipo": "incompatible",
+          "lado": "BOTH",
+          "versao": ""
+        },
+        {
+          "de": "zfastnoise",
+          "modId": "antixray",
+          "tipo": "incompatible",
+          "lado": "BOTH",
+          "versao": ""
+        },
+        {
+          "de": "zfastnoise",
+          "modId": "c2me",
+          "tipo": "optional",
+          "lado": "BOTH",
+          "versao": ""
+        }
+      ],
+      "primeira_vez": "2026-11-29T20:15:04-03:00",
+      "projeto_modrinth": "zfastnoise"
+    }
+  ]
+}
