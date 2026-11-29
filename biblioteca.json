@@ -32,6 +32,11 @@
         }
       ],
       "primeira_vez": "2026-11-29T20:14:59-03:00",
+      "ultima_vez": "2026-11-29T20:15:46-03:00",
+      "bloqueado": true,
+      "modpacks": [
+        "Principal"
+      ],
       "projeto_modrinth": "accelerated-decay"
     },
     {
@@ -71,6 +76,11 @@
         }
       ],
       "primeira_vez": "2026-11-29T20:14:58-03:00",
+      "ultima_vez": "2026-11-29T20:15:46-03:00",
+      "bloqueado": true,
+      "modpacks": [
+        "Principal"
+      ],
       "projeto_modrinth": "achievements-optimizer"
     },
     {
@@ -103,6 +113,10 @@
         }
       ],
       "primeira_vez": "2026-11-29T20:14:58-03:00",
+      "ultima_vez": "2026-11-29T20:15:46-03:00",
+      "modpacks": [
+        "Principal"
+      ],
       "projeto_modrinth": "ai-improvements"
     },
     {
@@ -167,6 +181,10 @@
         }
       ],
       "primeira_vez": "2026-11-29T20:14:59-03:00",
+      "ultima_vez": "2026-11-29T20:15:46-03:00",
+      "modpacks": [
+        "Principal"
+      ],
       "projeto_modrinth": "almanac"
     },
     {
@@ -199,6 +217,10 @@
         }
       ],
       "primeira_vez": "2026-11-29T20:14:59-03:00",
+      "ultima_vez": "2026-11-29T20:15:46-03:00",
+      "modpacks": [
+        "Principal"
+      ],
       "projeto_modrinth": "alternate-current"
     },
     {
@@ -238,6 +260,10 @@
         }
       ],
       "primeira_vez": "2026-11-29T20:15:00-03:00",
+      "ultima_vez": "2026-11-29T20:15:46-03:00",
+      "modpacks": [
+        "Principal"
+      ],
       "projeto_modrinth": "ancient-remnants"
     },
     {
@@ -280,6 +306,10 @@
         }
       ],
       "primeira_vez": "2026-11-29T20:15:00-03:00",
+      "ultima_vez": "2026-11-29T20:15:46-03:00",
+      "modpacks": [
+        "Principal"
+      ],
       "projeto_modrinth": "apexcore"
     },
     {
@@ -347,6 +377,10 @@
         }
       ],
       "primeira_vez": "2026-11-29T20:15:00-03:00",
+      "ultima_vez": "2026-11-29T20:15:46-03:00",
+      "modpacks": [
+        "Principal"
+      ],
       "projeto_modrinth": "archers"
     },
     {
@@ -379,6 +413,10 @@
         }
       ],
       "primeira_vez": "2026-11-29T20:15:00-03:00",
+      "ultima_vez": "2026-11-29T20:15:46-03:00",
+      "modpacks": [
+        "Principal"
+      ],
       "projeto_modrinth": "architectury-api"
     },
     {
@@ -411,6 +449,10 @@
         }
       ],
       "primeira_vez": "2026-11-29T20:15:00-03:00",
+      "ultima_vez": "2026-11-29T20:15:46-03:00",
+      "modpacks": [
+        "Principal"
+      ],
       "projeto_modrinth": "armor-model-api"
     },
     {
@@ -496,6 +538,10 @@
         }
       ],
       "primeira_vez": "2026-11-29T20:15:00-03:00",
+      "ultima_vez": "2026-11-29T20:15:46-03:00",
+      "modpacks": [
+        "Principal"
+      ],
       "projeto_modrinth": "artifacts"
     },
     {
@@ -512,6 +558,10 @@
       "url": "https://cdn.modrinth.com/data/ERDKt6fD/versions/L0yCrdi3/astras-trim-bonuses-1.2.1.jar",
       "origem_url": "modrinth",
       "primeira_vez": "2026-11-29T20:15:00-03:00",
+      "ultima_vez": "2026-11-29T20:15:46-03:00",
+      "modpacks": [
+        "Principal"
+      ],
       "projeto_modrinth": "astras-trim-bonuses"
     },
     {
@@ -578,6 +628,10 @@
         }
       ],
       "primeira_vez": "2026-11-29T20:15:00-03:00",
+      "ultima_vez": "2026-11-29T20:15:46-03:00",
+      "modpacks": [
+        "Principal"
+      ],
       "projeto_modrinth": "async"
     },
     {
@@ -610,6 +664,10 @@
         }
       ],
       "primeira_vez": "2026-11-29T20:15:00-03:00",
+      "ultima_vez": "2026-11-29T20:15:46-03:00",
+      "modpacks": [
+        "Principal"
+      ],
       "projeto_modrinth": "athena-ctm"
     },
     {
@@ -626,6 +684,10 @@
       "url": "https://raw.githubusercontent.com/Guihe/pj-launcher-modpack/main/mods/ATi%20Structures%20Vanilla%20V1.4.7.jar",
       "origem_url": "manifesto anterior",
       "primeira_vez": "2026-11-29T20:14:58-03:00",
+      "ultima_vez": "2026-11-29T20:15:46-03:00",
+      "modpacks": [
+        "Principal"
+      ],
       "projeto_modrinth": "ati-structures-vanilla-edition"
     },
     {
@@ -658,6 +720,10 @@
         }
       ],
       "primeira_vez": "2026-11-29T20:15:00-03:00",
+      "ultima_vez": "2026-11-29T20:15:46-03:00",
+      "modpacks": [
+        "Principal"
+      ],
       "projeto_modrinth": "baguettelib"
     },
     {
@@ -715,6 +781,10 @@
         }
       ],
       "primeira_vez": "2026-11-29T20:15:00-03:00",
+      "ultima_vez": "2026-11-29T20:15:46-03:00",
+      "modpacks": [
+        "Principal"
+      ],
       "projeto_modrinth": "balm"
     },
     {
@@ -747,6 +817,10 @@
         }
       ],
       "primeira_vez": "2026-11-29T20:15:00-03:00",
+      "ultima_vez": "2026-11-29T20:15:46-03:00",
+      "modpacks": [
+        "Principal"
+      ],
       "projeto_modrinth": "better-library"
     },
     {
@@ -818,6 +892,10 @@
         }
       ],
       "primeira_vez": "2026-11-29T20:15:00-03:00",
+      "ultima_vez": "2026-11-29T20:15:46-03:00",
+      "modpacks": [
+        "Principal"
+      ],
       "projeto_modrinth": "better-combat"
     },
     {
@@ -834,6 +912,10 @@
       "url": "https://cdn.modrinth.com/data/Ds9FyUc7/versions/ZdjVZvLW/blooming-biosphere-v1.1.14.jar",
       "origem_url": "modrinth",
       "primeira_vez": "2026-11-29T20:15:00-03:00",
+      "ultima_vez": "2026-11-29T20:15:46-03:00",
+      "modpacks": [
+        "Principal"
+      ],
       "projeto_modrinth": "blooming-biosphere"
     },
     {
@@ -866,6 +948,10 @@
         }
       ],
       "primeira_vez": "2026-11-29T20:15:00-03:00",
+      "ultima_vez": "2026-11-29T20:15:46-03:00",
+      "modpacks": [
+        "Principal"
+      ],
       "projeto_modrinth": "bundle-api"
     },
     {
@@ -1422,6 +1508,11 @@
         }
       ],
       "primeira_vez": "2026-11-29T20:15:00-03:00",
+      "ultima_vez": "2026-11-29T20:15:46-03:00",
+      "bloqueado": true,
+      "modpacks": [
+        "Principal"
+      ],
       "projeto_modrinth": "c2me-neoforge"
     },
     {
@@ -1474,7 +1565,11 @@
           "versao": "[19.19.3,)"
         }
       ],
-      "primeira_vez": "2026-11-29T20:14:58-03:00"
+      "primeira_vez": "2026-11-29T20:14:58-03:00",
+      "ultima_vez": "2026-11-29T20:15:46-03:00",
+      "modpacks": [
+        "Principal"
+      ]
     },
     {
       "nome": "cloth-config-26.1.154.jar",
@@ -1499,6 +1594,10 @@
         }
       ],
       "primeira_vez": "2026-11-29T20:15:00-03:00",
+      "ultima_vez": "2026-11-29T20:15:46-03:00",
+      "modpacks": [
+        "Principal"
+      ],
       "projeto_modrinth": "cloth-config"
     },
     {
@@ -1524,6 +1623,10 @@
         }
       ],
       "primeira_vez": "2026-11-29T20:15:00-03:00",
+      "ultima_vez": "2026-11-29T20:15:46-03:00",
+      "modpacks": [
+        "Principal"
+      ],
       "projeto_modrinth": "collective"
     },
     {
@@ -1563,6 +1666,10 @@
         }
       ],
       "primeira_vez": "2026-11-29T20:15:00-03:00",
+      "ultima_vez": "2026-11-29T20:15:46-03:00",
+      "modpacks": [
+        "Principal"
+      ],
       "projeto_modrinth": "corpse"
     },
     {
@@ -1616,6 +1723,10 @@
         }
       ],
       "primeira_vez": "2026-11-29T20:15:00-03:00",
+      "ultima_vez": "2026-11-29T20:15:46-03:00",
+      "modpacks": [
+        "Principal"
+      ],
       "projeto_modrinth": "corpse-x-curios-api-compat"
     },
     {
@@ -1632,6 +1743,10 @@
       "url": "https://cdn.modrinth.com/data/Z5GdSH3X/versions/OwIBxYpI/crashexploitfixer-neoforge-2.0.0%2B26.1.2.jar",
       "origem_url": "modrinth",
       "primeira_vez": "2026-11-29T20:15:00-03:00",
+      "ultima_vez": "2026-11-29T20:15:46-03:00",
+      "modpacks": [
+        "Principal"
+      ],
       "projeto_modrinth": "crashexploitfixer"
     },
     {
@@ -1648,6 +1763,10 @@
       "url": "https://raw.githubusercontent.com/Guihe/pj-launcher-modpack/main/mods/crazy-chambers-v1.3.0-mc26.3.jar",
       "origem_url": "manifesto anterior",
       "primeira_vez": "2026-11-29T20:15:00-03:00",
+      "ultima_vez": "2026-11-29T20:15:46-03:00",
+      "modpacks": [
+        "Principal"
+      ],
       "projeto_modrinth": "crazy-chambers"
     },
     {
@@ -1680,6 +1799,10 @@
         }
       ],
       "primeira_vez": "2026-11-29T20:14:58-03:00",
+      "ultima_vez": "2026-11-29T20:15:46-03:00",
+      "modpacks": [
+        "Principal"
+      ],
       "projeto_modrinth": "creativecore"
     },
     {
@@ -1712,6 +1835,10 @@
         }
       ],
       "primeira_vez": "2026-11-29T20:15:00-03:00",
+      "ultima_vez": "2026-11-29T20:15:46-03:00",
+      "modpacks": [
+        "Principal"
+      ],
       "projeto_modrinth": "curios"
     },
     {
@@ -1751,6 +1878,10 @@
         }
       ],
       "primeira_vez": "2026-11-29T20:14:58-03:00",
+      "ultima_vez": "2026-11-29T20:15:46-03:00",
+      "modpacks": [
+        "Principal"
+      ],
       "projeto_modrinth": "custom-nether-portal"
     },
     {
@@ -1790,6 +1921,10 @@
         }
       ],
       "primeira_vez": "2026-11-29T20:15:00-03:00",
+      "ultima_vez": "2026-11-29T20:15:46-03:00",
+      "modpacks": [
+        "Principal"
+      ],
       "projeto_modrinth": "dawn-of-time"
     },
     {
@@ -1822,6 +1957,10 @@
         }
       ],
       "primeira_vez": "2026-11-29T20:15:01-03:00",
+      "ultima_vez": "2026-11-29T20:15:46-03:00",
+      "modpacks": [
+        "Principal"
+      ],
       "projeto_modrinth": "endrem"
     },
     {
@@ -1838,6 +1977,11 @@
       "url": "https://cdn.modrinth.com/data/XQPnGl6s/versions/lPDfBBop/entity-cleaner-0.5.jar",
       "origem_url": "modrinth",
       "primeira_vez": "2026-11-29T20:15:01-03:00",
+      "ultima_vez": "2026-11-29T20:15:46-03:00",
+      "bloqueado": true,
+      "modpacks": [
+        "Principal"
+      ],
       "projeto_modrinth": "entity-cleaner"
     },
     {
@@ -1877,6 +2021,10 @@
         }
       ],
       "primeira_vez": "2026-11-29T20:14:59-03:00",
+      "ultima_vez": "2026-11-29T20:15:46-03:00",
+      "modpacks": [
+        "Principal"
+      ],
       "projeto_modrinth": "eternal-nether"
     },
     {
@@ -1902,6 +2050,11 @@
         }
       ],
       "primeira_vez": "2026-11-29T20:15:01-03:00",
+      "ultima_vez": "2026-11-29T20:15:46-03:00",
+      "bloqueado": true,
+      "modpacks": [
+        "Principal"
+      ],
       "projeto_modrinth": "fast-ip-ping"
     },
     {
@@ -1941,6 +2094,10 @@
         }
       ],
       "primeira_vez": "2026-11-29T20:14:59-03:00",
+      "ultima_vez": "2026-11-29T20:15:46-03:00",
+      "modpacks": [
+        "Principal"
+      ],
       "projeto_modrinth": "fastfurnace"
     },
     {
@@ -1980,6 +2137,10 @@
         }
       ],
       "primeira_vez": "2026-11-29T20:14:59-03:00",
+      "ultima_vez": "2026-11-29T20:15:46-03:00",
+      "modpacks": [
+        "Principal"
+      ],
       "projeto_modrinth": "fastsuite"
     },
     {
@@ -2019,6 +2180,10 @@
         }
       ],
       "primeira_vez": "2026-11-29T20:14:59-03:00",
+      "ultima_vez": "2026-11-29T20:15:46-03:00",
+      "modpacks": [
+        "Principal"
+      ],
       "projeto_modrinth": "fastworkbench"
     },
     {
@@ -2051,6 +2216,10 @@
         }
       ],
       "primeira_vez": "2026-11-29T20:15:01-03:00",
+      "ultima_vez": "2026-11-29T20:15:46-03:00",
+      "modpacks": [
+        "Principal"
+      ],
       "projeto_modrinth": "ferrite-core"
     },
     {
@@ -2141,6 +2310,10 @@
         }
       ],
       "primeira_vez": "2026-11-29T20:15:01-03:00",
+      "ultima_vez": "2026-11-29T20:15:46-03:00",
+      "modpacks": [
+        "Principal"
+      ],
       "projeto_modrinth": "fragmentum"
     },
     {
@@ -2172,7 +2345,11 @@
           "versao": "[26.1.2,)"
         }
       ],
-      "primeira_vez": "2026-11-29T20:15:01-03:00"
+      "primeira_vez": "2026-11-29T20:15:01-03:00",
+      "ultima_vez": "2026-11-29T20:15:46-03:00",
+      "modpacks": [
+        "Principal"
+      ]
     },
     {
       "nome": "furniture_mod_tools_refurbished-1.0.0-neoforge-26.1.1.jar",
@@ -2218,6 +2395,10 @@
         }
       ],
       "primeira_vez": "2026-11-29T20:15:01-03:00",
+      "ultima_vez": "2026-11-29T20:15:46-03:00",
+      "modpacks": [
+        "Principal"
+      ],
       "projeto_modrinth": "mrcrayfishs-furniture-mod-tools-refurbished"
     },
     {
@@ -2250,6 +2431,10 @@
         }
       ],
       "primeira_vez": "2026-11-29T20:15:01-03:00",
+      "ultima_vez": "2026-11-29T20:15:46-03:00",
+      "modpacks": [
+        "Principal"
+      ],
       "projeto_modrinth": "fusion-connected-textures"
     },
     {
@@ -2282,6 +2467,10 @@
         }
       ],
       "primeira_vez": "2026-11-29T20:15:01-03:00",
+      "ultima_vez": "2026-11-29T20:15:46-03:00",
+      "modpacks": [
+        "Principal"
+      ],
       "projeto_modrinth": "geckolib"
     },
     {
@@ -2314,6 +2503,10 @@
         }
       ],
       "primeira_vez": "2026-11-29T20:14:59-03:00",
+      "ultima_vez": "2026-11-29T20:15:46-03:00",
+      "modpacks": [
+        "Principal"
+      ],
       "projeto_modrinth": "glodium"
     },
     {
@@ -2360,6 +2553,10 @@
         }
       ],
       "primeira_vez": "2026-11-29T20:15:01-03:00",
+      "ultima_vez": "2026-11-29T20:15:46-03:00",
+      "modpacks": [
+        "Principal"
+      ],
       "projeto_modrinth": "the-graveyard-fabric"
     },
     {
@@ -2376,6 +2573,10 @@
       "url": "https://raw.githubusercontent.com/Guihe/pj-launcher-modpack/main/mods/heavy-core-duplication-1.11.jar",
       "origem_url": "manifesto anterior",
       "primeira_vez": "2026-11-29T20:15:01-03:00",
+      "ultima_vez": "2026-11-29T20:15:46-03:00",
+      "modpacks": [
+        "Principal"
+      ],
       "projeto_modrinth": "heavy-core-duplication"
     },
     {
@@ -2408,6 +2609,10 @@
         }
       ],
       "primeira_vez": "2026-11-29T20:15:01-03:00",
+      "ultima_vez": "2026-11-29T20:15:46-03:00",
+      "modpacks": [
+        "Principal"
+      ],
       "projeto_modrinth": "immersive-gateways"
     },
     {
@@ -2440,6 +2645,10 @@
         }
       ],
       "primeira_vez": "2026-11-29T20:15:01-03:00",
+      "ultima_vez": "2026-11-29T20:15:46-03:00",
+      "modpacks": [
+        "Principal"
+      ],
       "projeto_modrinth": "immersive-optimization"
     },
     {
@@ -2511,6 +2720,10 @@
         }
       ],
       "primeira_vez": "2026-11-29T20:15:01-03:00",
+      "ultima_vez": "2026-11-29T20:15:46-03:00",
+      "modpacks": [
+        "Principal"
+      ],
       "projeto_modrinth": "irons-lib"
     },
     {
@@ -2570,7 +2783,11 @@
           "versao": "[26.1.2-2.4,26.1.2-3)"
         }
       ],
-      "primeira_vez": "2026-11-29T20:14:59-03:00"
+      "primeira_vez": "2026-11-29T20:14:59-03:00",
+      "ultima_vez": "2026-11-29T20:15:46-03:00",
+      "modpacks": [
+        "Principal"
+      ]
     },
     {
       "nome": "katters-structures-2.4.jar",
@@ -2586,6 +2803,10 @@
       "url": "https://raw.githubusercontent.com/Guihe/pj-launcher-modpack/main/mods/katters-structures-2.4.jar",
       "origem_url": "manifesto anterior",
       "primeira_vez": "2026-11-29T20:15:01-03:00",
+      "ultima_vez": "2026-11-29T20:15:46-03:00",
+      "modpacks": [
+        "Principal"
+      ],
       "projeto_modrinth": "katters-structures"
     },
     {
@@ -2633,6 +2854,11 @@
         }
       ],
       "primeira_vez": "2026-11-29T20:15:01-03:00",
+      "ultima_vez": "2026-11-29T20:15:46-03:00",
+      "bloqueado": true,
+      "modpacks": [
+        "Principal"
+      ],
       "projeto_modrinth": "krypton-fnp"
     },
     {
@@ -2679,6 +2905,10 @@
         }
       ],
       "primeira_vez": "2026-11-29T20:15:01-03:00",
+      "ultima_vez": "2026-11-29T20:15:46-03:00",
+      "modpacks": [
+        "Principal"
+      ],
       "projeto_modrinth": "lmd"
     },
     {
@@ -2704,6 +2934,10 @@
         }
       ],
       "primeira_vez": "2026-11-29T20:15:01-03:00",
+      "ultima_vez": "2026-11-29T20:15:46-03:00",
+      "modpacks": [
+        "Principal"
+      ],
       "projeto_modrinth": "lithium"
     },
     {
@@ -2754,6 +2988,10 @@
         }
       ],
       "primeira_vez": "2026-11-29T20:15:01-03:00",
+      "ultima_vez": "2026-11-29T20:15:46-03:00",
+      "modpacks": [
+        "Principal"
+      ],
       "projeto_modrinth": "lootr"
     },
     {
@@ -2770,6 +3008,11 @@
       "url": "https://cdn.modrinth.com/data/qm9Jw8Jg/versions/5o9ZRch5/ly-clumps-v1.1.0.jar",
       "origem_url": "modrinth",
       "primeira_vez": "2026-11-29T20:15:01-03:00",
+      "ultima_vez": "2026-11-29T20:15:46-03:00",
+      "bloqueado": true,
+      "modpacks": [
+        "Principal"
+      ],
       "projeto_modrinth": "ly-clumps"
     },
     {
@@ -2802,6 +3045,10 @@
         }
       ],
       "primeira_vez": "2026-11-29T20:15:01-03:00",
+      "ultima_vez": "2026-11-29T20:15:46-03:00",
+      "modpacks": [
+        "Principal"
+      ],
       "projeto_modrinth": "medieval-buildings"
     },
     {
@@ -2834,6 +3081,10 @@
         }
       ],
       "primeira_vez": "2026-11-29T20:15:01-03:00",
+      "ultima_vez": "2026-11-29T20:15:46-03:00",
+      "modpacks": [
+        "Principal"
+      ],
       "projeto_modrinth": "medieval-buildings-end-edition"
     },
     {
@@ -2866,6 +3117,10 @@
         }
       ],
       "primeira_vez": "2026-11-29T20:15:01-03:00",
+      "ultima_vez": "2026-11-29T20:15:46-03:00",
+      "modpacks": [
+        "Principal"
+      ],
       "projeto_modrinth": "medieval-buildings-nether-edition"
     },
     {
@@ -2898,6 +3153,10 @@
         }
       ],
       "primeira_vez": "2026-11-29T20:15:01-03:00",
+      "ultima_vez": "2026-11-29T20:15:46-03:00",
+      "modpacks": [
+        "Principal"
+      ],
       "projeto_modrinth": "midnightlib"
     },
     {
@@ -2930,6 +3189,10 @@
         }
       ],
       "primeira_vez": "2026-11-29T20:15:01-03:00",
+      "ultima_vez": "2026-11-29T20:15:46-03:00",
+      "modpacks": [
+        "Principal"
+      ],
       "projeto_modrinth": "modernfix"
     },
     {
@@ -2982,7 +3245,11 @@
           "versao": "[26.1.2-8.0.2,)"
         }
       ],
-      "primeira_vez": "2026-11-29T20:14:59-03:00"
+      "primeira_vez": "2026-11-29T20:14:59-03:00",
+      "ultima_vez": "2026-11-29T20:15:46-03:00",
+      "modpacks": [
+        "Principal"
+      ]
     },
     {
       "nome": "MoogsEndStructures-universal-1.21-2.1.1.jar",
@@ -3007,6 +3274,10 @@
         }
       ],
       "primeira_vez": "2026-11-29T20:14:59-03:00",
+      "ultima_vez": "2026-11-29T20:15:46-03:00",
+      "modpacks": [
+        "Principal"
+      ],
       "projeto_modrinth": "mes-moogs-end-structures"
     },
     {
@@ -3032,6 +3303,10 @@
         }
       ],
       "primeira_vez": "2026-11-29T20:14:59-03:00",
+      "ultima_vez": "2026-11-29T20:15:46-03:00",
+      "modpacks": [
+        "Principal"
+      ],
       "projeto_modrinth": "mmr-moogs-mineshafts-reimagined"
     },
     {
@@ -3057,6 +3332,10 @@
         }
       ],
       "primeira_vez": "2026-11-29T20:14:59-03:00",
+      "ultima_vez": "2026-11-29T20:15:46-03:00",
+      "modpacks": [
+        "Principal"
+      ],
       "projeto_modrinth": "mns-moogs-nether-structures"
     },
     {
@@ -3082,6 +3361,10 @@
         }
       ],
       "primeira_vez": "2026-11-29T20:14:59-03:00",
+      "ultima_vez": "2026-11-29T20:15:46-03:00",
+      "modpacks": [
+        "Principal"
+      ],
       "projeto_modrinth": "mos-moogs-ocean-structures"
     },
     {
@@ -3107,6 +3390,10 @@
         }
       ],
       "primeira_vez": "2026-11-29T20:14:59-03:00",
+      "ultima_vez": "2026-11-29T20:15:46-03:00",
+      "modpacks": [
+        "Principal"
+      ],
       "projeto_modrinth": "mss-moogs-soaring-structures"
     },
     {
@@ -3149,6 +3436,10 @@
         }
       ],
       "primeira_vez": "2026-11-29T20:14:59-03:00",
+      "ultima_vez": "2026-11-29T20:15:46-03:00",
+      "modpacks": [
+        "Principal"
+      ],
       "projeto_modrinth": "moogs-structure-lib"
     },
     {
@@ -3181,6 +3472,10 @@
         }
       ],
       "primeira_vez": "2026-11-29T20:15:01-03:00",
+      "ultima_vez": "2026-11-29T20:15:46-03:00",
+      "modpacks": [
+        "Principal"
+      ],
       "projeto_modrinth": "more-lights"
     },
     {
@@ -3197,6 +3492,10 @@
       "url": "https://cdn.modrinth.com/data/BynmO8IO/versions/s9HzePgb/NeoEnchant-5.15.1.jar",
       "origem_url": "modrinth",
       "primeira_vez": "2026-11-29T20:14:59-03:00",
+      "ultima_vez": "2026-11-29T20:15:46-03:00",
+      "modpacks": [
+        "Principal"
+      ],
       "projeto_modrinth": "neoenchant"
     },
     {
@@ -3213,6 +3512,11 @@
       "url": "https://cdn.modrinth.com/data/K4Ytaql5/versions/Cct3hGkt/norollback-2.2.0%2B26.3.jar",
       "origem_url": "modrinth",
       "primeira_vez": "2026-11-29T20:15:01-03:00",
+      "ultima_vez": "2026-11-29T20:15:46-03:00",
+      "bloqueado": true,
+      "modpacks": [
+        "Principal"
+      ],
       "projeto_modrinth": "norollback"
     },
     {
@@ -3245,6 +3549,10 @@
         }
       ],
       "primeira_vez": "2026-11-29T20:14:59-03:00",
+      "ultima_vez": "2026-11-29T20:15:46-03:00",
+      "modpacks": [
+        "Principal"
+      ],
       "projeto_modrinth": "not-enough-trials"
     },
     {
@@ -3270,6 +3578,10 @@
         }
       ],
       "primeira_vez": "2026-11-29T20:14:59-03:00",
+      "ultima_vez": "2026-11-29T20:15:46-03:00",
+      "modpacks": [
+        "Principal"
+      ],
       "projeto_modrinth": "nullscape"
     },
     {
@@ -3302,6 +3614,10 @@
         }
       ],
       "primeira_vez": "2026-11-29T20:15:01-03:00",
+      "ultima_vez": "2026-11-29T20:15:46-03:00",
+      "modpacks": [
+        "Principal"
+      ],
       "projeto_modrinth": "packet-fixer"
     },
     {
@@ -3355,6 +3671,10 @@
         }
       ],
       "primeira_vez": "2026-11-29T20:15:01-03:00",
+      "ultima_vez": "2026-11-29T20:15:46-03:00",
+      "modpacks": [
+        "Principal"
+      ],
       "projeto_modrinth": "paladins-and-priests"
     },
     {
@@ -3386,7 +3706,11 @@
           "versao": "[26.1,26.2)"
         }
       ],
-      "primeira_vez": "2026-11-29T20:14:59-03:00"
+      "primeira_vez": "2026-11-29T20:14:59-03:00",
+      "ultima_vez": "2026-11-29T20:15:46-03:00",
+      "modpacks": [
+        "Principal"
+      ]
     },
     {
       "nome": "Placebo-26.1.2-10.0.2.jar",
@@ -3418,6 +3742,10 @@
         }
       ],
       "primeira_vez": "2026-11-29T20:14:59-03:00",
+      "ultima_vez": "2026-11-29T20:15:46-03:00",
+      "modpacks": [
+        "Principal"
+      ],
       "projeto_modrinth": "placebo"
     },
     {
@@ -3476,6 +3804,10 @@
         }
       ],
       "primeira_vez": "2026-11-29T20:14:59-03:00",
+      "ultima_vez": "2026-11-29T20:15:46-03:00",
+      "modpacks": [
+        "Principal"
+      ],
       "projeto_modrinth": "player-animation-library"
     },
     {
@@ -3515,6 +3847,10 @@
         }
       ],
       "primeira_vez": "2026-11-29T20:14:59-03:00",
+      "ultima_vez": "2026-11-29T20:15:46-03:00",
+      "modpacks": [
+        "Principal"
+      ],
       "projeto_modrinth": "playerrevive"
     },
     {
@@ -3585,7 +3921,11 @@
           ]
         }
       ],
-      "primeira_vez": "2026-11-29T20:15:02-03:00"
+      "primeira_vez": "2026-11-29T20:15:02-03:00",
+      "ultima_vez": "2026-11-29T20:15:46-03:00",
+      "modpacks": [
+        "Principal"
+      ]
     },
     {
       "nome": "puzzleslib-v26.1.16-mc26.1.x+neoforge.jar",
@@ -3617,6 +3957,10 @@
         }
       ],
       "primeira_vez": "2026-11-29T20:15:02-03:00",
+      "ultima_vez": "2026-11-29T20:15:46-03:00",
+      "modpacks": [
+        "Principal"
+      ],
       "projeto_modrinth": "puzzles-lib"
     },
     {
@@ -3633,6 +3977,10 @@
       "url": "https://cdn.modrinth.com/data/pSISfJ4O/versions/ZUiulvtg/quick-pack-neoforge-1.5.1%2B26.1.2.jar",
       "origem_url": "manifesto anterior",
       "primeira_vez": "2026-11-29T20:15:02-03:00",
+      "ultima_vez": "2026-11-29T20:15:46-03:00",
+      "modpacks": [
+        "Principal"
+      ],
       "projeto_modrinth": "quick-pack"
     },
     {
@@ -3665,6 +4013,10 @@
         }
       ],
       "primeira_vez": "2026-11-29T20:15:02-03:00",
+      "ultima_vez": "2026-11-29T20:15:46-03:00",
+      "modpacks": [
+        "Principal"
+      ],
       "projeto_modrinth": "ranged-weapon-api"
     },
     {
@@ -3718,6 +4070,10 @@
         }
       ],
       "primeira_vez": "2026-11-29T20:15:02-03:00",
+      "ultima_vez": "2026-11-29T20:15:46-03:00",
+      "modpacks": [
+        "Principal"
+      ],
       "projeto_modrinth": "rechiseled"
     },
     {
@@ -3763,7 +4119,11 @@
           "versao": "[29.5.0.24,)"
         }
       ],
-      "primeira_vez": "2026-11-29T20:15:02-03:00"
+      "primeira_vez": "2026-11-29T20:15:02-03:00",
+      "ultima_vez": "2026-11-29T20:15:46-03:00",
+      "modpacks": [
+        "Principal"
+      ]
     },
     {
       "nome": "ResourcefulConfig-4.0.1.jar",
@@ -3788,6 +4148,11 @@
         }
       ],
       "primeira_vez": "2026-11-29T20:14:59-03:00",
+      "ultima_vez": "2026-11-29T20:15:46-03:00",
+      "bloqueado": true,
+      "modpacks": [
+        "Principal"
+      ],
       "projeto_modrinth": "resourceful-config"
     },
     {
@@ -3834,6 +4199,10 @@
         }
       ],
       "primeira_vez": "2026-11-29T20:14:59-03:00",
+      "ultima_vez": "2026-11-29T20:15:46-03:00",
+      "modpacks": [
+        "Principal"
+      ],
       "projeto_modrinth": "resourceful-lib"
     },
     {
@@ -3887,6 +4256,10 @@
         }
       ],
       "primeira_vez": "2026-11-29T20:15:02-03:00",
+      "ultima_vez": "2026-11-29T20:15:46-03:00",
+      "modpacks": [
+        "Principal"
+      ],
       "projeto_modrinth": "revive-through-grass"
     },
     {
@@ -3940,6 +4313,10 @@
         }
       ],
       "primeira_vez": "2026-11-29T20:15:03-03:00",
+      "ultima_vez": "2026-11-29T20:15:46-03:00",
+      "modpacks": [
+        "Principal"
+      ],
       "projeto_modrinth": "rogues-and-warriors"
     },
     {
@@ -4027,7 +4404,11 @@
           "versao": "[4.0.0,)"
         }
       ],
-      "primeira_vez": "2026-11-29T20:15:03-03:00"
+      "primeira_vez": "2026-11-29T20:15:03-03:00",
+      "ultima_vez": "2026-11-29T20:15:46-03:00",
+      "modpacks": [
+        "Principal"
+      ]
     },
     {
       "nome": "runes-neoforge-1.3.2+26.1.2.jar",
@@ -4084,6 +4465,10 @@
         }
       ],
       "primeira_vez": "2026-11-29T20:15:03-03:00",
+      "ultima_vez": "2026-11-29T20:15:46-03:00",
+      "modpacks": [
+        "Principal"
+      ],
       "projeto_modrinth": "runes"
     },
     {
@@ -4109,6 +4494,10 @@
         }
       ],
       "primeira_vez": "2026-11-29T20:14:59-03:00",
+      "ultima_vez": "2026-11-29T20:15:46-03:00",
+      "modpacks": [
+        "Principal"
+      ],
       "projeto_modrinth": "scalablelux"
     },
     {
@@ -4161,6 +4550,10 @@
         }
       ],
       "primeira_vez": "2026-11-29T20:15:03-03:00",
+      "ultima_vez": "2026-11-29T20:15:46-03:00",
+      "modpacks": [
+        "Principal"
+      ],
       "projeto_modrinth": "servercore"
     },
     {
@@ -4218,6 +4611,10 @@
         }
       ],
       "primeira_vez": "2026-11-29T20:15:03-03:00",
+      "ultima_vez": "2026-11-29T20:15:46-03:00",
+      "modpacks": [
+        "Principal"
+      ],
       "projeto_modrinth": "shogi"
     },
     {
@@ -4258,6 +4655,10 @@
         }
       ],
       "primeira_vez": "2026-11-29T20:15:03-03:00",
+      "ultima_vez": "2026-11-29T20:15:46-03:00",
+      "modpacks": [
+        "Principal"
+      ],
       "projeto_modrinth": "skinrestorer"
     },
     {
@@ -4297,6 +4698,10 @@
         }
       ],
       "primeira_vez": "2026-11-29T20:15:03-03:00",
+      "ultima_vez": "2026-11-29T20:15:46-03:00",
+      "modpacks": [
+        "Principal"
+      ],
       "projeto_modrinth": "sophisticated-backpacks"
     },
     {
@@ -4336,6 +4741,10 @@
         }
       ],
       "primeira_vez": "2026-11-29T20:15:03-03:00",
+      "ultima_vez": "2026-11-29T20:15:46-03:00",
+      "modpacks": [
+        "Principal"
+      ],
       "projeto_modrinth": "sophisticated-core"
     },
     {
@@ -4382,6 +4791,10 @@
         }
       ],
       "primeira_vez": "2026-11-29T20:15:03-03:00",
+      "ultima_vez": "2026-11-29T20:15:46-03:00",
+      "modpacks": [
+        "Principal"
+      ],
       "projeto_modrinth": "sophisticated-storage"
     },
     {
@@ -4407,6 +4820,10 @@
         }
       ],
       "primeira_vez": "2026-11-29T20:15:03-03:00",
+      "ultima_vez": "2026-11-29T20:15:46-03:00",
+      "modpacks": [
+        "Principal"
+      ],
       "projeto_modrinth": "spark"
     },
     {
@@ -4492,6 +4909,10 @@
         }
       ],
       "primeira_vez": "2026-11-29T20:15:03-03:00",
+      "ultima_vez": "2026-11-29T20:15:46-03:00",
+      "modpacks": [
+        "Principal"
+      ],
       "projeto_modrinth": "spell-engine"
     },
     {
@@ -4549,6 +4970,10 @@
         }
       ],
       "primeira_vez": "2026-11-29T20:15:03-03:00",
+      "ultima_vez": "2026-11-29T20:15:46-03:00",
+      "modpacks": [
+        "Principal"
+      ],
       "projeto_modrinth": "spell-power"
     },
     {
@@ -4601,6 +5026,11 @@
         }
       ],
       "primeira_vez": "2026-11-29T20:15:03-03:00",
+      "ultima_vez": "2026-11-29T20:15:46-03:00",
+      "bloqueado": true,
+      "modpacks": [
+        "Principal"
+      ],
       "projeto_modrinth": "springlotus"
     },
     {
@@ -4633,6 +5063,10 @@
         }
       ],
       "primeira_vez": "2026-11-29T20:15:03-03:00",
+      "ultima_vez": "2026-11-29T20:15:46-03:00",
+      "modpacks": [
+        "Principal"
+      ],
       "projeto_modrinth": "stackable-trims"
     },
     {
@@ -4672,6 +5106,10 @@
         }
       ],
       "primeira_vez": "2026-11-29T20:15:03-03:00",
+      "ultima_vez": "2026-11-29T20:15:46-03:00",
+      "modpacks": [
+        "Principal"
+      ],
       "projeto_modrinth": "structure-layout-optimizer"
     },
     {
@@ -4684,7 +5122,7 @@
       "sha256": "1e7282e01618f7a8f9a9c1f3d8b47d1e1ee1844fe09f5c03f4517a94be4f33c5",
       "tamanho": 126659,
       "classificacao": "servidor",
-      "motivo_classificacao": "Modrinth: nao suportado no cliente | vai para o cliente: dependencia obrigatoria de rogues-neoforge-3.1.3.002+26.1.2.jar",
+      "motivo_classificacao": "Modrinth: nao suportado no cliente | vai para o cliente: dependencia obrigatoria de rogues-neoforge-3.1.3.002+26.1.2.jar | vai para o cliente: dependencia obrigatoria de rogues-neoforge-3.1.3.002+26.1.2.jar",
       "url": "https://raw.githubusercontent.com/Guihe/pj-launcher-modpack/main/mods/structure_pool_api-neoforge-1.3.0%2B26.1.2.jar",
       "origem_url": "manifesto anterior",
       "deps": [
@@ -4704,6 +5142,10 @@
         }
       ],
       "primeira_vez": "2026-11-29T20:15:03-03:00",
+      "ultima_vez": "2026-11-29T20:15:46-03:00",
+      "modpacks": [
+        "Principal"
+      ],
       "projeto_modrinth": "structure-pool-api"
     },
     {
@@ -4736,6 +5178,10 @@
         }
       ],
       "primeira_vez": "2026-11-29T20:15:03-03:00",
+      "ultima_vez": "2026-11-29T20:15:46-03:00",
+      "modpacks": [
+        "Principal"
+      ],
       "projeto_modrinth": "supermartijn642s-config-lib"
     },
     {
@@ -4768,6 +5214,10 @@
         }
       ],
       "primeira_vez": "2026-11-29T20:15:03-03:00",
+      "ultima_vez": "2026-11-29T20:15:46-03:00",
+      "modpacks": [
+        "Principal"
+      ],
       "projeto_modrinth": "supermartijn642s-core-lib"
     },
     {
@@ -4800,6 +5250,10 @@
         }
       ],
       "primeira_vez": "2026-11-29T20:15:03-03:00",
+      "ultima_vez": "2026-11-29T20:15:46-03:00",
+      "modpacks": [
+        "Principal"
+      ],
       "projeto_modrinth": "towers-of-chambers-neoforge"
     },
     {
@@ -4816,6 +5270,10 @@
       "url": "https://raw.githubusercontent.com/Guihe/pj-launcher-modpack/main/mods/trial-glow-1.3.0.jar",
       "origem_url": "manifesto anterior",
       "primeira_vez": "2026-11-29T20:15:03-03:00",
+      "ultima_vez": "2026-11-29T20:15:46-03:00",
+      "modpacks": [
+        "Principal"
+      ],
       "projeto_modrinth": "trial-glow"
     },
     {
@@ -4832,6 +5290,10 @@
       "url": "https://raw.githubusercontent.com/Guihe/pj-launcher-modpack/main/mods/tru.e-ending-1.1.4d.jar",
       "origem_url": "manifesto anterior",
       "primeira_vez": "2026-11-29T20:15:04-03:00",
+      "ultima_vez": "2026-11-29T20:15:46-03:00",
+      "modpacks": [
+        "Principal"
+      ],
       "projeto_modrinth": "true-ending"
     },
     {
@@ -4871,6 +5333,10 @@
         }
       ],
       "primeira_vez": "2026-11-29T20:15:04-03:00",
+      "ultima_vez": "2026-11-29T20:15:46-03:00",
+      "modpacks": [
+        "Principal"
+      ],
       "projeto_modrinth": "underground-village-stoneholm"
     },
     {
@@ -4903,6 +5369,10 @@
         }
       ],
       "primeira_vez": "2026-11-29T20:15:04-03:00",
+      "ultima_vez": "2026-11-29T20:15:46-03:00",
+      "modpacks": [
+        "Principal"
+      ],
       "projeto_modrinth": "villagerstradingplus"
     },
     {
@@ -4949,6 +5419,10 @@
         }
       ],
       "primeira_vez": "2026-11-29T20:15:04-03:00",
+      "ultima_vez": "2026-11-29T20:15:46-03:00",
+      "modpacks": [
+        "Principal"
+      ],
       "projeto_modrinth": "waystones"
     },
     {
@@ -5009,6 +5483,10 @@
         }
       ],
       "primeira_vez": "2026-11-29T20:15:04-03:00",
+      "ultima_vez": "2026-11-29T20:15:46-03:00",
+      "modpacks": [
+        "Principal"
+      ],
       "projeto_modrinth": "wizards"
     },
     {
@@ -5075,6 +5553,10 @@
         }
       ],
       "primeira_vez": "2026-11-29T20:15:04-03:00",
+      "ultima_vez": "2026-11-29T20:15:46-03:00",
+      "modpacks": [
+        "Principal"
+      ],
       "projeto_modrinth": "yacl"
     },
     {
@@ -5107,6 +5589,10 @@
         }
       ],
       "primeira_vez": "2026-11-29T20:14:59-03:00",
+      "ultima_vez": "2026-11-29T20:15:46-03:00",
+      "modpacks": [
+        "Principal"
+      ],
       "projeto_modrinth": "yungs-api"
     },
     {
@@ -5146,6 +5632,10 @@
         }
       ],
       "primeira_vez": "2026-11-29T20:14:59-03:00",
+      "ultima_vez": "2026-11-29T20:15:46-03:00",
+      "modpacks": [
+        "Principal"
+      ],
       "projeto_modrinth": "yungs-better-nether-fortresses"
     },
     {
@@ -5185,6 +5675,10 @@
         }
       ],
       "primeira_vez": "2026-11-29T20:14:59-03:00",
+      "ultima_vez": "2026-11-29T20:15:46-03:00",
+      "modpacks": [
+        "Principal"
+      ],
       "projeto_modrinth": "yungs-better-strongholds"
     },
     {
@@ -5238,6 +5732,10 @@
         }
       ],
       "primeira_vez": "2026-11-29T20:15:04-03:00",
+      "ultima_vez": "2026-11-29T20:15:46-03:00",
+      "modpacks": [
+        "Principal"
+      ],
       "projeto_modrinth": "zfastnoise"
     }
   ]
