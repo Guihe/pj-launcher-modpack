@@ -5,24 +5,6 @@
   "modpack": "Principal",
   "mods": [
     {
-      "nome": "accelerated-decay-neoforge-26.1.2.4.jar",
-      "tamanho": 10544,
-      "sha256": "581ec979c1f0665241de5a4611f9111c61b41d90141415b9bcae6363bd23a356",
-      "url": "https://cdn.modrinth.com/data/laX5CckD/versions/BSBkvx2x/accelerated-decay-neoforge-26.1.2.4.jar",
-      "ids": [
-        "accelerateddecay"
-      ]
-    },
-    {
-      "nome": "AchievementOptimizer-neoforge-26.1.2-2.1.2.jar",
-      "tamanho": 15595,
-      "sha256": "dcab53515bd4a6ee06e1e1e8c1e287dd7323d0ffc359639ac3b57d729018404b",
-      "url": "https://cdn.modrinth.com/data/SvXrP8rT/versions/hK5jDfqJ/AchievementOptimizer-neoforge-26.1.2-2.1.2.jar",
-      "ids": [
-        "achiopt"
-      ]
-    },
-    {
       "nome": "ancient_remnants-neoforge-26.1-1.3.1.jar",
       "tamanho": 12690874,
       "sha256": "2f169e57597e4c9c701fb59e79f3e7ad38636abc949c9038540506094e7adae2",
@@ -149,15 +131,6 @@
       ]
     },
     {
-      "nome": "c2me-neoforge-mc26.1.2-0.4.0-alpha.0.102.jar",
-      "tamanho": 3727179,
-      "sha256": "8de64e5175b0f526fd31a33f4561ac03e64300d9e92cc0ba84c9f0d65c6b55d6",
-      "url": "https://cdn.modrinth.com/data/COlSi5iR/versions/U68CNTHF/c2me-neoforge-mc26.1.2-0.4.0-alpha.0.102.jar",
-      "ids": [
-        "c2me"
-      ]
-    },
-    {
       "nome": "Chipped-5.0.0.jar",
       "tamanho": 13946137,
       "sha256": "df16b70f86a1a13069f193093d25f38f2aebc55424d3167e8d2a4599131ce096",
@@ -248,30 +221,12 @@
       ]
     },
     {
-      "nome": "entity-cleaner-0.5.jar",
-      "tamanho": 2855747,
-      "sha256": "66a217bc5ff885d92dcd496d52f41aca2b2596200ed272f66c8b23150e4d8505",
-      "url": "https://cdn.modrinth.com/data/XQPnGl6s/versions/lPDfBBop/entity-cleaner-0.5.jar",
-      "ids": [
-        "mr_entity_cleaner"
-      ]
-    },
-    {
       "nome": "EternalNether-v26.1.4-mc26.1.x-NeoForge.jar",
       "tamanho": 7368000,
       "sha256": "d865f7a2e76c09a704396bb8cc3fe2afd687394882fbdd7c0378911cf0372492",
       "url": "https://raw.githubusercontent.com/Guihe/pj-launcher-modpack/main/mods/EternalNether-v26.1.4-mc26.1.x-NeoForge.jar",
       "ids": [
         "eternalnether"
-      ]
-    },
-    {
-      "nome": "fast-ip-ping-v1.0.12-mc26.1.2.jar",
-      "tamanho": 11321,
-      "sha256": "820a4503c2b4677e97fd485111936a404815e5f3ef96546c49e6da98abfed019",
-      "url": "https://cdn.modrinth.com/data/9mtu0sUO/versions/DVeo5EO0/fast-ip-ping-v1.0.12-mc26.1.2.jar",
-      "ids": [
-        "fastipping"
       ]
     },
     {
@@ -419,15 +374,6 @@
       ]
     },
     {
-      "nome": "kreno-neoforge-26.1.2-26.3.2-26.1.2.jar",
-      "tamanho": 715081,
-      "sha256": "cdc83ef51d2e19ae6ab0a9763f3f6f35da48fb33108b40b3271c9829e8484c81",
-      "url": "https://cdn.modrinth.com/data/JkxWVYwU/versions/5JQ4Ovsk/kreno-neoforge-26.1.2-26.3.2-26.1.2.jar",
-      "ids": [
-        "kreno"
-      ]
-    },
-    {
       "nome": "lithium-neoforge-0.24.7+mc26.1.2.jar",
       "tamanho": 904051,
       "sha256": "814b1afb97522066b83d82d76ea8150e3de03a7e346593d3e4380368972f4337",
@@ -443,15 +389,6 @@
       "url": "https://raw.githubusercontent.com/Guihe/pj-launcher-modpack/main/mods/lootr-neoforge-26.1.2-1.23.38.123.jar",
       "ids": [
         "lootr"
-      ]
-    },
-    {
-      "nome": "ly-clumps-v1.1.0.jar",
-      "tamanho": 80753,
-      "sha256": "b6795cdf7e7b28993972a6bedc38629476f7ad5639a4d566600caccf3607063a",
-      "url": "https://cdn.modrinth.com/data/qm9Jw8Jg/versions/5o9ZRch5/ly-clumps-v1.1.0.jar",
-      "ids": [
-        "mr_ly_clumps"
       ]
     },
     {
@@ -524,15 +461,6 @@
       "url": "https://cdn.modrinth.com/data/BynmO8IO/versions/s9HzePgb/NeoEnchant-5.15.1.jar",
       "ids": [
         "mr_neoenchant"
-      ]
-    },
-    {
-      "nome": "norollback-2.2.0+26.3.jar",
-      "tamanho": 67296,
-      "sha256": "eea8a51fc50f2724525b320d2394f767a6c124a7db8f3a433dbcd1071437d0fd",
-      "url": "https://cdn.modrinth.com/data/K4Ytaql5/versions/Cct3hGkt/norollback-2.2.0%2B26.3.jar",
-      "ids": [
-        "mr_norollback"
       ]
     },
     {
@@ -662,15 +590,6 @@
       ]
     },
     {
-      "nome": "ResourcefulConfig-4.0.1.jar",
-      "tamanho": 419772,
-      "sha256": "c2725f7f2f077f2746acfc5fad997d8510319425c45ee4c1a2ea8d968db324f1",
-      "url": "https://cdn.modrinth.com/data/M1953qlQ/versions/BLREkCgZ/ResourcefulConfig-4.0.1.jar",
-      "ids": [
-        "resourcefulconfig"
-      ]
-    },
-    {
       "nome": "ResourcefulLib-4.0.1.jar",
       "tamanho": 447035,
       "sha256": "4ccedbc89c82a73132eb3a83a5dd3b1923c62d1373aa5cd707780dc5160e9e15",
@@ -785,15 +704,6 @@
       "url": "https://raw.githubusercontent.com/Guihe/pj-launcher-modpack/main/mods/spell_power-neoforge-1.6.2%2B26.1.2.jar",
       "ids": [
         "spell_power"
-      ]
-    },
-    {
-      "nome": "springlotus-neoforge-1.2.2+26.1.2.jar",
-      "tamanho": 830172,
-      "sha256": "42b5e90151f801f7440f8c5ae850e4a4bae253db7b6b95a68a729b19010a889e",
-      "url": "https://cdn.modrinth.com/data/3ExQTm0u/versions/eP3xw6Tj/springlotus-neoforge-1.2.2%2B26.1.2.jar",
-      "ids": [
-        "springlotus"
       ]
     },
     {
