@@ -23,15 +23,6 @@
       ]
     },
     {
-      "nome": "appleskin-neoforge-mc26.1-3.0.9.jar",
-      "tamanho": 80560,
-      "sha256": "32bfe1ed3dea0684259568dbf2b6fe02e939bf398e54af383238bb3b8cac4da6",
-      "url": "https://cdn.modrinth.com/data/EsAfCjCV/versions/i8MiVItH/appleskin-neoforge-mc26.1-3.0.9.jar",
-      "ids": [
-        "appleskin"
-      ]
-    },
-    {
       "nome": "archers-neoforge-3.1.3.002+26.1.2.jar",
       "tamanho": 946783,
       "sha256": "ec1c9f213a3c9b4725ebfdd471b9ce54e2be448dec4e840e28fa3850c2e0087f",
