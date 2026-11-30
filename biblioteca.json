@@ -1,6 +1,6 @@
 {
   "descricao": "Cadastro permanente de todos os mods que ja passaram pelo servidor PJ.",
-  "total": 126,
+  "total": 127,
   "mods": [
     {
       "nome": "accelerated-decay-neoforge-26.1.2.4.jar",
@@ -3816,6 +3816,35 @@
         "INICIAL",
         "VANILLA"
       ]
+    },
+    {
+      "nome": "pjefeitos-1.0.0.jar",
+      "ids": [
+        "pjefeitos"
+      ],
+      "versao": "1.0.0",
+      "nome_exibicao": "PJ Efeitos",
+      "sha256": "cbbdad5f22001c5768ac5d2362a89750cc774922c596543a7be55b18ff22893c",
+      "tamanho": 4590,
+      "classificacao": "servidor",
+      "motivo_classificacao": "displayTest=IGNORE_SERVER_VERSION: o cliente nao precisa do mod",
+      "deps": [
+        {
+          "de": "pjefeitos",
+          "modId": "neoforge",
+          "tipo": "required",
+          "lado": "SERVER",
+          "versao": "[26.1.2.126,)"
+        },
+        {
+          "de": "pjefeitos",
+          "modId": "minecraft",
+          "tipo": "required",
+          "lado": "SERVER",
+          "versao": "[26.1.2]"
+        }
+      ],
+      "primeira_vez": "2026-11-30T09:31:21-03:00"
     },
     {
       "nome": "PlacablePlants-Expanded-NeoForge-26.1.x-v1.1.0.jar",
