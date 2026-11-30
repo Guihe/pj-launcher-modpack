@@ -437,15 +437,6 @@
       ]
     },
     {
-      "nome": "minopp-1.5.0+26.1.2-neoforge.jar",
-      "tamanho": 426585,
-      "sha256": "0c3d84bc7c8c52bbfed81ec9ba74f1fe62121f812ff20784bb06380841214be4",
-      "url": "https://cdn.modrinth.com/data/4QitwNm0/versions/mqrDlAEd/minopp-1.5.0%2B26.1.2-neoforge.jar",
-      "ids": [
-        "minopp"
-      ]
-    },
-    {
       "nome": "modernfix-neoforge-5.27.27+mc26.1.2.jar",
       "tamanho": 529390,
       "sha256": "d6e9c95e173089029c54d4985d4bd89c11260b60707a1e5cff92ec22eb078329",
