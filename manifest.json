@@ -3,5 +3,15 @@
   "minecraft": "26.1.2",
   "modloader": "neoforge",
   "modpack": "VANILLA",
-  "mods": []
+  "mods": [
+    {
+      "nome": "pjassistir-1.0.1.jar",
+      "tamanho": 38862,
+      "sha256": "70cbb8c0fce14ff8dc2b8e02c4fd9893dacbfd8745388cb78988d99509c233b5",
+      "url": "https://github.com/Guihe/pj-launcher-modpack/releases/download/biblioteca/pjassistir-1.0.1.jar",
+      "ids": [
+        "pjassistir"
+      ]
+    }
+  ]
 }
