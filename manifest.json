@@ -5,6 +5,24 @@
   "modpack": "VANILLA",
   "mods": [
     {
+      "nome": "corpse-neoforge-1.1.22+26.1.2.jar",
+      "tamanho": 257903,
+      "sha256": "83615733e05c229fb23d41bc0e79f6ff273ad0b4846b30f0f1f0470c1cf30fbd",
+      "url": "https://raw.githubusercontent.com/Guihe/pj-launcher-modpack/main/mods/corpse-neoforge-1.1.22%2B26.1.2.jar",
+      "ids": [
+        "corpse"
+      ]
+    },
+    {
+      "nome": "curios-neoforge-15.0.0+26.1.2.jar",
+      "tamanho": 441630,
+      "sha256": "ea1e92cd9dbfb93d2d363e2aced406a1749a4ed3e47bf06cce463903a99fd267",
+      "url": "https://raw.githubusercontent.com/Guihe/pj-launcher-modpack/main/mods/curios-neoforge-15.0.0%2B26.1.2.jar",
+      "ids": [
+        "curios"
+      ]
+    },
+    {
       "nome": "pjassistir-1.0.1.jar",
       "tamanho": 38862,
       "sha256": "70cbb8c0fce14ff8dc2b8e02c4fd9893dacbfd8745388cb78988d99509c233b5",
