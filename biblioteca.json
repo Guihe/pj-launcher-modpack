@@ -1,6 +1,6 @@
 {
   "descricao": "Cadastro permanente de todos os mods que ja passaram pelo servidor PJ.",
-  "total": 124,
+  "total": 125,
   "mods": [
     {
       "nome": "accelerated-decay-neoforge-26.1.2.4.jar",
@@ -3747,6 +3747,37 @@
         "Principal"
       ],
       "projeto_modrinth": "paladins-and-priests"
+    },
+    {
+      "nome": "pjassistir-1.0.0.jar",
+      "ids": [
+        "pjassistir"
+      ],
+      "versao": "1.0.0",
+      "nome_exibicao": "PJ Assistir",
+      "sha256": "08bd984e5594590db8b1fd72176e96cf496a9cc4da2c2a1ccc0b1b6a34985d55",
+      "tamanho": 38682,
+      "classificacao": "ambos",
+      "motivo_classificacao": "adiciona texturas/modelos/idiomas (blocos, itens ou entidades)",
+      "url": "https://github.com/Guihe/pj-launcher-modpack/releases/download/biblioteca/pjassistir-1.0.0.jar",
+      "origem_url": "github-release",
+      "deps": [
+        {
+          "de": "pjassistir",
+          "modId": "neoforge",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1.2.126,)"
+        },
+        {
+          "de": "pjassistir",
+          "modId": "minecraft",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1.2]"
+        }
+      ],
+      "primeira_vez": "2026-11-30T00:42:48-03:00"
     },
     {
       "nome": "PlacablePlants-Expanded-NeoForge-26.1.x-v1.1.0.jar",
