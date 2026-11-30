@@ -5,6 +5,15 @@
   "modpack": "VANILLA",
   "mods": [
     {
+      "nome": "athena-4.7.3.jar",
+      "tamanho": 105020,
+      "sha256": "e0cf1eb366d8ada36c3f03cddae01be2b11b90a6684849e829b89c0ffac15888",
+      "url": "https://raw.githubusercontent.com/Guihe/pj-launcher-modpack/main/mods/athena-4.7.3.jar",
+      "ids": [
+        "athena"
+      ]
+    },
+    {
       "nome": "corpse-neoforge-1.1.22+26.1.2.jar",
       "tamanho": 257903,
       "sha256": "83615733e05c229fb23d41bc0e79f6ff273ad0b4846b30f0f1f0470c1cf30fbd",
@@ -20,6 +29,24 @@
       "url": "https://raw.githubusercontent.com/Guihe/pj-launcher-modpack/main/mods/curios-neoforge-15.0.0%2B26.1.2.jar",
       "ids": [
         "curios"
+      ]
+    },
+    {
+      "nome": "geckolib-neoforge-26.1.2-5.5.3.jar",
+      "tamanho": 663162,
+      "sha256": "89ff84f7c76b468e609d09553d8e7e197bb2be902af204319d88ccf6b3a184c9",
+      "url": "https://cdn.modrinth.com/data/8BmcQJ2H/versions/1MNDO4Vd/geckolib-neoforge-26.1.2-5.5.3.jar",
+      "ids": [
+        "geckolib"
+      ]
+    },
+    {
+      "nome": "oritech-2.0.0-exp15.jar",
+      "tamanho": 11808191,
+      "sha256": "04b23767e5d61848b70bc796dfe676c6ed3813dba4f201e8ef622e32ddb3514d",
+      "url": "https://cdn.modrinth.com/data/4sYI62kA/versions/LxazcVpO/oritech-2.0.0-exp15.jar",
+      "ids": [
+        "oritech"
       ]
     },
     {
