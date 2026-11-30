@@ -4828,7 +4828,8 @@
       "primeira_vez": "2026-11-29T20:15:03-03:00",
       "modpacks": [
         "INICIAL",
-        "Principal"
+        "Principal",
+        "VANILLA"
       ],
       "projeto_modrinth": "skinrestorer"
     },
