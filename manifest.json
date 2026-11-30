@@ -509,6 +509,15 @@
       ]
     },
     {
+      "nome": "pjassistir-1.0.0.jar",
+      "tamanho": 38682,
+      "sha256": "08bd984e5594590db8b1fd72176e96cf496a9cc4da2c2a1ccc0b1b6a34985d55",
+      "url": "https://github.com/Guihe/pj-launcher-modpack/releases/download/biblioteca/pjassistir-1.0.0.jar",
+      "ids": [
+        "pjassistir"
+      ]
+    },
+    {
       "nome": "PlacablePlants-Expanded-NeoForge-26.1.x-v1.1.0.jar",
       "tamanho": 111226,
       "sha256": "14c3257e586e6593960a3fcab751aefae7e9d6fbbb1e38ba37edba9ed6304fa5",
