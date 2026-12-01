@@ -8547,6 +8547,9 @@
         }
       ],
       "primeira_vez": "2026-12-01T13:43:58-03:00",
+      "modpacks": [
+        "VANILLA"
+      ],
       "projeto_modrinth": "searchables"
     },
     {
