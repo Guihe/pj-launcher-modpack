@@ -1,6 +1,6 @@
 {
   "descricao": "Cadastro permanente de todos os mods que ja passaram pelo servidor PJ.",
-  "total": 131,
+  "total": 144,
   "mods": [
     {
       "nome": "accelerated-decay-neoforge-26.1.2.4.jar",
@@ -724,6 +724,31 @@
       "projeto_modrinth": "ati-structures-vanilla-edition"
     },
     {
+      "nome": "BadOptimizations-3.0.1-26.1-4.jar",
+      "ids": [
+        "badoptimizations"
+      ],
+      "versao": "3.0.1",
+      "nome_exibicao": "BadOptimizations",
+      "sha256": "6dd8ef00b63328f73865a507c90cc99eb4c0963b372e57f9830739981b08abf5",
+      "tamanho": 76190,
+      "classificacao": "cliente",
+      "motivo_classificacao": "Modrinth: so cliente",
+      "url": "https://cdn.modrinth.com/data/g96Z4WVZ/versions/J0NMnnFn/BadOptimizations-3.0.1-26.1-4.jar",
+      "origem_url": "modrinth",
+      "deps": [
+        {
+          "de": "badoptimizations",
+          "modId": "minecraft",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1,)"
+        }
+      ],
+      "primeira_vez": "2026-11-30T23:18:56-03:00",
+      "projeto_modrinth": "badoptimizations"
+    },
+    {
       "nome": "baguettelib-26.1.2-NeoForge-2.0.7.jar",
       "ids": [
         "baguettelib"
@@ -856,6 +881,38 @@
         "Principal"
       ],
       "projeto_modrinth": "better-library"
+    },
+    {
+      "nome": "betterbiomeblend-neoforge-26.1-1.4.0.jar",
+      "ids": [
+        "betterbiomeblend"
+      ],
+      "versao": "1.4.0",
+      "nome_exibicao": "Better Biome Blend",
+      "sha256": "c4fa4f723fcae571d4f697c66221a20f55b453e9e00a49a9133713f2321fbfec",
+      "tamanho": 67117,
+      "classificacao": "cliente",
+      "motivo_classificacao": "Modrinth: so cliente",
+      "url": "https://cdn.modrinth.com/data/Rs6c7WyL/versions/V0l6Pv9p/betterbiomeblend-neoforge-26.1-1.4.0.jar",
+      "origem_url": "modrinth",
+      "deps": [
+        {
+          "de": "betterbiomeblend",
+          "modId": "neoforge",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1.0.1-beta,)"
+        },
+        {
+          "de": "betterbiomeblend",
+          "modId": "minecraft",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1, 26.2)"
+        }
+      ],
+      "primeira_vez": "2026-11-30T23:18:56-03:00",
+      "projeto_modrinth": "better-biome-blend"
     },
     {
       "nome": "bettercombat-neoforge-3.2.2+26.1.2.jar",
@@ -1606,6 +1663,38 @@
       ]
     },
     {
+      "nome": "Chunky-NeoForge-1.5.66.jar",
+      "ids": [
+        "chunky"
+      ],
+      "versao": "1.5.66",
+      "nome_exibicao": "Chunky",
+      "sha256": "9f9303da0185fa0ae0e1d3f10a0f07b8d9e5a21e77931d4fc162dcc718a0ab4f",
+      "tamanho": 441998,
+      "classificacao": "ambos",
+      "motivo_classificacao": "Modrinth: cliente optional, servidor optional",
+      "url": "https://cdn.modrinth.com/data/fALzjamp/versions/sDFaDSkE/Chunky-NeoForge-1.5.66.jar",
+      "origem_url": "modrinth",
+      "deps": [
+        {
+          "de": "chunky",
+          "modId": "neoforge",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1.0.0-beta,)"
+        },
+        {
+          "de": "chunky",
+          "modId": "minecraft",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1,)"
+        }
+      ],
+      "primeira_vez": "2026-11-30T23:18:56-03:00",
+      "projeto_modrinth": "chunky"
+    },
+    {
       "nome": "cloth-config-26.1.154.jar",
       "ids": [
         "cloth_config"
@@ -2000,6 +2089,87 @@
       "projeto_modrinth": "dawn-of-time"
     },
     {
+      "nome": "disconnect-packet-fix-neoforge-2.1.1.jar",
+      "ids": [
+        "disconnect_packet_fix"
+      ],
+      "versao": "2.1.1",
+      "nome_exibicao": "Disconnect Packet Fix",
+      "sha256": "9b76256eaee4d63232d1e633dc8c27f5fa7ed76360938220daa4fa08e3819165",
+      "tamanho": 6413,
+      "classificacao": "servidor",
+      "motivo_classificacao": "Modrinth: nao suportado no cliente",
+      "url": "https://cdn.modrinth.com/data/rd9rKuJT/versions/QDn3Puib/disconnect-packet-fix-neoforge-2.1.1.jar",
+      "origem_url": "modrinth",
+      "deps": [
+        {
+          "de": "disconnect_packet_fix",
+          "modId": "neoforge",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1.0.15-beta,)"
+        },
+        {
+          "de": "disconnect_packet_fix",
+          "modId": "minecraft",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1,27.0)"
+        }
+      ],
+      "primeira_vez": "2026-11-30T23:18:56-03:00",
+      "projeto_modrinth": "disconnect-packet-fix"
+    },
+    {
+      "nome": "dynamic-fps-3.11.7+minecraft-26.1.0-neoforge.jar",
+      "ids": [
+        "dynamic_fps"
+      ],
+      "versao": "3.11.7",
+      "nome_exibicao": "Dynamic FPS",
+      "sha256": "7a0ef098fa6c16a9d786d82c77148db5b23a825e6b277ffdc2a1b8e14db037d5",
+      "tamanho": 184719,
+      "classificacao": "cliente",
+      "motivo_classificacao": "Modrinth: so cliente",
+      "url": "https://cdn.modrinth.com/data/LQ3K71Q1/versions/V6JHyPSD/dynamic-fps-3.11.7%2Bminecraft-26.1.0-neoforge.jar",
+      "origem_url": "modrinth",
+      "deps": [
+        {
+          "de": "dynamic_fps",
+          "modId": "minecraft",
+          "tipo": "required",
+          "lado": "CLIENT",
+          "versao": "[26.1.0,)"
+        }
+      ],
+      "embutidos": [
+        {
+          "arquivo": "battery-2.1.0.jar",
+          "ids": [],
+          "versao": "",
+          "deps": []
+        },
+        {
+          "arquivo": "net.lostluma.dynamic-fps-3.11.7+minecraft-26.1.0-common.jar",
+          "ids": [
+            "dynamic_fps_common"
+          ],
+          "versao": "3.11.7",
+          "deps": [
+            {
+              "de": "dynamic_fps_common",
+              "modId": "minecraft",
+              "tipo": "required",
+              "lado": "CLIENT",
+              "versao": "[26.1,)"
+            }
+          ]
+        }
+      ],
+      "primeira_vez": "2026-11-30T23:18:56-03:00",
+      "projeto_modrinth": "dynamic-fps"
+    },
+    {
       "nome": "endrem-neoforge-26.1-6.2.0.jar",
       "ids": [
         "endrem"
@@ -2055,6 +2225,86 @@
         "Principal"
       ],
       "projeto_modrinth": "entity-cleaner"
+    },
+    {
+      "nome": "entityculling-neoforge-1.12.2-mc26.1.2.jar",
+      "ids": [
+        "entityculling"
+      ],
+      "versao": "1.12.2",
+      "nome_exibicao": "EntityCulling",
+      "sha256": "d57c760d0d08ba46463daa1e3bde1b6679f801590075901c3ebbe0cfe880a951",
+      "tamanho": 1511066,
+      "classificacao": "cliente",
+      "motivo_classificacao": "Modrinth: so cliente",
+      "url": "https://cdn.modrinth.com/data/NNAgCjsB/versions/n1wzlXRV/entityculling-neoforge-1.12.2-mc26.1.2.jar",
+      "origem_url": "modrinth",
+      "deps": [
+        {
+          "de": "entityculling",
+          "modId": "minecraft",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "~26.1"
+        },
+        {
+          "de": "entityculling",
+          "modId": "neoforge",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.0,)"
+        }
+      ],
+      "embutidos": [
+        {
+          "arquivo": "TRansition-1.0.28-26.1.2-neoforge-SNAPSHOT.jar",
+          "ids": [
+            "transition"
+          ],
+          "versao": "1.0.28",
+          "deps": [
+            {
+              "de": "transition",
+              "modId": "minecraft",
+              "tipo": "required",
+              "lado": "BOTH",
+              "versao": "~26.1"
+            },
+            {
+              "de": "transition",
+              "modId": "neoforge",
+              "tipo": "required",
+              "lado": "BOTH",
+              "versao": "[26.0,)"
+            }
+          ]
+        },
+        {
+          "arquivo": "TRender-1.0.17-26.1.2-neoforge-SNAPSHOT.jar",
+          "ids": [
+            "trender"
+          ],
+          "versao": "1.0.17",
+          "deps": [
+            {
+              "de": "trender",
+              "modId": "minecraft",
+              "tipo": "required",
+              "lado": "BOTH",
+              "versao": "~26.1"
+            },
+            {
+              "de": "trender",
+              "modId": "neoforge",
+              "tipo": "required",
+              "lado": "BOTH",
+              "versao": "[26.0,)"
+            }
+          ]
+        }
+      ],
+      "primeira_vez": "2026-11-30T23:18:56-03:00",
+      "projeto_modrinth": "entityculling"
     },
     {
       "nome": "EternalNether-v26.1.4-mc26.1.x-NeoForge.jar",
@@ -2618,6 +2868,38 @@
       "projeto_modrinth": "glodium"
     },
     {
+      "nome": "Gnetum-4.6.5+26.1.2-neoforge.jar",
+      "ids": [
+        "gnetum"
+      ],
+      "versao": "4.6.5+26.1.2-neoforge",
+      "nome_exibicao": "Gnetum",
+      "sha256": "055fe1d18a0be8a6a4ddcf4aa94800548a9aa57a428296f3c82cc0fb2978bc13",
+      "tamanho": 95599,
+      "classificacao": "cliente",
+      "motivo_classificacao": "Modrinth: so cliente",
+      "url": "https://cdn.modrinth.com/data/7MoE34WK/versions/D03qZ31f/Gnetum-4.6.5%2B26.1.2-neoforge.jar",
+      "origem_url": "modrinth",
+      "deps": [
+        {
+          "de": "gnetum",
+          "modId": "neoforge",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": ""
+        },
+        {
+          "de": "gnetum",
+          "modId": "minecraft",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1,26.1.2]"
+        }
+      ],
+      "primeira_vez": "2026-11-30T23:18:56-03:00",
+      "projeto_modrinth": "gnetum"
+    },
+    {
       "nome": "graveyard-NEOFORGE-4.0.0+mc26.1.2.jar",
       "ids": [
         "graveyard"
@@ -2686,6 +2968,46 @@
         "Principal"
       ],
       "projeto_modrinth": "heavy-core-duplication"
+    },
+    {
+      "nome": "ImmediatelyFast-NeoForge-1.15.3+26.1.jar",
+      "ids": [
+        "immediatelyfast"
+      ],
+      "versao": "1.15.3+26.1",
+      "nome_exibicao": "ImmediatelyFast",
+      "sha256": "0d95ed9cb59f134e49cf123d90f3f96b28407e91fe31f515109ccf6cd7797344",
+      "tamanho": 312276,
+      "classificacao": "cliente",
+      "motivo_classificacao": "Modrinth: so cliente",
+      "url": "https://cdn.modrinth.com/data/5ZwdcRci/versions/adbrNJLm/ImmediatelyFast-NeoForge-1.15.3%2B26.1.jar",
+      "origem_url": "modrinth",
+      "deps": [
+        {
+          "de": "immediatelyfast",
+          "modId": "minecraft",
+          "tipo": "required",
+          "lado": "CLIENT",
+          "versao": "[26.1.0,26.2.0)"
+        },
+        {
+          "de": "immediatelyfast",
+          "modId": "neoforge",
+          "tipo": "required",
+          "lado": "CLIENT",
+          "versao": "[26.1.0.0,26.2.0.0)"
+        }
+      ],
+      "embutidos": [
+        {
+          "arquivo": "Reflect-1.6.2.jar",
+          "ids": [],
+          "versao": "",
+          "deps": []
+        }
+      ],
+      "primeira_vez": "2026-11-30T23:18:56-03:00",
+      "projeto_modrinth": "immediatelyfast"
     },
     {
       "nome": "immersive_gateways-neoforge-0.0.7.jar",
@@ -2896,6 +3218,63 @@
         "INICIAL",
         "Principal"
       ]
+    },
+    {
+      "nome": "Ixeris-4.6.11+26.1.2-neoforge.jar",
+      "ids": [
+        "ixeris_dummy"
+      ],
+      "versao": "4.6.11+26.1.2-neoforge",
+      "nome_exibicao": "Ixeris",
+      "sha256": "34a306cc82a7593b859c68293dd71edc47c38431687a3d0560179bdf8f7f8680",
+      "tamanho": 695526,
+      "classificacao": "cliente",
+      "motivo_classificacao": "Modrinth: so cliente",
+      "url": "https://cdn.modrinth.com/data/p8RJPJIC/versions/J3fjVoMO/Ixeris-4.6.11%2B26.1.2-neoforge.jar",
+      "origem_url": "modrinth",
+      "deps": [
+        {
+          "de": "ixeris",
+          "modId": "neoforge",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": ""
+        },
+        {
+          "de": "ixeris",
+          "modId": "minecraft",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1,26.1.2]"
+        }
+      ],
+      "embutidos": [
+        {
+          "arquivo": "Ixeris-4.6.11+26.1.2-neoforge-mod.jar",
+          "ids": [
+            "ixeris"
+          ],
+          "versao": "4.6.11+26.1.2-neoforge",
+          "deps": [
+            {
+              "de": "ixeris",
+              "modId": "neoforge",
+              "tipo": "required",
+              "lado": "BOTH",
+              "versao": ""
+            },
+            {
+              "de": "ixeris",
+              "modId": "minecraft",
+              "tipo": "required",
+              "lado": "BOTH",
+              "versao": "[26.1,26.1.2]"
+            }
+          ]
+        }
+      ],
+      "primeira_vez": "2026-11-30T23:18:56-03:00",
+      "projeto_modrinth": "ixeris"
     },
     {
       "nome": "katters-structures-2.4.jar",
@@ -3632,6 +4011,75 @@
       "projeto_modrinth": "more-lights"
     },
     {
+      "nome": "moreculling-neoforge-26.1.2-1.7.4.jar",
+      "ids": [
+        "moreculling"
+      ],
+      "versao": "1.7.4",
+      "nome_exibicao": "More Culling",
+      "sha256": "44978261df6ffdf1cddf868022a5d923085d72b67e61218d8fe9edd9bb3cc7d8",
+      "tamanho": 353843,
+      "classificacao": "cliente",
+      "motivo_classificacao": "Modrinth: so cliente",
+      "url": "https://cdn.modrinth.com/data/51shyZVL/versions/r6dLgc9r/moreculling-neoforge-26.1.2-1.7.4.jar",
+      "origem_url": "modrinth",
+      "deps": [
+        {
+          "de": "moreculling",
+          "modId": "neoforge",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1.0.0-beta,)"
+        },
+        {
+          "de": "moreculling",
+          "modId": "minecraft",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1,)"
+        },
+        {
+          "de": "moreculling",
+          "modId": "sodium",
+          "tipo": "incompatible",
+          "lado": "BOTH",
+          "versao": "[, 0.6.7)"
+        }
+      ],
+      "embutidos": [
+        {
+          "arquivo": "mixinsquared-neoforge-0.2.0.jar",
+          "ids": [],
+          "versao": "",
+          "deps": []
+        },
+        {
+          "arquivo": "MixinSquared-0.2.0.jar",
+          "ids": [],
+          "versao": "",
+          "deps": []
+        },
+        {
+          "arquivo": "conditional-mixin-neoforge-0.6.3.jar",
+          "ids": [
+            "conditional_mixin"
+          ],
+          "versao": "0.6.3",
+          "deps": [
+            {
+              "de": "conditional_mixin",
+              "modId": "neoforge",
+              "tipo": "required",
+              "lado": "BOTH",
+              "versao": "[20.5,)"
+            }
+          ]
+        }
+      ],
+      "primeira_vez": "2026-11-30T23:18:56-03:00",
+      "projeto_modrinth": "moreculling"
+    },
+    {
       "nome": "NeoEnchant-5.15.1.jar",
       "ids": [
         "mr_neoenchant"
@@ -4279,6 +4727,54 @@
         "Principal"
       ],
       "projeto_modrinth": "quick-pack"
+    },
+    {
+      "nome": "quick-pack-neoforge-1.5.2+26.1.2.jar",
+      "ids": [
+        "quick_pack"
+      ],
+      "versao": "1.5.2",
+      "nome_exibicao": "quick-pack",
+      "sha256": "23f69236b034aa32edc2a0b94e6280d6e6016b1e2cc468888dfe176b3581a584",
+      "tamanho": 21441,
+      "classificacao": "ambos",
+      "motivo_classificacao": "Modrinth: cliente optional, servidor optional",
+      "url": "https://cdn.modrinth.com/data/pSISfJ4O/versions/tpG6P3E9/quick-pack-neoforge-1.5.2%2B26.1.2.jar",
+      "origem_url": "modrinth",
+      "primeira_vez": "2026-11-30T23:18:56-03:00",
+      "projeto_modrinth": "quick-pack"
+    },
+    {
+      "nome": "railoptimization-2.0+mc26.1.2-neoforge.jar",
+      "ids": [
+        "railoptimization"
+      ],
+      "versao": "2.0",
+      "nome_exibicao": "RailOptimization",
+      "sha256": "d396a385de9e7e4edd3bbe4788749d460a436a910a409992e80a718de4edb571",
+      "tamanho": 116298,
+      "classificacao": "servidor",
+      "motivo_classificacao": "Modrinth: nao suportado no cliente",
+      "url": "https://cdn.modrinth.com/data/QSvN5pBU/versions/kJxSNgM0/railoptimization-2.0%2Bmc26.1.2-neoforge.jar",
+      "origem_url": "modrinth",
+      "deps": [
+        {
+          "de": "railoptimization",
+          "modId": "neoforge",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[0,)"
+        },
+        {
+          "de": "railoptimization",
+          "modId": "minecraft",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1,)"
+        }
+      ],
+      "primeira_vez": "2026-11-30T23:18:56-03:00",
+      "projeto_modrinth": "railoptimization"
     },
     {
       "nome": "ranged_weapon_api-neoforge-4.0.0+26.1.2.jar",
@@ -4960,6 +5456,49 @@
         "VANILLA"
       ],
       "projeto_modrinth": "skinrestorer"
+    },
+    {
+      "nome": "sodium-neoforge-0.9.2+mc26.1.2.jar",
+      "ids": [
+        "sodium"
+      ],
+      "versao": "0.9.2+mc26.1.2",
+      "nome_exibicao": "Sodium",
+      "sha256": "e760fb2ad8bacd8e706f71e78e48f9d93a5c66a4d5976e4db053abebf9f08252",
+      "tamanho": 1260562,
+      "classificacao": "cliente",
+      "motivo_classificacao": "Modrinth: so cliente",
+      "url": "https://cdn.modrinth.com/data/AANobbMI/versions/zg4YQ9EL/sodium-neoforge-0.9.2%2Bmc26.1.2.jar",
+      "origem_url": "modrinth",
+      "deps": [
+        {
+          "de": "sodium",
+          "modId": "neoforge",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1.2.10-beta,)"
+        }
+      ],
+      "embutidos": [
+        {
+          "arquivo": "net.caffeinemc.sodium-neoforge-0.9.2+mc26.1.2-mod.jar",
+          "ids": [
+            "sodium"
+          ],
+          "versao": "0.9.2+mc26.1.2",
+          "deps": [
+            {
+              "de": "sodium",
+              "modId": "neoforge",
+              "tipo": "required",
+              "lado": "BOTH",
+              "versao": "[26.1.2.10-beta,)"
+            }
+          ]
+        }
+      ],
+      "primeira_vez": "2026-11-30T23:18:57-03:00",
+      "projeto_modrinth": "sodium"
     },
     {
       "nome": "sophisticatedbackpacks-26.1.2-3.26.20.2250.jar",
