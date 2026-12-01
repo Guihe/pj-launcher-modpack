@@ -149,15 +149,6 @@
       ]
     },
     {
-      "nome": "emotecraft-for-MC26.1.2-3.3.0-b.build.177.jar",
-      "tamanho": 931206,
-      "sha256": "35671269ab94457c3cd2a89dc4c3ae8650ef4b8d40459dbc9f1528de82ac1776",
-      "url": "https://cdn.modrinth.com/data/pZ2wrerK/versions/7xQ43ksm/emotecraft-for-MC26.1.2-3.3.0-b.build.177.jar",
-      "ids": [
-        "emotecraft"
-      ]
-    },
-    {
       "nome": "entityculling-neoforge-1.12.2-mc26.1.2.jar",
       "tamanho": 1511066,
       "sha256": "d57c760d0d08ba46463daa1e3bde1b6679f801590075901c3ebbe0cfe880a951",
@@ -425,15 +416,6 @@
       "url": "https://cdn.modrinth.com/data/tCkE8p2N/versions/c4uzJQYp/Placebo-26.1.2-10.0.2.jar",
       "ids": [
         "placebo"
-      ]
-    },
-    {
-      "nome": "PlayerAnimationLibMerged-1.2.10+mc.26.1.jar",
-      "tamanho": 402113,
-      "sha256": "11c2717aa4780ad7e637dacb50213d8727ce11b715c6e6019a3c9b4e2d74961b",
-      "url": "https://cdn.modrinth.com/data/ha1mEyJS/versions/edC6tpuF/PlayerAnimationLibMerged-1.2.10%2Bmc.26.1.jar",
-      "ids": [
-        "player_animation_library"
       ]
     },
     {
