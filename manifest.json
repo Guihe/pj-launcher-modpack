@@ -95,24 +95,6 @@
       ]
     },
     {
-      "nome": "connector-3.0.0-beta.7+26.1.2-full.jar",
-      "tamanho": 1068805,
-      "sha256": "a10314039d51fe6e6980d57dee957a959b3a6e81b4ed66bcd416cadbb09f254d",
-      "url": "https://cdn.modrinth.com/data/u58R1TMW/versions/Fdq3p4uT/connector-3.0.0-beta.7%2B26.1.2-full.jar",
-      "ids": [
-        "connector"
-      ]
-    },
-    {
-      "nome": "ConnectorExtras-2.0.4+26.1.2.jar",
-      "tamanho": 139577,
-      "sha256": "e5fd360e3b125e3acaa372a735bd321150b7bb302bc678471a8e587861fba3af",
-      "url": "https://cdn.modrinth.com/data/FYpiwiBR/versions/iHaZEnHy/ConnectorExtras-2.0.4%2B26.1.2.jar",
-      "ids": [
-        "connectorextras"
-      ]
-    },
-    {
       "nome": "corpse-neoforge-1.1.22+26.1.2.jar",
       "tamanho": 257903,
       "sha256": "83615733e05c229fb23d41bc0e79f6ff273ad0b4846b30f0f1f0470c1cf30fbd",
