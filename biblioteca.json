@@ -1,6 +1,6 @@
 {
   "descricao": "Cadastro permanente de todos os mods que ja passaram pelo servidor PJ.",
-  "total": 153,
+  "total": 155,
   "mods": [
     {
       "nome": "accelerated-decay-neoforge-26.1.2.4.jar",
@@ -292,6 +292,9 @@
         }
       ],
       "primeira_vez": "2026-12-01T05:49:46-03:00",
+      "modpacks": [
+        "VANILLA"
+      ],
       "projeto_modrinth": "antiblocksrechiseled"
     },
     {
@@ -3391,7 +3394,8 @@
       "primeira_vez": "2026-11-29T20:15:01-03:00",
       "modpacks": [
         "INICIAL",
-        "Principal"
+        "Principal",
+        "VANILLA"
       ],
       "projeto_modrinth": "fusion-connected-textures"
     },
@@ -3934,6 +3938,9 @@
       "url": "https://cdn.modrinth.com/data/DosZdmJF/versions/Au7C10ST/jakes-build-tools-v5.0.5.jar",
       "origem_url": "modrinth",
       "primeira_vez": "2026-12-01T05:49:46-03:00",
+      "modpacks": [
+        "VANILLA"
+      ],
       "projeto_modrinth": "jakes-build-tools"
     },
     {
@@ -4223,6 +4230,22 @@
         "Principal"
       ],
       "projeto_modrinth": "ly-clumps"
+    },
+    {
+      "nome": "mastercutter-1.6.2-mc26.1.jar",
+      "ids": [
+        "mr_mastercutter"
+      ],
+      "versao": "1.6.2-mc26.1",
+      "nome_exibicao": "MasterCutter",
+      "sha256": "4c40eacd3b6467e99cca6ebd369ab4ed067af5920a4779f43a40e8654420e3b4",
+      "tamanho": 407239,
+      "classificacao": "ambos",
+      "motivo_classificacao": "Modrinth: cliente optional, servidor required",
+      "url": "https://cdn.modrinth.com/data/DuUMFIfX/versions/BRj3SJWL/mastercutter-1.6.2-mc26.1.jar",
+      "origem_url": "modrinth",
+      "primeira_vez": "2026-12-01T07:37:57-03:00",
+      "projeto_modrinth": "mastercutter"
     },
     {
       "nome": "medieval_buildings-neoforge-26.1.2-1.2.0.jar",
@@ -5366,6 +5389,9 @@
         }
       ],
       "primeira_vez": "2026-12-01T05:49:46-03:00",
+      "modpacks": [
+        "VANILLA"
+      ],
       "projeto_modrinth": "polymorph_plus"
     },
     {
@@ -5641,7 +5667,8 @@
       "primeira_vez": "2026-11-29T20:15:02-03:00",
       "modpacks": [
         "INICIAL",
-        "Principal"
+        "Principal",
+        "VANILLA"
       ],
       "projeto_modrinth": "rechiseled"
     },
@@ -6359,6 +6386,9 @@
         }
       ],
       "primeira_vez": "2026-12-01T05:49:46-03:00",
+      "modpacks": [
+        "VANILLA"
+      ],
       "projeto_modrinth": "sophisticated-backpacks"
     },
     {
@@ -6441,6 +6471,9 @@
         }
       ],
       "primeira_vez": "2026-12-01T05:49:46-03:00",
+      "modpacks": [
+        "VANILLA"
+      ],
       "projeto_modrinth": "sophisticated-core"
     },
     {
@@ -6537,6 +6570,9 @@
         }
       ],
       "primeira_vez": "2026-12-01T05:49:46-03:00",
+      "modpacks": [
+        "VANILLA"
+      ],
       "projeto_modrinth": "sophisticated-storage"
     },
     {
@@ -6965,7 +7001,8 @@
       "primeira_vez": "2026-11-29T20:15:03-03:00",
       "modpacks": [
         "INICIAL",
-        "Principal"
+        "Principal",
+        "VANILLA"
       ],
       "projeto_modrinth": "supermartijn642s-config-lib"
     },
@@ -7001,9 +7038,26 @@
       "primeira_vez": "2026-11-29T20:15:03-03:00",
       "modpacks": [
         "INICIAL",
-        "Principal"
+        "Principal",
+        "VANILLA"
       ],
       "projeto_modrinth": "supermartijn642s-core-lib"
+    },
+    {
+      "nome": "too-many-trials-1.0.0.jar",
+      "ids": [
+        "mr_too_manytrials"
+      ],
+      "versao": "1.0.0",
+      "nome_exibicao": "Too Many Trials",
+      "sha256": "be71ad114963694fc7f167950e45738d7ae8f2f90570b4c66f6e90b8525525af",
+      "tamanho": 632871,
+      "classificacao": "ambos",
+      "motivo_classificacao": "Modrinth: cliente optional, servidor required",
+      "url": "https://cdn.modrinth.com/data/zDZHzg5L/versions/ycy0Ps9s/too-many-trials-1.0.0.jar",
+      "origem_url": "modrinth",
+      "primeira_vez": "2026-12-01T07:37:57-03:00",
+      "projeto_modrinth": "too-many-trials"
     },
     {
       "nome": "towers_of_chambers-neoforge-26.1.2-44.57.jar",
