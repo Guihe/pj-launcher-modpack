@@ -32,12 +32,39 @@
       ]
     },
     {
+      "nome": "ferritecore-9.0.0-neoforge.jar",
+      "tamanho": 71947,
+      "sha256": "a3292dadb1caf7ad220d3a4b68abff2ad58592ddd372160f9cf66c57d159b539",
+      "url": "https://cdn.modrinth.com/data/uXXizFIs/versions/LtVvw4uS/ferritecore-9.0.0-neoforge.jar",
+      "ids": [
+        "ferritecore"
+      ]
+    },
+    {
       "nome": "geckolib-neoforge-26.1.2-5.5.3.jar",
       "tamanho": 663162,
       "sha256": "89ff84f7c76b468e609d09553d8e7e197bb2be902af204319d88ccf6b3a184c9",
       "url": "https://cdn.modrinth.com/data/8BmcQJ2H/versions/1MNDO4Vd/geckolib-neoforge-26.1.2-5.5.3.jar",
       "ids": [
         "geckolib"
+      ]
+    },
+    {
+      "nome": "lithium-neoforge-0.24.7+mc26.1.2.jar",
+      "tamanho": 904051,
+      "sha256": "814b1afb97522066b83d82d76ea8150e3de03a7e346593d3e4380368972f4337",
+      "url": "https://cdn.modrinth.com/data/gvQqBUqZ/versions/eZ0KJiEA/lithium-neoforge-0.24.7%2Bmc26.1.2.jar",
+      "ids": [
+        "lithium"
+      ]
+    },
+    {
+      "nome": "modernfix-neoforge-5.27.27+mc26.1.2.jar",
+      "tamanho": 529390,
+      "sha256": "d6e9c95e173089029c54d4985d4bd89c11260b60707a1e5cff92ec22eb078329",
+      "url": "https://cdn.modrinth.com/data/nmDcB62a/versions/J49h1v4I/modernfix-neoforge-5.27.27%2Bmc26.1.2.jar",
+      "ids": [
+        "modernfix"
       ]
     },
     {
@@ -56,6 +83,15 @@
       "url": "https://github.com/Guihe/pj-launcher-modpack/releases/download/biblioteca/pjassistir-1.0.1.jar",
       "ids": [
         "pjassistir"
+      ]
+    },
+    {
+      "nome": "spark-1.10.187-neoforge.jar",
+      "tamanho": 3910570,
+      "sha256": "88e7cc1a9ecd4c9ad22434fe2f168155baeb0ce2afba0a30269e542602e9d442",
+      "url": "https://cdn.modrinth.com/data/l6YH9Als/versions/HwHxykP9/spark-1.10.187-neoforge.jar",
+      "ids": [
+        "spark"
       ]
     }
   ]
