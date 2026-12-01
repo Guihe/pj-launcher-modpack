@@ -1,6 +1,6 @@
 {
   "descricao": "Cadastro permanente de todos os mods que ja passaram pelo servidor PJ.",
-  "total": 147,
+  "total": 153,
   "mods": [
     {
       "nome": "accelerated-decay-neoforge-26.1.2.4.jar",
@@ -268,6 +268,31 @@
         "Principal"
       ],
       "projeto_modrinth": "ancient-remnants"
+    },
+    {
+      "nome": "antiblocksrechiseled-neo-26.1.1.1.jar",
+      "ids": [
+        "antiblocksrechiseled"
+      ],
+      "versao": "26.1.1.1",
+      "nome_exibicao": "AntiBlocksReChiseled",
+      "sha256": "1e4cd72e89985ac196d80c8c98ff0a11296343c7864cc3cbdd333d282f246804",
+      "tamanho": 588020,
+      "classificacao": "ambos",
+      "motivo_classificacao": "Modrinth: cliente required, servidor required",
+      "url": "https://cdn.modrinth.com/data/uLWeFJiL/versions/yrg7O2Is/antiblocksrechiseled-neo-26.1.1.1.jar",
+      "origem_url": "modrinth",
+      "deps": [
+        {
+          "de": "antiblocksrechiseled",
+          "modId": "neoforge",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[0.1-beta,)"
+        }
+      ],
+      "primeira_vez": "2026-12-01T05:49:46-03:00",
+      "projeto_modrinth": "antiblocksrechiseled"
     },
     {
       "nome": "apexcore-26.1.4.jar",
@@ -3896,6 +3921,22 @@
       "projeto_modrinth": "ixeris"
     },
     {
+      "nome": "jakes-build-tools-v5.0.5.jar",
+      "ids": [
+        "mr_jakes_buildtools"
+      ],
+      "versao": "1-v5.0.5",
+      "nome_exibicao": "Jake's Build Tools",
+      "sha256": "9c8c476948ca87bfd5d3cf7d6090e4bf29ef86e58b02a3592278c8aeea151ea0",
+      "tamanho": 1320666,
+      "classificacao": "ambos",
+      "motivo_classificacao": "Modrinth: cliente optional, servidor required",
+      "url": "https://cdn.modrinth.com/data/DosZdmJF/versions/Au7C10ST/jakes-build-tools-v5.0.5.jar",
+      "origem_url": "modrinth",
+      "primeira_vez": "2026-12-01T05:49:46-03:00",
+      "projeto_modrinth": "jakes-build-tools"
+    },
+    {
       "nome": "jasione-1.0.9+26.1.2-neoforge.jar",
       "ids": [
         "jasione"
@@ -5282,6 +5323,52 @@
       "projeto_modrinth": "playerrevive"
     },
     {
+      "nome": "polymorph_plus-neoforge-1.5.1+26.1.2.jar",
+      "ids": [
+        "polymorph_plus"
+      ],
+      "versao": "1.5.1+26.1.2",
+      "nome_exibicao": "Polymorph+",
+      "sha256": "5f03f6dcb331be26472d9a0bf4e8917f03c79613225d7336f0252bfe42663d9b",
+      "tamanho": 320817,
+      "classificacao": "ambos",
+      "motivo_classificacao": "Modrinth: cliente required, servidor required",
+      "url": "https://cdn.modrinth.com/data/3uT4J18I/versions/6FFBbkwf/polymorph_plus-neoforge-1.5.1%2B26.1.2.jar",
+      "origem_url": "modrinth",
+      "deps": [
+        {
+          "de": "polymorph_plus",
+          "modId": "neoforge",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1.2,)"
+        },
+        {
+          "de": "polymorph_plus",
+          "modId": "minecraft",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1.2, 26.2)"
+        },
+        {
+          "de": "polymorph_plus",
+          "modId": "minuit",
+          "tipo": "optional",
+          "lado": "CLIENT",
+          "versao": "[2.2,)"
+        },
+        {
+          "de": "polymorph_plus",
+          "modId": "jei",
+          "tipo": "optional",
+          "lado": "BOTH",
+          "versao": "[29.35.0.94,)"
+        }
+      ],
+      "primeira_vez": "2026-12-01T05:49:46-03:00",
+      "projeto_modrinth": "polymorph_plus"
+    },
+    {
       "nome": "productivebees-26.1.2-15.5.0.jar",
       "ids": [
         "productivebees"
@@ -6236,6 +6323,45 @@
       "projeto_modrinth": "sophisticated-backpacks"
     },
     {
+      "nome": "sophisticatedbackpacks-26.1.2-3.26.23.2262.jar",
+      "ids": [
+        "sophisticatedbackpacks"
+      ],
+      "versao": "3.26.23",
+      "nome_exibicao": "Sophisticated Backpacks",
+      "sha256": "d7017db78f6ac05b9ae3f78d13fb679cbe1a236eb71c274469a0c3eb625dcf6d",
+      "tamanho": 1287468,
+      "classificacao": "ambos",
+      "motivo_classificacao": "Modrinth: cliente required, servidor required",
+      "url": "https://cdn.modrinth.com/data/TyCTlI4b/versions/np2yTZmW/sophisticatedbackpacks-26.1.2-3.26.23.2262.jar",
+      "origem_url": "modrinth",
+      "deps": [
+        {
+          "de": "sophisticatedbackpacks",
+          "modId": "sophisticatedcore",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[1.5.41,)"
+        },
+        {
+          "de": "sophisticatedbackpacks",
+          "modId": "neoforge",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1.2.44-beta,26.2.0)"
+        },
+        {
+          "de": "sophisticatedbackpacks",
+          "modId": "minecraft",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1.2,26.2)"
+        }
+      ],
+      "primeira_vez": "2026-12-01T05:49:46-03:00",
+      "projeto_modrinth": "sophisticated-backpacks"
+    },
+    {
       "nome": "sophisticatedcore-26.1.2-1.5.34.2469.jar",
       "ids": [
         "sophisticatedcore"
@@ -6276,6 +6402,45 @@
         "INICIAL",
         "Principal"
       ],
+      "projeto_modrinth": "sophisticated-core"
+    },
+    {
+      "nome": "sophisticatedcore-26.1.2-1.5.44.2510.jar",
+      "ids": [
+        "sophisticatedcore"
+      ],
+      "versao": "1.5.44",
+      "nome_exibicao": "Sophisticated Core",
+      "sha256": "5e78a37e3f2c1e9e1cd832c458b225ffd67f92d333b9ee7c9e7d5ecec2e9a2b0",
+      "tamanho": 1904592,
+      "classificacao": "ambos",
+      "motivo_classificacao": "Modrinth: cliente required, servidor required",
+      "url": "https://cdn.modrinth.com/data/nmoqTijg/versions/ldM4rjxX/sophisticatedcore-26.1.2-1.5.44.2510.jar",
+      "origem_url": "modrinth",
+      "deps": [
+        {
+          "de": "sophisticatedcore",
+          "modId": "neoforge",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1.2.44-beta,26.2.0)"
+        },
+        {
+          "de": "sophisticatedcore",
+          "modId": "minecraft",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1.2,26.2)"
+        },
+        {
+          "de": "sophisticatedcore",
+          "modId": "jei",
+          "tipo": "optional",
+          "lado": "CLIENT",
+          "versao": "[29.5.0.24,)"
+        }
+      ],
+      "primeira_vez": "2026-12-01T05:49:46-03:00",
       "projeto_modrinth": "sophisticated-core"
     },
     {
@@ -6326,6 +6491,52 @@
         "INICIAL",
         "Principal"
       ],
+      "projeto_modrinth": "sophisticated-storage"
+    },
+    {
+      "nome": "sophisticatedstorage-26.1.2-1.5.136.2255.jar",
+      "ids": [
+        "sophisticatedstorage"
+      ],
+      "versao": "1.5.136",
+      "nome_exibicao": "Sophisticated Storage",
+      "sha256": "237cda348084f14bc146136969107ed401bb7e440f824b4424f347d3c7202e42",
+      "tamanho": 2195950,
+      "classificacao": "ambos",
+      "motivo_classificacao": "Modrinth: cliente required, servidor required",
+      "url": "https://cdn.modrinth.com/data/hMlaZH8f/versions/gWgzCKqJ/sophisticatedstorage-26.1.2-1.5.136.2255.jar",
+      "origem_url": "modrinth",
+      "deps": [
+        {
+          "de": "sophisticatedstorage",
+          "modId": "sophisticatedcore",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[1.5.44,)"
+        },
+        {
+          "de": "sophisticatedstorage",
+          "modId": "jei",
+          "tipo": "optional",
+          "lado": "CLIENT",
+          "versao": "[27.0.0,)"
+        },
+        {
+          "de": "sophisticatedstorage",
+          "modId": "neoforge",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1.2.44-beta,26.2.0)"
+        },
+        {
+          "de": "sophisticatedstorage",
+          "modId": "minecraft",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1.2,26.2)"
+        }
+      ],
+      "primeira_vez": "2026-12-01T05:49:46-03:00",
       "projeto_modrinth": "sophisticated-storage"
     },
     {
