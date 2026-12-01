@@ -746,6 +746,9 @@
         }
       ],
       "primeira_vez": "2026-11-30T23:18:56-03:00",
+      "modpacks": [
+        "VANILLA"
+      ],
       "projeto_modrinth": "badoptimizations"
     },
     {
@@ -912,6 +915,9 @@
         }
       ],
       "primeira_vez": "2026-11-30T23:18:56-03:00",
+      "modpacks": [
+        "VANILLA"
+      ],
       "projeto_modrinth": "better-biome-blend"
     },
     {
@@ -1692,6 +1698,9 @@
         }
       ],
       "primeira_vez": "2026-11-30T23:18:56-03:00",
+      "modpacks": [
+        "VANILLA"
+      ],
       "projeto_modrinth": "chunky"
     },
     {
@@ -1719,7 +1728,8 @@
       "primeira_vez": "2026-11-29T20:15:00-03:00",
       "modpacks": [
         "INICIAL",
-        "Principal"
+        "Principal",
+        "VANILLA"
       ],
       "projeto_modrinth": "cloth-config"
     },
@@ -1905,7 +1915,8 @@
       "primeira_vez": "2026-11-29T20:15:00-03:00",
       "modpacks": [
         "INICIAL",
-        "Principal"
+        "Principal",
+        "VANILLA"
       ],
       "projeto_modrinth": "crashexploitfixer"
     },
@@ -2118,6 +2129,9 @@
         }
       ],
       "primeira_vez": "2026-11-30T23:18:56-03:00",
+      "modpacks": [
+        "VANILLA"
+      ],
       "projeto_modrinth": "disconnect-packet-fix"
     },
     {
@@ -2167,6 +2181,9 @@
         }
       ],
       "primeira_vez": "2026-11-30T23:18:56-03:00",
+      "modpacks": [
+        "VANILLA"
+      ],
       "projeto_modrinth": "dynamic-fps"
     },
     {
@@ -2304,6 +2321,9 @@
         }
       ],
       "primeira_vez": "2026-11-30T23:18:56-03:00",
+      "modpacks": [
+        "VANILLA"
+      ],
       "projeto_modrinth": "entityculling"
     },
     {
@@ -2418,7 +2438,8 @@
       "primeira_vez": "2026-11-29T20:14:59-03:00",
       "modpacks": [
         "INICIAL",
-        "Principal"
+        "Principal",
+        "VANILLA"
       ],
       "projeto_modrinth": "fastfurnace"
     },
@@ -2461,7 +2482,8 @@
       "primeira_vez": "2026-11-29T20:14:59-03:00",
       "modpacks": [
         "INICIAL",
-        "Principal"
+        "Principal",
+        "VANILLA"
       ],
       "projeto_modrinth": "fastsuite"
     },
@@ -2897,6 +2919,9 @@
         }
       ],
       "primeira_vez": "2026-11-30T23:18:56-03:00",
+      "modpacks": [
+        "VANILLA"
+      ],
       "projeto_modrinth": "gnetum"
     },
     {
@@ -3007,6 +3032,9 @@
         }
       ],
       "primeira_vez": "2026-11-30T23:18:56-03:00",
+      "modpacks": [
+        "VANILLA"
+      ],
       "projeto_modrinth": "immediatelyfast"
     },
     {
@@ -3274,6 +3302,9 @@
         }
       ],
       "primeira_vez": "2026-11-30T23:18:56-03:00",
+      "modpacks": [
+        "VANILLA"
+      ],
       "projeto_modrinth": "ixeris"
     },
     {
@@ -4077,6 +4108,9 @@
         }
       ],
       "primeira_vez": "2026-11-30T23:18:56-03:00",
+      "modpacks": [
+        "VANILLA"
+      ],
       "projeto_modrinth": "moreculling"
     },
     {
@@ -4489,7 +4523,8 @@
       "primeira_vez": "2026-11-29T20:14:59-03:00",
       "modpacks": [
         "INICIAL",
-        "Principal"
+        "Principal",
+        "VANILLA"
       ],
       "projeto_modrinth": "placebo"
     },
@@ -4742,6 +4777,9 @@
       "url": "https://cdn.modrinth.com/data/pSISfJ4O/versions/tpG6P3E9/quick-pack-neoforge-1.5.2%2B26.1.2.jar",
       "origem_url": "modrinth",
       "primeira_vez": "2026-11-30T23:18:56-03:00",
+      "modpacks": [
+        "VANILLA"
+      ],
       "projeto_modrinth": "quick-pack"
     },
     {
@@ -4774,6 +4812,9 @@
         }
       ],
       "primeira_vez": "2026-11-30T23:18:56-03:00",
+      "modpacks": [
+        "VANILLA"
+      ],
       "projeto_modrinth": "railoptimization"
     },
     {
@@ -5498,6 +5539,9 @@
         }
       ],
       "primeira_vez": "2026-11-30T23:18:57-03:00",
+      "modpacks": [
+        "VANILLA"
+      ],
       "projeto_modrinth": "sodium"
     },
     {
