@@ -7592,6 +7592,9 @@
         }
       ],
       "primeira_vez": "2026-12-01T18:18:23-03:00",
+      "modpacks": [
+        "VANILLA"
+      ],
       "projeto_modrinth": "mystian-apiary"
     },
     {
