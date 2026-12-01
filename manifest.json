@@ -95,24 +95,6 @@
       ]
     },
     {
-      "nome": "connector-3.0.0-beta.7+26.1.2-full.jar",
-      "tamanho": 1068805,
-      "sha256": "a10314039d51fe6e6980d57dee957a959b3a6e81b4ed66bcd416cadbb09f254d",
-      "url": "https://cdn.modrinth.com/data/u58R1TMW/versions/Fdq3p4uT/connector-3.0.0-beta.7%2B26.1.2-full.jar",
-      "ids": [
-        "connector"
-      ]
-    },
-    {
-      "nome": "ConnectorExtras-2.0.4+26.1.2.jar",
-      "tamanho": 139577,
-      "sha256": "e5fd360e3b125e3acaa372a735bd321150b7bb302bc678471a8e587861fba3af",
-      "url": "https://cdn.modrinth.com/data/FYpiwiBR/versions/iHaZEnHy/ConnectorExtras-2.0.4%2B26.1.2.jar",
-      "ids": [
-        "connectorextras"
-      ]
-    },
-    {
       "nome": "corpse-neoforge-1.1.22+26.1.2.jar",
       "tamanho": 257903,
       "sha256": "83615733e05c229fb23d41bc0e79f6ff273ad0b4846b30f0f1f0470c1cf30fbd",
@@ -146,6 +128,15 @@
       "url": "https://cdn.modrinth.com/data/LQ3K71Q1/versions/V6JHyPSD/dynamic-fps-3.11.7%2Bminecraft-26.1.0-neoforge.jar",
       "ids": [
         "dynamic_fps"
+      ]
+    },
+    {
+      "nome": "emotecraft-for-MC26.1.2-3.3.0-b.build.177.jar",
+      "tamanho": 931206,
+      "sha256": "35671269ab94457c3cd2a89dc4c3ae8650ef4b8d40459dbc9f1528de82ac1776",
+      "url": "https://cdn.modrinth.com/data/pZ2wrerK/versions/7xQ43ksm/emotecraft-for-MC26.1.2-3.3.0-b.build.177.jar",
+      "ids": [
+        "emotecraft"
       ]
     },
     {
@@ -200,15 +191,6 @@
       "url": "https://cdn.modrinth.com/data/Jx0c12oz/versions/Qtpg0o8Z/fishing-frontier-3.0.1.jar",
       "ids": [
         "mr_fishing_frontier"
-      ]
-    },
-    {
-      "nome": "forgified-fabric-api-0.155.3+26.1.2+3.5.10.jar",
-      "tamanho": 2980640,
-      "sha256": "cfa12aefd358ccc30595a5fe95542da6307a08e53e072383d2521cfd6b758a33",
-      "url": "https://cdn.modrinth.com/data/Aqlf1Shp/versions/bqnuKGQ4/forgified-fabric-api-0.155.3%2B26.1.2%2B3.5.10.jar",
-      "ids": [
-        "fabric_api"
       ]
     },
     {
@@ -290,15 +272,6 @@
       "url": "https://cdn.modrinth.com/data/qlDkBPij/versions/qUkhI2Ba/jasione-1.0.9%2B26.1.2-neoforge.jar",
       "ids": [
         "jasione"
-      ]
-    },
-    {
-      "nome": "launchpad-1.10.2+26.1.2-full.jar",
-      "tamanho": 464898,
-      "sha256": "ccf3509a9cbd183bba394323c90c401bd2ca5bb602b51cf07a133428812d23e4",
-      "url": "https://cdn.modrinth.com/data/voWgQoWV/versions/isqNNLhL/launchpad-1.10.2%2B26.1.2-full.jar",
-      "ids": [
-        "launchpad"
       ]
     },
     {
@@ -416,6 +389,15 @@
       "url": "https://cdn.modrinth.com/data/tCkE8p2N/versions/c4uzJQYp/Placebo-26.1.2-10.0.2.jar",
       "ids": [
         "placebo"
+      ]
+    },
+    {
+      "nome": "PlayerAnimationLibMerged-1.2.10+mc.26.1.jar",
+      "tamanho": 402113,
+      "sha256": "11c2717aa4780ad7e637dacb50213d8727ce11b715c6e6019a3c9b4e2d74961b",
+      "url": "https://cdn.modrinth.com/data/ha1mEyJS/versions/edC6tpuF/PlayerAnimationLibMerged-1.2.10%2Bmc.26.1.jar",
+      "ids": [
+        "player_animation_library"
       ]
     },
     {
