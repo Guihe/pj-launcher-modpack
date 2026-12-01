@@ -1,6 +1,6 @@
 {
   "descricao": "Cadastro permanente de todos os mods que ja passaram pelo servidor PJ.",
-  "total": 155,
+  "total": 177,
   "mods": [
     {
       "nome": "accelerated-decay-neoforge-26.1.2.4.jar",
@@ -2413,6 +2413,290 @@
       "projeto_modrinth": "collective"
     },
     {
+      "nome": "connector-3.0.0-beta.7+26.1.2-full.jar",
+      "ids": [
+        "connector"
+      ],
+      "versao": "3.0.0-beta.7+26.1.2",
+      "nome_exibicao": "Sinytra Connector",
+      "sha256": "a10314039d51fe6e6980d57dee957a959b3a6e81b4ed66bcd416cadbb09f254d",
+      "tamanho": 1068805,
+      "classificacao": "ambos",
+      "motivo_classificacao": "Modrinth: cliente optional, servidor optional",
+      "url": "https://cdn.modrinth.com/data/u58R1TMW/versions/Fdq3p4uT/connector-3.0.0-beta.7%2B26.1.2-full.jar",
+      "origem_url": "modrinth",
+      "deps": [
+        {
+          "de": "connector",
+          "modId": "launchpad",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[1.9.0,)"
+        },
+        {
+          "de": "connector",
+          "modId": "neoforge",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1,26.2)"
+        },
+        {
+          "de": "connector",
+          "modId": "minecraft",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1,26.2)"
+        },
+        {
+          "de": "connector",
+          "modId": "connectorextras",
+          "tipo": "optional",
+          "lado": "BOTH",
+          "versao": "*"
+        }
+      ],
+      "embutidos": [
+        {
+          "arquivo": "org.sinytra.connector-3.0.0-beta.7+26.1.2-mod.jar",
+          "ids": [
+            "connector"
+          ],
+          "versao": "3.0.0-beta.7+26.1.2",
+          "deps": [
+            {
+              "de": "connector",
+              "modId": "launchpad",
+              "tipo": "required",
+              "lado": "BOTH",
+              "versao": "[1.9.0,)"
+            },
+            {
+              "de": "connector",
+              "modId": "neoforge",
+              "tipo": "required",
+              "lado": "BOTH",
+              "versao": "[26.1,26.2)"
+            },
+            {
+              "de": "connector",
+              "modId": "minecraft",
+              "tipo": "required",
+              "lado": "BOTH",
+              "versao": "[26.1,26.2)"
+            },
+            {
+              "de": "connector",
+              "modId": "connectorextras",
+              "tipo": "optional",
+              "lado": "BOTH",
+              "versao": "*"
+            }
+          ]
+        }
+      ],
+      "primeira_vez": "2026-12-01T13:26:22-03:00",
+      "projeto_modrinth": "connector"
+    },
+    {
+      "nome": "ConnectorExtras-2.0.4+26.1.2.jar",
+      "ids": [
+        "connectorextras"
+      ],
+      "versao": "2.0.4+26.1.2",
+      "nome_exibicao": "Connector Extras",
+      "sha256": "e5fd360e3b125e3acaa372a735bd321150b7bb302bc678471a8e587861fba3af",
+      "tamanho": 139577,
+      "classificacao": "ambos",
+      "motivo_classificacao": "Modrinth: cliente optional, servidor optional",
+      "url": "https://cdn.modrinth.com/data/FYpiwiBR/versions/iHaZEnHy/ConnectorExtras-2.0.4%2B26.1.2.jar",
+      "origem_url": "modrinth",
+      "deps": [
+        {
+          "de": "connectorextras",
+          "modId": "neoforge",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "*"
+        },
+        {
+          "de": "connectorextras",
+          "modId": "minecraft",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1,26.2)"
+        },
+        {
+          "de": "connectorextras_kubejs_bridge",
+          "modId": "connector",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "*"
+        }
+      ],
+      "embutidos": [
+        {
+          "arquivo": "org.sinytra.energy-bridge-2.0.4+26.1.2.jar",
+          "ids": [
+            "connectorextras_energy_bridge"
+          ],
+          "versao": "2.0.4+26.1.2",
+          "deps": [
+            {
+              "de": "connectorextras_energy_bridge",
+              "modId": "neoforge",
+              "tipo": "required",
+              "lado": "BOTH",
+              "versao": "*"
+            },
+            {
+              "de": "connectorextras_energy_bridge",
+              "modId": "minecraft",
+              "tipo": "required",
+              "lado": "BOTH",
+              "versao": "[26.1,26.2)"
+            }
+          ]
+        },
+        {
+          "arquivo": "org.sinytra.extras-utils-2.0.4+26.1.2.jar",
+          "ids": [],
+          "versao": "2.0.4+26.1.2",
+          "deps": []
+        },
+        {
+          "arquivo": "org.sinytra.forgeconfigapiport-2.0.4+26.1.2.jar",
+          "ids": [
+            "connectorextras_forgeconfigapiport"
+          ],
+          "versao": "2.0.4+26.1.2",
+          "deps": [
+            {
+              "de": "connectorextras_forgeconfigapiport",
+              "modId": "forgeconfigapiport",
+              "tipo": "optional",
+              "lado": "BOTH",
+              "versao": "*"
+            },
+            {
+              "de": "connectorextras_forgeconfigapiport",
+              "modId": "neoforge",
+              "tipo": "required",
+              "lado": "BOTH",
+              "versao": "*"
+            },
+            {
+              "de": "connectorextras_forgeconfigapiport",
+              "modId": "minecraft",
+              "tipo": "required",
+              "lado": "BOTH",
+              "versao": "[26.1,26.2)"
+            }
+          ]
+        },
+        {
+          "arquivo": "forgeconfigapiport-common-forgeapi-26.1.5.jar",
+          "ids": [],
+          "versao": "",
+          "deps": []
+        },
+        {
+          "arquivo": "org.sinytra.jei-bridge-2.0.4+26.1.2.jar",
+          "ids": [
+            "connectorextras_jei_bridge"
+          ],
+          "versao": "2.0.4+26.1.2",
+          "deps": [
+            {
+              "de": "connectorextras_jei_bridge",
+              "modId": "neoforge",
+              "tipo": "required",
+              "lado": "BOTH",
+              "versao": "*"
+            },
+            {
+              "de": "connectorextras_jei_bridge",
+              "modId": "minecraft",
+              "tipo": "required",
+              "lado": "BOTH",
+              "versao": "[26.1,26.2)"
+            }
+          ]
+        },
+        {
+          "arquivo": "org.sinytra.modmenu-bridge-2.0.4+26.1.2.jar",
+          "ids": [
+            "connectorextras_modmenu_bridge",
+            "modmenu"
+          ],
+          "versao": "2.0.4+26.1.2",
+          "deps": [
+            {
+              "de": "connectorextras_modmenu_bridge",
+              "modId": "neoforge",
+              "tipo": "required",
+              "lado": "BOTH",
+              "versao": "*"
+            },
+            {
+              "de": "connectorextras_modmenu_bridge",
+              "modId": "minecraft",
+              "tipo": "required",
+              "lado": "BOTH",
+              "versao": "[26.1,26.2)"
+            }
+          ]
+        },
+        {
+          "arquivo": "org.sinytra.rei-bridge-2.0.4+26.1.2.jar",
+          "ids": [
+            "connectorextras_rei_bridge"
+          ],
+          "versao": "2.0.4+26.1.2",
+          "deps": [
+            {
+              "de": "connectorextras_rei_bridge",
+              "modId": "neoforge",
+              "tipo": "required",
+              "lado": "BOTH",
+              "versao": "*"
+            },
+            {
+              "de": "connectorextras_rei_bridge",
+              "modId": "minecraft",
+              "tipo": "required",
+              "lado": "BOTH",
+              "versao": "[26.1,26.2)"
+            }
+          ]
+        },
+        {
+          "arquivo": "org.sinytra.terrablender-bridge-2.0.4+26.1.2.jar",
+          "ids": [
+            "connectorextras_terrablender_bridge"
+          ],
+          "versao": "2.0.4+26.1.2",
+          "deps": [
+            {
+              "de": "connectorextras_terrablender_bridge",
+              "modId": "neoforge",
+              "tipo": "required",
+              "lado": "BOTH",
+              "versao": "*"
+            },
+            {
+              "de": "connectorextras_terrablender_bridge",
+              "modId": "minecraft",
+              "tipo": "required",
+              "lado": "BOTH",
+              "versao": "[26.1,26.2)"
+            }
+          ]
+        }
+      ],
+      "primeira_vez": "2026-12-01T13:26:22-03:00",
+      "projeto_modrinth": "connector-extras"
+    },
+    {
       "nome": "corpse-neoforge-1.1.22+26.1.2.jar",
       "ids": [
         "corpse"
@@ -2551,7 +2835,8 @@
       "primeira_vez": "2026-11-29T20:15:00-03:00",
       "modpacks": [
         "INICIAL",
-        "Principal"
+        "Principal",
+        "VANILLA"
       ],
       "projeto_modrinth": "crazy-chambers"
     },
@@ -2800,6 +3085,146 @@
         "VANILLA"
       ],
       "projeto_modrinth": "dynamic-fps"
+    },
+    {
+      "nome": "emotecraft-borrow-their-emote-1.0.2+26.1+neoforge.jar",
+      "ids": [
+        "emotecraft_borrow_their_emote"
+      ],
+      "versao": "1.0.2+26.1+neoforge",
+      "nome_exibicao": "Emotecraft: Borrow Their Emote (EBTE)",
+      "sha256": "a3101e5010fa003f13206a24de8564ea445d8307079fabf3e601b5e73f315c63",
+      "tamanho": 306832,
+      "classificacao": "cliente",
+      "motivo_classificacao": "Modrinth: so cliente",
+      "url": "https://cdn.modrinth.com/data/KM1YbXvb/versions/WjXURBOg/emotecraft-borrow-their-emote-1.0.2%2B26.1%2Bneoforge.jar",
+      "origem_url": "modrinth",
+      "deps": [
+        {
+          "de": "emotecraft_borrow_their_emote",
+          "modId": "neoforge",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[1,)"
+        },
+        {
+          "de": "emotecraft_borrow_their_emote",
+          "modId": "minecraft",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "26.1"
+        },
+        {
+          "de": "emotecraft_borrow_their_emote",
+          "modId": "emotecraft",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[0,)"
+        },
+        {
+          "de": "emotecraft_borrow_their_emote",
+          "modId": "mossylib",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[1.5.0,)"
+        }
+      ],
+      "primeira_vez": "2026-12-01T13:26:22-03:00",
+      "projeto_modrinth": "emotecraft-borrow-their-emote"
+    },
+    {
+      "nome": "emotecraft-for-MC26.1.2-3.3.0-b.build.177.jar",
+      "ids": [
+        "emotecraft"
+      ],
+      "versao": "3.3.0-b.build.177",
+      "nome_exibicao": "Emotecraft",
+      "sha256": "35671269ab94457c3cd2a89dc4c3ae8650ef4b8d40459dbc9f1528de82ac1776",
+      "tamanho": 931206,
+      "classificacao": "ambos",
+      "motivo_classificacao": "Modrinth: cliente required, servidor optional",
+      "url": "https://cdn.modrinth.com/data/pZ2wrerK/versions/7xQ43ksm/emotecraft-for-MC26.1.2-3.3.0-b.build.177.jar",
+      "origem_url": "modrinth",
+      "deps": [
+        {
+          "de": "emotecraft",
+          "modId": "neoforge",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1.0.1-beta,)"
+        },
+        {
+          "de": "emotecraft",
+          "modId": "minecraft",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1,)"
+        },
+        {
+          "de": "emotecraft",
+          "modId": "player_animation_library",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[1.2.6+mc.26.1,)"
+        },
+        {
+          "de": "emotecraft",
+          "modId": "bendable_cuboids",
+          "tipo": "incompatible",
+          "lado": "BOTH",
+          "versao": "[1.0,2.0.1+mc.1.21.11)"
+        }
+      ],
+      "embutidos": [
+        {
+          "arquivo": "TranslationFallbacksNeo-1.2.0+mc.26.1-snapshot-10.jar",
+          "ids": [
+            "translationfallbacks"
+          ],
+          "versao": "1.2.0+mc.26.1-snapshot-10",
+          "deps": []
+        },
+        {
+          "arquivo": "NoteBlockLib-3.4.0-20260814.211116-1.jar",
+          "ids": [],
+          "versao": "",
+          "deps": []
+        }
+      ],
+      "primeira_vez": "2026-12-01T13:26:22-03:00",
+      "projeto_modrinth": "emotecraft"
+    },
+    {
+      "nome": "enchanted_fishing_line-1.1.1-neoforge-26.1-26.1.1-26.1.2.jar",
+      "ids": [
+        "enchanted_fishing_line"
+      ],
+      "versao": "1.1.1",
+      "nome_exibicao": "Enchanted Fishing Line",
+      "sha256": "b5838d3a69c23f1c09710f668c9f40a292c5e5722383a71e3daff32153e68cdd",
+      "tamanho": 74770,
+      "classificacao": "ambos",
+      "motivo_classificacao": "Modrinth: cliente unknown, servidor unknown",
+      "url": "https://cdn.modrinth.com/data/FtXZNeim/versions/BpKRzDdh/enchanted_fishing_line-1.1.1-neoforge-26.1-26.1.1-26.1.2.jar",
+      "origem_url": "modrinth",
+      "deps": [
+        {
+          "de": "enchanted_fishing_line",
+          "modId": "neoforge",
+          "tipo": "required",
+          "lado": "CLIENT",
+          "versao": "[26.1.2.29-beta,)"
+        },
+        {
+          "de": "enchanted_fishing_line",
+          "modId": "minecraft",
+          "tipo": "required",
+          "lado": "CLIENT",
+          "versao": "[26.1,26.1.2]"
+        }
+      ],
+      "primeira_vez": "2026-12-01T13:26:22-03:00",
+      "projeto_modrinth": "enchanted-fishing-line"
     },
     {
       "nome": "endrem-neoforge-26.1-6.2.0.jar",
@@ -3182,6 +3607,1463 @@
         "VANILLA"
       ],
       "projeto_modrinth": "ferrite-core"
+    },
+    {
+      "nome": "fishing-frontier-3.0.1.jar",
+      "ids": [
+        "mr_fishing_frontier"
+      ],
+      "versao": "3.0.1",
+      "nome_exibicao": "Fishing Frontier",
+      "sha256": "1a0ceee414bf0d6657454938cba83a56d75ecf6096b9fc31bb70cefbc78e54f0",
+      "tamanho": 969408,
+      "classificacao": "ambos",
+      "motivo_classificacao": "Modrinth: cliente optional, servidor required",
+      "url": "https://cdn.modrinth.com/data/Jx0c12oz/versions/Qtpg0o8Z/fishing-frontier-3.0.1.jar",
+      "origem_url": "modrinth",
+      "primeira_vez": "2026-12-01T13:26:22-03:00",
+      "projeto_modrinth": "fishing-frontier"
+    },
+    {
+      "nome": "forgified-fabric-api-0.155.3+26.1.2+3.5.10.jar",
+      "ids": [
+        "fabric_api"
+      ],
+      "versao": "0.155.3+26.1.2+3.5.10",
+      "nome_exibicao": "Forgified Fabric API",
+      "sha256": "cfa12aefd358ccc30595a5fe95542da6307a08e53e072383d2521cfd6b758a33",
+      "tamanho": 2980640,
+      "classificacao": "ambos",
+      "motivo_classificacao": "Modrinth: cliente required, servidor required",
+      "url": "https://cdn.modrinth.com/data/Aqlf1Shp/versions/bqnuKGQ4/forgified-fabric-api-0.155.3%2B26.1.2%2B3.5.10.jar",
+      "origem_url": "modrinth",
+      "deps": [
+        {
+          "de": "fabric_api",
+          "modId": "neoforge",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1.2.112,27)"
+        },
+        {
+          "de": "fabric_api",
+          "modId": "minecraft",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1,27)"
+        }
+      ],
+      "embutidos": [
+        {
+          "arquivo": "org.sinytra.forgified-fabric-api.fabric-api-base-2.0.3+b11575294c.jar",
+          "ids": [
+            "fabric_api_base"
+          ],
+          "versao": "2.0.3+b11575294c",
+          "deps": [
+            {
+              "de": "fabric_api_base",
+              "modId": "neoforge",
+              "tipo": "required",
+              "lado": "BOTH",
+              "versao": "[26.1.2.112,27)"
+            },
+            {
+              "de": "fabric_api_base",
+              "modId": "minecraft",
+              "tipo": "required",
+              "lado": "BOTH",
+              "versao": "[26.1,27)"
+            }
+          ]
+        },
+        {
+          "arquivo": "org.sinytra.forgified-fabric-api.fabric-api-lookup-api-v1-2.0.12+29e133704c.jar",
+          "ids": [
+            "fabric_api_lookup_api_v1"
+          ],
+          "versao": "2.0.12+29e133704c",
+          "deps": [
+            {
+              "de": "fabric_api_lookup_api_v1",
+              "modId": "neoforge",
+              "tipo": "required",
+              "lado": "BOTH",
+              "versao": "[26.1.2.112,27)"
+            },
+            {
+              "de": "fabric_api_lookup_api_v1",
+              "modId": "minecraft",
+              "tipo": "required",
+              "lado": "BOTH",
+              "versao": "[26.1,27)"
+            },
+            {
+              "de": "fabric_api_lookup_api_v1",
+              "modId": "fabric_api_base",
+              "tipo": "required",
+              "lado": "BOTH",
+              "versao": "*"
+            },
+            {
+              "de": "fabric_api_lookup_api_v1",
+              "modId": "fabric_lifecycle_events_v1",
+              "tipo": "required",
+              "lado": "BOTH",
+              "versao": "*"
+            }
+          ]
+        },
+        {
+          "arquivo": "org.sinytra.forgified-fabric-api.fabric-biome-api-v1-18.0.5+588cb8e94c.jar",
+          "ids": [
+            "fabric_biome_api_v1"
+          ],
+          "versao": "18.0.5+588cb8e94c",
+          "deps": [
+            {
+              "de": "fabric_biome_api_v1",
+              "modId": "neoforge",
+              "tipo": "required",
+              "lado": "BOTH",
+              "versao": "[26.1.2.112,27)"
+            },
+            {
+              "de": "fabric_biome_api_v1",
+              "modId": "minecraft",
+              "tipo": "required",
+              "lado": "BOTH",
+              "versao": "[26.1,27)"
+            }
+          ]
+        },
+        {
+          "arquivo": "org.sinytra.forgified-fabric-api.fabric-block-api-v1-3.0.2+26260ec04c.jar",
+          "ids": [
+            "fabric_block_api_v1"
+          ],
+          "versao": "3.0.2+26260ec04c",
+          "deps": [
+            {
+              "de": "fabric_block_api_v1",
+              "modId": "neoforge",
+              "tipo": "required",
+              "lado": "BOTH",
+              "versao": "[26.1.2.112,27)"
+            },
+            {
+              "de": "fabric_block_api_v1",
+              "modId": "minecraft",
+              "tipo": "required",
+              "lado": "BOTH",
+              "versao": "[26.1,27)"
+            }
+          ]
+        },
+        {
+          "arquivo": "org.sinytra.forgified-fabric-api.fabric-block-getter-api-v2-2.0.6+ec56b6014c.jar",
+          "ids": [
+            "fabric_block_getter_api_v2"
+          ],
+          "versao": "2.0.6+ec56b6014c",
+          "deps": [
+            {
+              "de": "fabric_block_getter_api_v2",
+              "modId": "neoforge",
+              "tipo": "required",
+              "lado": "BOTH",
+              "versao": "[26.1.2.112,27)"
+            },
+            {
+              "de": "fabric_block_getter_api_v2",
+              "modId": "minecraft",
+              "tipo": "required",
+              "lado": "BOTH",
+              "versao": "[26.1,27)"
+            }
+          ]
+        },
+        {
+          "arquivo": "org.sinytra.forgified-fabric-api.fabric-client-gametest-api-v1-5.1.0+670a88264c.jar",
+          "ids": [
+            "fabric_client_gametest_api_v1"
+          ],
+          "versao": "5.1.0+670a88264c",
+          "deps": [
+            {
+              "de": "fabric_client_gametest_api_v1",
+              "modId": "neoforge",
+              "tipo": "required",
+              "lado": "BOTH",
+              "versao": "[26.1.2.112,27)"
+            },
+            {
+              "de": "fabric_client_gametest_api_v1",
+              "modId": "minecraft",
+              "tipo": "required",
+              "lado": "BOTH",
+              "versao": "[26.1,27)"
+            }
+          ]
+        },
+        {
+          "arquivo": "org.sinytra.forgified-fabric-api.fabric-command-api-v2-3.0.5+4f42e8484c.jar",
+          "ids": [
+            "fabric_command_api_v2"
+          ],
+          "versao": "3.0.5+4f42e8484c",
+          "deps": [
+            {
+              "de": "fabric_command_api_v2",
+              "modId": "neoforge",
+              "tipo": "required",
+              "lado": "BOTH",
+              "versao": "[26.1.2.112,27)"
+            },
+            {
+              "de": "fabric_command_api_v2",
+              "modId": "minecraft",
+              "tipo": "required",
+              "lado": "BOTH",
+              "versao": "[26.1,27)"
+            },
+            {
+              "de": "fabric_command_api_v2",
+              "modId": "fabric_api_base",
+              "tipo": "required",
+              "lado": "BOTH",
+              "versao": "*"
+            }
+          ]
+        },
+        {
+          "arquivo": "org.sinytra.forgified-fabric-api.fabric-content-registries-v0-11.3.1+5d3d09ac4c.jar",
+          "ids": [
+            "fabric_content_registries_v0"
+          ],
+          "versao": "11.3.1+5d3d09ac4c",
+          "deps": [
+            {
+              "de": "fabric_content_registries_v0",
+              "modId": "neoforge",
+              "tipo": "required",
+              "lado": "BOTH",
+              "versao": "[26.1.2.112,27)"
+            },
+            {
+              "de": "fabric_content_registries_v0",
+              "modId": "minecraft",
+              "tipo": "required",
+              "lado": "BOTH",
+              "versao": "[26.1,27)"
+            },
+            {
+              "de": "fabric_content_registries_v0",
+              "modId": "fabric_api_base",
+              "tipo": "required",
+              "lado": "BOTH",
+              "versao": "*"
+            },
+            {
+              "de": "fabric_content_registries_v0",
+              "modId": "fabric_lifecycle_events_v1",
+              "tipo": "required",
+              "lado": "BOTH",
+              "versao": "*"
+            },
+            {
+              "de": "fabric_content_registries_v0",
+              "modId": "fabric_resource_loader_v1",
+              "tipo": "required",
+              "lado": "BOTH",
+              "versao": "*"
+            }
+          ]
+        },
+        {
+          "arquivo": "org.sinytra.forgified-fabric-api.fabric-convention-tags-v2-4.6.2+1b73dabe4c.jar",
+          "ids": [
+            "fabric_convention_tags_v2"
+          ],
+          "versao": "4.6.2+1b73dabe4c",
+          "deps": [
+            {
+              "de": "fabric_convention_tags_v2",
+              "modId": "neoforge",
+              "tipo": "required",
+              "lado": "BOTH",
+              "versao": "[26.1.2.112,27)"
+            },
+            {
+              "de": "fabric_convention_tags_v2",
+              "modId": "minecraft",
+              "tipo": "required",
+              "lado": "BOTH",
+              "versao": "[26.1,27)"
+            },
+            {
+              "de": "fabric_convention_tags_v2",
+              "modId": "fabric_lifecycle_events_v1",
+              "tipo": "required",
+              "lado": "BOTH",
+              "versao": "*"
+            }
+          ]
+        },
+        {
+          "arquivo": "org.sinytra.forgified-fabric-api.fabric-creative-tab-api-v1-5.0.12+a1e31eec4c.jar",
+          "ids": [
+            "fabric_creative_tab_api_v1"
+          ],
+          "versao": "5.0.12+a1e31eec4c",
+          "deps": [
+            {
+              "de": "fabric_creative_tab_api_v1",
+              "modId": "neoforge",
+              "tipo": "required",
+              "lado": "BOTH",
+              "versao": "[26.1.2.112,27)"
+            },
+            {
+              "de": "fabric_creative_tab_api_v1",
+              "modId": "minecraft",
+              "tipo": "required",
+              "lado": "BOTH",
+              "versao": "[26.1,27)"
+            },
+            {
+              "de": "fabric_creative_tab_api_v1",
+              "modId": "fabric_api_base",
+              "tipo": "required",
+              "lado": "BOTH",
+              "versao": "*"
+            },
+            {
+              "de": "fabric_creative_tab_api_v1",
+              "modId": "fabric_resource_loader_v1",
+              "tipo": "required",
+              "lado": "BOTH",
+              "versao": "*"
+            }
+          ]
+        },
+        {
+          "arquivo": "org.sinytra.forgified-fabric-api.fabric-data-attachment-api-v1-2.2.10+d1aa7cad4c.jar",
+          "ids": [
+            "fabric_data_attachment_api_v1"
+          ],
+          "versao": "2.2.10+d1aa7cad4c",
+          "deps": [
+            {
+              "de": "fabric_data_attachment_api_v1",
+              "modId": "neoforge",
+              "tipo": "required",
+              "lado": "BOTH",
+              "versao": "[26.1.2.112,27)"
+            },
+            {
+              "de": "fabric_data_attachment_api_v1",
+              "modId": "minecraft",
+              "tipo": "required",
+              "lado": "BOTH",
+              "versao": "[26.1,27)"
+            },
+            {
+              "de": "fabric_data_attachment_api_v1",
+              "modId": "fabric_entity_events_v1",
+              "tipo": "required",
+              "lado": "BOTH",
+              "versao": "*"
+            },
+            {
+              "de": "fabric_data_attachment_api_v1",
+              "modId": "fabric_object_builder_api_v1",
+              "tipo": "required",
+              "lado": "BOTH",
+              "versao": "*"
+            },
+            {
+              "de": "fabric_data_attachment_api_v1",
+              "modId": "fabric_networking_api_v1",
+              "tipo": "required",
+              "lado": "BOTH",
+              "versao": "*"
+            }
+          ]
+        },
+        {
+          "arquivo": "org.sinytra.forgified-fabric-api.fabric-data-generation-api-v1-24.3.4+850c15e64c.jar",
+          "ids": [
+            "fabric_data_generation_api_v1"
+          ],
+          "versao": "24.3.4+850c15e64c",
+          "deps": [
+            {
+              "de": "fabric_data_generation_api_v1",
+              "modId": "neoforge",
+              "tipo": "required",
+              "lado": "BOTH",
+              "versao": "[26.1.2.112,27)"
+            },
+            {
+              "de": "fabric_data_generation_api_v1",
+              "modId": "minecraft",
+              "tipo": "required",
+              "lado": "BOTH",
+              "versao": "[26.1,27)"
+            },
+            {
+              "de": "fabric_data_generation_api_v1",
+              "modId": "fabric_convention_tags_v2",
+              "tipo": "required",
+              "lado": "BOTH",
+              "versao": "*"
+            },
+            {
+              "de": "fabric_data_generation_api_v1",
+              "modId": "fabric_recipe_api_v1",
+              "tipo": "required",
+              "lado": "BOTH",
+              "versao": "*"
+            },
+            {
+              "de": "fabric_data_generation_api_v1",
+              "modId": "fabric_registry_sync_v0",
+              "tipo": "required",
+              "lado": "BOTH",
+              "versao": "*"
+            },
+            {
+              "de": "fabric_data_generation_api_v1",
+              "modId": "fabric_resource_conditions_api_v1",
+              "tipo": "required",
+              "lado": "BOTH",
+              "versao": "*"
+            },
+            {
+              "de": "fabric_data_generation_api_v1",
+              "modId": "fabric_tag_api_v1",
+              "tipo": "required",
+              "lado": "BOTH",
+              "versao": "*"
+            }
+          ]
+        },
+        {
+          "arquivo": "org.sinytra.forgified-fabric-api.fabric-debug-api-v1-1.0.1+1647c6164c.jar",
+          "ids": [
+            "fabric_debug_api_v1"
+          ],
+          "versao": "1.0.1+1647c6164c",
+          "deps": [
+            {
+              "de": "fabric_debug_api_v1",
+              "modId": "neoforge",
+              "tipo": "required",
+              "lado": "BOTH",
+              "versao": "[26.1.2.112,27)"
+            },
+            {
+              "de": "fabric_debug_api_v1",
+              "modId": "minecraft",
+              "tipo": "required",
+              "lado": "BOTH",
+              "versao": "[26.1,27)"
+            },
+            {
+              "de": "fabric_debug_api_v1",
+              "modId": "fabric_api_base",
+              "tipo": "required",
+              "lado": "BOTH",
+              "versao": "*"
+            }
+          ]
+        },
+        {
+          "arquivo": "org.sinytra.forgified-fabric-api.fabric-dimensions-v1-5.1.7+81c394804c.jar",
+          "ids": [
+            "fabric_dimensions_v1"
+          ],
+          "versao": "5.1.7+81c394804c",
+          "deps": [
+            {
+              "de": "fabric_dimensions_v1",
+              "modId": "neoforge",
+              "tipo": "required",
+              "lado": "BOTH",
+              "versao": "[26.1.2.112,27)"
+            },
+            {
+              "de": "fabric_dimensions_v1",
+              "modId": "minecraft",
+              "tipo": "required",
+              "lado": "BOTH",
+              "versao": "[26.1,27)"
+            },
+            {
+              "de": "fabric_dimensions_v1",
+              "modId": "fabric_api_base",
+              "tipo": "required",
+              "lado": "BOTH",
+              "versao": "*"
+            }
+          ]
+        },
+        {
+          "arquivo": "org.sinytra.forgified-fabric-api.fabric-entity-events-v1-5.0.2+b5ebed434c.jar",
+          "ids": [
+            "fabric_entity_events_v1"
+          ],
+          "versao": "5.0.2+b5ebed434c",
+          "deps": [
+            {
+              "de": "fabric_entity_events_v1",
+              "modId": "neoforge",
+              "tipo": "required",
+              "lado": "BOTH",
+              "versao": "[26.1.2.112,27)"
+            },
+            {
+              "de": "fabric_entity_events_v1",
+              "modId": "minecraft",
+              "tipo": "required",
+              "lado": "BOTH",
+              "versao": "[26.1,27)"
+            }
+          ]
+        },
+        {
+          "arquivo": "org.sinytra.forgified-fabric-api.fabric-events-interaction-v0-5.2.3+7e69f0e84c.jar",
+          "ids": [
+            "fabric_events_interaction_v0"
+          ],
+          "versao": "5.2.3+7e69f0e84c",
+          "deps": [
+            {
+              "de": "fabric_events_interaction_v0",
+              "modId": "neoforge",
+              "tipo": "required",
+              "lado": "BOTH",
+              "versao": "[26.1.2.112,27)"
+            },
+            {
+              "de": "fabric_events_interaction_v0",
+              "modId": "minecraft",
+              "tipo": "required",
+              "lado": "BOTH",
+              "versao": "[26.1,27)"
+            },
+            {
+              "de": "fabric_events_interaction_v0",
+              "modId": "fabric_api_base",
+              "tipo": "required",
+              "lado": "BOTH",
+              "versao": "*"
+            }
+          ]
+        },
+        {
+          "arquivo": "org.sinytra.forgified-fabric-api.fabric-game-rule-api-v1-4.0.5+d871b99e4c.jar",
+          "ids": [
+            "fabric_game_rule_api_v1"
+          ],
+          "versao": "4.0.5+d871b99e4c",
+          "deps": [
+            {
+              "de": "fabric_game_rule_api_v1",
+              "modId": "neoforge",
+              "tipo": "required",
+              "lado": "BOTH",
+              "versao": "[26.1.2.112,27)"
+            },
+            {
+              "de": "fabric_game_rule_api_v1",
+              "modId": "minecraft",
+              "tipo": "required",
+              "lado": "BOTH",
+              "versao": "[26.1,27)"
+            }
+          ]
+        },
+        {
+          "arquivo": "org.sinytra.forgified-fabric-api.fabric-gametest-api-v1-4.0.18+6123929d4c.jar",
+          "ids": [
+            "fabric_gametest_api_v1"
+          ],
+          "versao": "4.0.18+6123929d4c",
+          "deps": [
+            {
+              "de": "fabric_gametest_api_v1",
+              "modId": "neoforge",
+              "tipo": "required",
+              "lado": "BOTH",
+              "versao": "[26.1.2.112,27)"
+            },
+            {
+              "de": "fabric_gametest_api_v1",
+              "modId": "minecraft",
+              "tipo": "required",
+              "lado": "BOTH",
+              "versao": "[26.1,27)"
+            },
+            {
+              "de": "fabric_gametest_api_v1",
+              "modId": "fabric_resource_loader_v1",
+              "tipo": "required",
+              "lado": "BOTH",
+              "versao": "*"
+            }
+          ]
+        },
+        {
+          "arquivo": "org.sinytra.forgified-fabric-api.fabric-item-api-v1-14.3.0+759b37c94c.jar",
+          "ids": [
+            "fabric_item_api_v1"
+          ],
+          "versao": "14.3.0+759b37c94c",
+          "deps": [
+            {
+              "de": "fabric_item_api_v1",
+              "modId": "neoforge",
+              "tipo": "required",
+              "lado": "BOTH",
+              "versao": "[26.1.2.112,27)"
+            },
+            {
+              "de": "fabric_item_api_v1",
+              "modId": "minecraft",
+              "tipo": "required",
+              "lado": "BOTH",
+              "versao": "[26.1,27)"
+            },
+            {
+              "de": "fabric_item_api_v1",
+              "modId": "fabric_api_base",
+              "tipo": "required",
+              "lado": "BOTH",
+              "versao": "*"
+            },
+            {
+              "de": "fabric_item_api_v1",
+              "modId": "fabric_resource_loader_v1",
+              "tipo": "required",
+              "lado": "BOTH",
+              "versao": "*"
+            }
+          ]
+        },
+        {
+          "arquivo": "org.sinytra.forgified-fabric-api.fabric-key-mapping-api-v1-2.0.4+05fccb0f4c.jar",
+          "ids": [
+            "fabric_key_mapping_api_v1"
+          ],
+          "versao": "2.0.4+05fccb0f4c",
+          "deps": [
+            {
+              "de": "fabric_key_mapping_api_v1",
+              "modId": "neoforge",
+              "tipo": "required",
+              "lado": "BOTH",
+              "versao": "[26.1.2.112,27)"
+            },
+            {
+              "de": "fabric_key_mapping_api_v1",
+              "modId": "minecraft",
+              "tipo": "required",
+              "lado": "BOTH",
+              "versao": "[26.1,27)"
+            }
+          ]
+        },
+        {
+          "arquivo": "org.sinytra.forgified-fabric-api.fabric-lifecycle-events-v1-4.1.1+150d8dbd4c.jar",
+          "ids": [
+            "fabric_lifecycle_events_v1"
+          ],
+          "versao": "4.1.1+150d8dbd4c",
+          "deps": [
+            {
+              "de": "fabric_lifecycle_events_v1",
+              "modId": "neoforge",
+              "tipo": "required",
+              "lado": "BOTH",
+              "versao": "[26.1.2.112,27)"
+            },
+            {
+              "de": "fabric_lifecycle_events_v1",
+              "modId": "minecraft",
+              "tipo": "required",
+              "lado": "BOTH",
+              "versao": "[26.1,27)"
+            },
+            {
+              "de": "fabric_lifecycle_events_v1",
+              "modId": "fabric_api_base",
+              "tipo": "required",
+              "lado": "BOTH",
+              "versao": "*"
+            }
+          ]
+        },
+        {
+          "arquivo": "org.sinytra.forgified-fabric-api.fabric-loot-api-v3-3.0.12+a6972a004c.jar",
+          "ids": [
+            "fabric_loot_api_v3"
+          ],
+          "versao": "3.0.12+a6972a004c",
+          "deps": [
+            {
+              "de": "fabric_loot_api_v3",
+              "modId": "neoforge",
+              "tipo": "required",
+              "lado": "BOTH",
+              "versao": "[26.1.2.112,27)"
+            },
+            {
+              "de": "fabric_loot_api_v3",
+              "modId": "minecraft",
+              "tipo": "required",
+              "lado": "BOTH",
+              "versao": "[26.1,27)"
+            },
+            {
+              "de": "fabric_loot_api_v3",
+              "modId": "fabric_api_base",
+              "tipo": "required",
+              "lado": "BOTH",
+              "versao": "*"
+            },
+            {
+              "de": "fabric_loot_api_v3",
+              "modId": "fabric_resource_loader_v1",
+              "tipo": "required",
+              "lado": "BOTH",
+              "versao": "*"
+            }
+          ]
+        },
+        {
+          "arquivo": "org.sinytra.forgified-fabric-api.fabric-menu-api-v1-2.0.15+1f45034b4c.jar",
+          "ids": [
+            "fabric_menu_api_v1"
+          ],
+          "versao": "2.0.15+1f45034b4c",
+          "deps": [
+            {
+              "de": "fabric_menu_api_v1",
+              "modId": "neoforge",
+              "tipo": "required",
+              "lado": "BOTH",
+              "versao": "[26.1.2.112,27)"
+            },
+            {
+              "de": "fabric_menu_api_v1",
+              "modId": "minecraft",
+              "tipo": "required",
+              "lado": "BOTH",
+              "versao": "[26.1,27)"
+            },
+            {
+              "de": "fabric_menu_api_v1",
+              "modId": "fabric_api_base",
+              "tipo": "required",
+              "lado": "BOTH",
+              "versao": "*"
+            }
+          ]
+        },
+        {
+          "arquivo": "org.sinytra.forgified-fabric-api.fabric-message-api-v1-7.0.5+dae8ce3e4c.jar",
+          "ids": [
+            "fabric_message_api_v1"
+          ],
+          "versao": "7.0.5+dae8ce3e4c",
+          "deps": [
+            {
+              "de": "fabric_message_api_v1",
+              "modId": "neoforge",
+              "tipo": "required",
+              "lado": "BOTH",
+              "versao": "[26.1.2.112,27)"
+            },
+            {
+              "de": "fabric_message_api_v1",
+              "modId": "minecraft",
+              "tipo": "required",
+              "lado": "BOTH",
+              "versao": "[26.1,27)"
+            },
+            {
+              "de": "fabric_message_api_v1",
+              "modId": "fabric_api_base",
+              "tipo": "required",
+              "lado": "BOTH",
+              "versao": "*"
+            }
+          ]
+        },
+        {
+          "arquivo": "org.sinytra.forgified-fabric-api.fabric-model-loading-api-v1-8.0.11+5d98d6aa4c.jar",
+          "ids": [
+            "fabric_model_loading_api_v1"
+          ],
+          "versao": "8.0.11+5d98d6aa4c",
+          "deps": [
+            {
+              "de": "fabric_model_loading_api_v1",
+              "modId": "neoforge",
+              "tipo": "required",
+              "lado": "BOTH",
+              "versao": "[26.1.2.112,27)"
+            },
+            {
+              "de": "fabric_model_loading_api_v1",
+              "modId": "minecraft",
+              "tipo": "required",
+              "lado": "BOTH",
+              "versao": "[26.1,27)"
+            },
+            {
+              "de": "fabric_model_loading_api_v1",
+              "modId": "fabric_api_base",
+              "tipo": "required",
+              "lado": "BOTH",
+              "versao": "*"
+            },
+            {
+              "de": "fabric_model_loading_api_v1",
+              "modId": "fabric_renderer_api_v1",
+              "tipo": "required",
+              "lado": "BOTH",
+              "versao": "*"
+            }
+          ]
+        },
+        {
+          "arquivo": "org.sinytra.forgified-fabric-api.fabric-networking-api-v1-6.3.2+a6972a004c.jar",
+          "ids": [
+            "fabric_networking_api_v1"
+          ],
+          "versao": "6.3.2+a6972a004c",
+          "deps": [
+            {
+              "de": "fabric_networking_api_v1",
+              "modId": "neoforge",
+              "tipo": "required",
+              "lado": "BOTH",
+              "versao": "[26.1.2.112,27)"
+            },
+            {
+              "de": "fabric_networking_api_v1",
+              "modId": "minecraft",
+              "tipo": "required",
+              "lado": "BOTH",
+              "versao": "[26.1,27)"
+            },
+            {
+              "de": "fabric_networking_api_v1",
+              "modId": "fabric_api_base",
+              "tipo": "required",
+              "lado": "BOTH",
+              "versao": "*"
+            }
+          ]
+        },
+        {
+          "arquivo": "org.sinytra.forgified-fabric-api.fabric-object-builder-api-v1-23.1.1+fa3916b54c.jar",
+          "ids": [
+            "fabric_object_builder_api_v1"
+          ],
+          "versao": "23.1.1+fa3916b54c",
+          "deps": [
+            {
+              "de": "fabric_object_builder_api_v1",
+              "modId": "neoforge",
+              "tipo": "required",
+              "lado": "BOTH",
+              "versao": "[26.1.2.112,27)"
+            },
+            {
+              "de": "fabric_object_builder_api_v1",
+              "modId": "minecraft",
+              "tipo": "required",
+              "lado": "BOTH",
+              "versao": "[26.1,27)"
+            },
+            {
+              "de": "fabric_object_builder_api_v1",
+              "modId": "fabric_api_base",
+              "tipo": "required",
+              "lado": "BOTH",
+              "versao": "*"
+            },
+            {
+              "de": "fabric_object_builder_api_v1",
+              "modId": "fabric_registry_sync_v0",
+              "tipo": "required",
+              "lado": "BOTH",
+              "versao": "*"
+            }
+          ]
+        },
+        {
+          "arquivo": "org.sinytra.forgified-fabric-api.fabric-particles-v1-5.0.16+77a9369f4c.jar",
+          "ids": [
+            "fabric_particles_v1"
+          ],
+          "versao": "5.0.16+77a9369f4c",
+          "deps": [
+            {
+              "de": "fabric_particles_v1",
+              "modId": "neoforge",
+              "tipo": "required",
+              "lado": "BOTH",
+              "versao": "[26.1.2.112,27)"
+            },
+            {
+              "de": "fabric_particles_v1",
+              "modId": "minecraft",
+              "tipo": "required",
+              "lado": "BOTH",
+              "versao": "[26.1,27)"
+            },
+            {
+              "de": "fabric_particles_v1",
+              "modId": "fabric_networking_api_v1",
+              "tipo": "required",
+              "lado": "BOTH",
+              "versao": "*"
+            }
+          ]
+        },
+        {
+          "arquivo": "org.sinytra.forgified-fabric-api.fabric-permission-api-v1-1.0.3+353b52114c.jar",
+          "ids": [
+            "fabric_permission_api_v1"
+          ],
+          "versao": "1.0.3+353b52114c",
+          "deps": [
+            {
+              "de": "fabric_permission_api_v1",
+              "modId": "neoforge",
+              "tipo": "required",
+              "lado": "BOTH",
+              "versao": "[26.1.2.112,27)"
+            },
+            {
+              "de": "fabric_permission_api_v1",
+              "modId": "minecraft",
+              "tipo": "required",
+              "lado": "BOTH",
+              "versao": "[26.1,27)"
+            }
+          ]
+        },
+        {
+          "arquivo": "org.sinytra.forgified-fabric-api.fabric-recipe-api-v1-9.0.17+d86288d44c.jar",
+          "ids": [
+            "fabric_recipe_api_v1"
+          ],
+          "versao": "9.0.17+d86288d44c",
+          "deps": [
+            {
+              "de": "fabric_recipe_api_v1",
+              "modId": "neoforge",
+              "tipo": "required",
+              "lado": "BOTH",
+              "versao": "[26.1.2.112,27)"
+            },
+            {
+              "de": "fabric_recipe_api_v1",
+              "modId": "minecraft",
+              "tipo": "required",
+              "lado": "BOTH",
+              "versao": "[26.1,27)"
+            },
+            {
+              "de": "fabric_recipe_api_v1",
+              "modId": "fabric_lifecycle_events_v1",
+              "tipo": "required",
+              "lado": "BOTH",
+              "versao": "*"
+            }
+          ]
+        },
+        {
+          "arquivo": "org.sinytra.forgified-fabric-api.fabric-registry-sync-v0-7.1.1+bc15d2294c.jar",
+          "ids": [
+            "fabric_registry_sync_v0"
+          ],
+          "versao": "7.1.1+bc15d2294c",
+          "deps": [
+            {
+              "de": "fabric_registry_sync_v0",
+              "modId": "neoforge",
+              "tipo": "required",
+              "lado": "BOTH",
+              "versao": "[26.1.2.112,27)"
+            },
+            {
+              "de": "fabric_registry_sync_v0",
+              "modId": "minecraft",
+              "tipo": "required",
+              "lado": "BOTH",
+              "versao": "[26.1,27)"
+            },
+            {
+              "de": "fabric_registry_sync_v0",
+              "modId": "fabric_api_base",
+              "tipo": "required",
+              "lado": "BOTH",
+              "versao": "*"
+            }
+          ]
+        },
+        {
+          "arquivo": "org.sinytra.forgified-fabric-api.fabric-renderer-api-v1-13.0.8+2ef06a054c.jar",
+          "ids": [
+            "fabric_renderer_api_v1"
+          ],
+          "versao": "13.0.8+2ef06a054c",
+          "deps": [
+            {
+              "de": "fabric_renderer_api_v1",
+              "modId": "neoforge",
+              "tipo": "required",
+              "lado": "BOTH",
+              "versao": "[26.1.2.112,27)"
+            },
+            {
+              "de": "fabric_renderer_api_v1",
+              "modId": "minecraft",
+              "tipo": "required",
+              "lado": "BOTH",
+              "versao": "[26.1,27)"
+            },
+            {
+              "de": "fabric_renderer_api_v1",
+              "modId": "fabric_api_base",
+              "tipo": "required",
+              "lado": "BOTH",
+              "versao": "*"
+            },
+            {
+              "de": "fabric_renderer_api_v1",
+              "modId": "fabric_rendering_v1",
+              "tipo": "required",
+              "lado": "BOTH",
+              "versao": "*"
+            },
+            {
+              "de": "fabric_renderer_api_v1",
+              "modId": "fabric_transitive_access_wideners_v1",
+              "tipo": "required",
+              "lado": "BOTH",
+              "versao": "*"
+            }
+          ]
+        },
+        {
+          "arquivo": "org.sinytra.forgified-fabric-api.fabric-renderer-indigo-8.1.5+360400df4c.jar",
+          "ids": [
+            "fabric_renderer_indigo"
+          ],
+          "versao": "8.1.5+360400df4c",
+          "deps": [
+            {
+              "de": "fabric_renderer_indigo",
+              "modId": "neoforge",
+              "tipo": "required",
+              "lado": "BOTH",
+              "versao": "[26.1.2.112,27)"
+            },
+            {
+              "de": "fabric_renderer_indigo",
+              "modId": "minecraft",
+              "tipo": "required",
+              "lado": "BOTH",
+              "versao": "[26.1,27)"
+            },
+            {
+              "de": "fabric_renderer_indigo",
+              "modId": "fabric_api_base",
+              "tipo": "required",
+              "lado": "BOTH",
+              "versao": "*"
+            },
+            {
+              "de": "fabric_renderer_indigo",
+              "modId": "fabric_renderer_api_v1",
+              "tipo": "required",
+              "lado": "BOTH",
+              "versao": "*"
+            }
+          ]
+        },
+        {
+          "arquivo": "org.sinytra.forgified-fabric-api.fabric-rendering-fluids-v1-6.0.1+a22884974c.jar",
+          "ids": [
+            "fabric_rendering_fluids_v1"
+          ],
+          "versao": "6.0.1+a22884974c",
+          "deps": [
+            {
+              "de": "fabric_rendering_fluids_v1",
+              "modId": "neoforge",
+              "tipo": "required",
+              "lado": "BOTH",
+              "versao": "[26.1.2.112,27)"
+            },
+            {
+              "de": "fabric_rendering_fluids_v1",
+              "modId": "minecraft",
+              "tipo": "required",
+              "lado": "BOTH",
+              "versao": "[26.1,27)"
+            },
+            {
+              "de": "fabric_rendering_fluids_v1",
+              "modId": "fabric_api_base",
+              "tipo": "required",
+              "lado": "BOTH",
+              "versao": "*"
+            }
+          ]
+        },
+        {
+          "arquivo": "org.sinytra.forgified-fabric-api.fabric-rendering-v1-23.3.1+9e54f1904c.jar",
+          "ids": [
+            "fabric_rendering_v1"
+          ],
+          "versao": "23.3.1+9e54f1904c",
+          "deps": [
+            {
+              "de": "fabric_rendering_v1",
+              "modId": "neoforge",
+              "tipo": "required",
+              "lado": "BOTH",
+              "versao": "[26.1.2.112,27)"
+            },
+            {
+              "de": "fabric_rendering_v1",
+              "modId": "minecraft",
+              "tipo": "required",
+              "lado": "BOTH",
+              "versao": "[26.1,27)"
+            },
+            {
+              "de": "fabric_rendering_v1",
+              "modId": "fabric_api_base",
+              "tipo": "required",
+              "lado": "BOTH",
+              "versao": "*"
+            },
+            {
+              "de": "fabric_rendering_v1",
+              "modId": "fabric_lifecycle_events_v1",
+              "tipo": "required",
+              "lado": "BOTH",
+              "versao": "*"
+            }
+          ]
+        },
+        {
+          "arquivo": "org.sinytra.forgified-fabric-api.fabric-resource-conditions-api-v1-6.1.0+406433834c.jar",
+          "ids": [
+            "fabric_resource_conditions_api_v1"
+          ],
+          "versao": "6.1.0+406433834c",
+          "deps": [
+            {
+              "de": "fabric_resource_conditions_api_v1",
+              "modId": "neoforge",
+              "tipo": "required",
+              "lado": "BOTH",
+              "versao": "[26.1.2.112,27)"
+            },
+            {
+              "de": "fabric_resource_conditions_api_v1",
+              "modId": "minecraft",
+              "tipo": "required",
+              "lado": "BOTH",
+              "versao": "[26.1,27)"
+            }
+          ]
+        },
+        {
+          "arquivo": "org.sinytra.forgified-fabric-api.fabric-resource-loader-v0-3.3.17+29e133704c.jar",
+          "ids": [
+            "fabric_resource_loader_v0"
+          ],
+          "versao": "3.3.17+29e133704c",
+          "deps": [
+            {
+              "de": "fabric_resource_loader_v0",
+              "modId": "neoforge",
+              "tipo": "required",
+              "lado": "BOTH",
+              "versao": "[26.1.2.112,27)"
+            },
+            {
+              "de": "fabric_resource_loader_v0",
+              "modId": "minecraft",
+              "tipo": "required",
+              "lado": "BOTH",
+              "versao": "[26.1,27)"
+            },
+            {
+              "de": "fabric_resource_loader_v0",
+              "modId": "fabric_resource_loader_v1",
+              "tipo": "required",
+              "lado": "BOTH",
+              "versao": "*"
+            }
+          ]
+        },
+        {
+          "arquivo": "org.sinytra.forgified-fabric-api.fabric-resource-loader-v1-2.0.10+1dfc8f4d4c.jar",
+          "ids": [
+            "fabric_resource_loader_v1"
+          ],
+          "versao": "2.0.10+1dfc8f4d4c",
+          "deps": [
+            {
+              "de": "fabric_resource_loader_v1",
+              "modId": "neoforge",
+              "tipo": "required",
+              "lado": "BOTH",
+              "versao": "[26.1.2.112,27)"
+            },
+            {
+              "de": "fabric_resource_loader_v1",
+              "modId": "minecraft",
+              "tipo": "required",
+              "lado": "BOTH",
+              "versao": "[26.1,27)"
+            }
+          ]
+        },
+        {
+          "arquivo": "org.sinytra.forgified-fabric-api.fabric-screen-api-v1-5.1.0+0bc4dd284c.jar",
+          "ids": [
+            "fabric_screen_api_v1"
+          ],
+          "versao": "5.1.0+0bc4dd284c",
+          "deps": [
+            {
+              "de": "fabric_screen_api_v1",
+              "modId": "neoforge",
+              "tipo": "required",
+              "lado": "BOTH",
+              "versao": "[26.1.2.112,27)"
+            },
+            {
+              "de": "fabric_screen_api_v1",
+              "modId": "minecraft",
+              "tipo": "required",
+              "lado": "BOTH",
+              "versao": "[26.1,27)"
+            },
+            {
+              "de": "fabric_screen_api_v1",
+              "modId": "fabric_api_base",
+              "tipo": "required",
+              "lado": "BOTH",
+              "versao": "*"
+            }
+          ]
+        },
+        {
+          "arquivo": "org.sinytra.forgified-fabric-api.fabric-serialization-api-v1-2.0.3+7fe837214c.jar",
+          "ids": [
+            "fabric_serialization_api_v1"
+          ],
+          "versao": "2.0.3+7fe837214c",
+          "deps": [
+            {
+              "de": "fabric_serialization_api_v1",
+              "modId": "neoforge",
+              "tipo": "required",
+              "lado": "BOTH",
+              "versao": "[26.1.2.112,27)"
+            },
+            {
+              "de": "fabric_serialization_api_v1",
+              "modId": "minecraft",
+              "tipo": "required",
+              "lado": "BOTH",
+              "versao": "[26.1,27)"
+            }
+          ]
+        },
+        {
+          "arquivo": "org.sinytra.forgified-fabric-api.fabric-sound-api-v1-2.0.4+7c4447b44c.jar",
+          "ids": [
+            "fabric_sound_api_v1"
+          ],
+          "versao": "2.0.4+7c4447b44c",
+          "deps": [
+            {
+              "de": "fabric_sound_api_v1",
+              "modId": "neoforge",
+              "tipo": "required",
+              "lado": "BOTH",
+              "versao": "[26.1.2.112,27)"
+            },
+            {
+              "de": "fabric_sound_api_v1",
+              "modId": "minecraft",
+              "tipo": "required",
+              "lado": "BOTH",
+              "versao": "[26.1,27)"
+            }
+          ]
+        },
+        {
+          "arquivo": "org.sinytra.forgified-fabric-api.fabric-tag-api-v1-2.1.1+1b73dabe4c.jar",
+          "ids": [
+            "fabric_tag_api_v1"
+          ],
+          "versao": "2.1.1+1b73dabe4c",
+          "deps": [
+            {
+              "de": "fabric_tag_api_v1",
+              "modId": "neoforge",
+              "tipo": "required",
+              "lado": "BOTH",
+              "versao": "[26.1.2.112,27)"
+            },
+            {
+              "de": "fabric_tag_api_v1",
+              "modId": "minecraft",
+              "tipo": "required",
+              "lado": "BOTH",
+              "versao": "[26.1,27)"
+            },
+            {
+              "de": "fabric_tag_api_v1",
+              "modId": "fabric_api_base",
+              "tipo": "required",
+              "lado": "BOTH",
+              "versao": "*"
+            },
+            {
+              "de": "fabric_tag_api_v1",
+              "modId": "fabric_resource_loader_v1",
+              "tipo": "required",
+              "lado": "BOTH",
+              "versao": "*"
+            }
+          ]
+        },
+        {
+          "arquivo": "org.sinytra.forgified-fabric-api.fabric-transfer-api-v1-8.0.7+7f229b4b4c.jar",
+          "ids": [
+            "fabric_transfer_api_v1"
+          ],
+          "versao": "8.0.7+7f229b4b4c",
+          "deps": [
+            {
+              "de": "fabric_transfer_api_v1",
+              "modId": "neoforge",
+              "tipo": "required",
+              "lado": "BOTH",
+              "versao": "[26.1.2.112,27)"
+            },
+            {
+              "de": "fabric_transfer_api_v1",
+              "modId": "minecraft",
+              "tipo": "required",
+              "lado": "BOTH",
+              "versao": "[26.1,27)"
+            },
+            {
+              "de": "fabric_transfer_api_v1",
+              "modId": "fabric_api_lookup_api_v1",
+              "tipo": "required",
+              "lado": "BOTH",
+              "versao": "*"
+            },
+            {
+              "de": "fabric_transfer_api_v1",
+              "modId": "fabric_rendering_fluids_v1",
+              "tipo": "required",
+              "lado": "BOTH",
+              "versao": "*"
+            }
+          ]
+        },
+        {
+          "arquivo": "org.sinytra.forgified-fabric-api.fabric-transitive-access-wideners-v1-8.1.3+2c22db5b4c.jar",
+          "ids": [
+            "fabric_transitive_access_wideners_v1"
+          ],
+          "versao": "8.1.3+2c22db5b4c",
+          "deps": [
+            {
+              "de": "fabric_transitive_access_wideners_v1",
+              "modId": "neoforge",
+              "tipo": "required",
+              "lado": "BOTH",
+              "versao": "[26.1.2.112,27)"
+            },
+            {
+              "de": "fabric_transitive_access_wideners_v1",
+              "modId": "minecraft",
+              "tipo": "required",
+              "lado": "BOTH",
+              "versao": "[26.1,27)"
+            }
+          ]
+        },
+        {
+          "arquivo": "org.sinytra.forgified-fabric-api.ffapi-fluid-types-1.1.0+ad2e8b564c.jar",
+          "ids": [
+            "ffapi_fluid_types"
+          ],
+          "versao": "1.1.0+ad2e8b564c",
+          "deps": [
+            {
+              "de": "ffapi_fluid_types",
+              "modId": "neoforge",
+              "tipo": "required",
+              "lado": "BOTH",
+              "versao": "[26.1.2,27)"
+            },
+            {
+              "de": "ffapi_fluid_types",
+              "modId": "minecraft",
+              "tipo": "required",
+              "lado": "BOTH",
+              "versao": "[26.1,27)"
+            },
+            {
+              "de": "ffapi_fluid_types",
+              "modId": "fabric_content_registries_v0",
+              "tipo": "required",
+              "lado": "BOTH",
+              "versao": "*"
+            },
+            {
+              "de": "ffapi_fluid_types",
+              "modId": "fabric_transfer_api_v1",
+              "tipo": "required",
+              "lado": "BOTH",
+              "versao": "*"
+            }
+          ]
+        },
+        {
+          "arquivo": "forgified-fabric-loader-2.5.83+0.19.3+26.1.2.jar",
+          "ids": [
+            "net.fabricmc.loader"
+          ],
+          "versao": "2.5.83+0.19.3+26.1.2",
+          "deps": []
+        }
+      ],
+      "primeira_vez": "2026-12-01T13:26:22-03:00",
+      "projeto_modrinth": "forgified-fabric-api"
     },
     {
       "nome": "fragmentum-neoforge-26.1-4.1.0.jar",
@@ -3612,6 +5494,38 @@
       "projeto_modrinth": "heavy-core-duplication"
     },
     {
+      "nome": "i113w_camera_lib-2612-0.0.1-alpha1.jar",
+      "ids": [
+        "i113w_camera_lib"
+      ],
+      "versao": "2612-0.0.1-alpha1",
+      "nome_exibicao": "113's Camera Lib",
+      "sha256": "07c735d5e049603cc7d9c6d847c01fcdb04eda70c340e271e0418c3e6985fbbf",
+      "tamanho": 53408,
+      "classificacao": "cliente",
+      "motivo_classificacao": "Modrinth: so cliente",
+      "url": "https://cdn.modrinth.com/data/EW4xlj26/versions/lSArzMkG/i113w_camera_lib-2612-0.0.1-alpha1.jar",
+      "origem_url": "modrinth",
+      "deps": [
+        {
+          "de": "i113w_camera_lib",
+          "modId": "neoforge",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1.2.75,)"
+        },
+        {
+          "de": "i113w_camera_lib",
+          "modId": "minecraft",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1.2]"
+        }
+      ],
+      "primeira_vez": "2026-12-01T13:26:22-03:00",
+      "projeto_modrinth": "i113ws-camera-lib"
+    },
+    {
       "nome": "ImmediatelyFast-NeoForge-1.15.3+26.1.jar",
       "ids": [
         "immediatelyfast"
@@ -3688,6 +5602,38 @@
         "INICIAL",
         "Principal"
       ],
+      "projeto_modrinth": "immersive-gateways"
+    },
+    {
+      "nome": "immersive_gateways-neoforge-0.0.8.jar",
+      "ids": [
+        "immersive_gateways"
+      ],
+      "versao": "0.0.8",
+      "nome_exibicao": "Immersive Gateways",
+      "sha256": "189cc5faced7b2e600e6407c38166543f5a1007687a5d05fc9b3c2c246b05367",
+      "tamanho": 516398,
+      "classificacao": "ambos",
+      "motivo_classificacao": "Modrinth: cliente required, servidor required",
+      "url": "https://cdn.modrinth.com/data/3hZmBMYA/versions/bI40UXjJ/immersive_gateways-neoforge-0.0.8.jar",
+      "origem_url": "modrinth",
+      "deps": [
+        {
+          "de": "immersive_gateways",
+          "modId": "neoforge",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1.2.108,)"
+        },
+        {
+          "de": "immersive_gateways",
+          "modId": "minecraft",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1.2, 26.2)"
+        }
+      ],
+      "primeira_vez": "2026-12-01T13:26:22-03:00",
       "projeto_modrinth": "immersive-gateways"
     },
     {
@@ -4076,6 +6022,48 @@
       "projeto_modrinth": "krypton-fnp"
     },
     {
+      "nome": "launchpad-1.10.2+26.1.2-full.jar",
+      "ids": [
+        "launchpad"
+      ],
+      "versao": "1.10.2+26.1.2",
+      "nome_exibicao": "Launchpad",
+      "sha256": "ccf3509a9cbd183bba394323c90c401bd2ca5bb602b51cf07a133428812d23e4",
+      "tamanho": 464898,
+      "classificacao": "ambos",
+      "motivo_classificacao": "Modrinth: cliente optional, servidor optional",
+      "url": "https://cdn.modrinth.com/data/voWgQoWV/versions/isqNNLhL/launchpad-1.10.2%2B26.1.2-full.jar",
+      "origem_url": "modrinth",
+      "embutidos": [
+        {
+          "arquivo": "org.sinytra.launchpad.launchpad-1.10.2+26.1.2-game.jar",
+          "ids": [
+            "launchpad"
+          ],
+          "versao": "1.10.2+26.1.2",
+          "deps": [
+            {
+              "de": "launchpad",
+              "modId": "neoforge",
+              "tipo": "required",
+              "lado": "BOTH",
+              "versao": "[26.1.2.114,)"
+            }
+          ]
+        },
+        {
+          "arquivo": "org.sinytra.launchpad-1.10.2+26.1.2-dummy.jar",
+          "ids": [
+            "net.fabricmc.loader"
+          ],
+          "versao": "999.999.999",
+          "deps": []
+        }
+      ],
+      "primeira_vez": "2026-12-01T13:26:22-03:00",
+      "projeto_modrinth": "launchpad"
+    },
+    {
       "nome": "letmedespawn-neoforge-26.1.2-1.26.11.1.jar",
       "ids": [
         "letmedespawn"
@@ -4157,6 +6145,45 @@
       "projeto_modrinth": "lithium"
     },
     {
+      "nome": "littlejoys-neoforge-26.1.2-26.1.2.5.jar",
+      "ids": [
+        "littlejoys"
+      ],
+      "versao": "26.1.2.5",
+      "nome_exibicao": "Little Joys",
+      "sha256": "0e0509e737335026716b329eae09283147fb855d7995d822108d0f132a9ded3e",
+      "tamanho": 1182950,
+      "classificacao": "ambos",
+      "motivo_classificacao": "Modrinth: cliente required, servidor required",
+      "url": "https://cdn.modrinth.com/data/v0j2ftEp/versions/gyEMtcYr/littlejoys-neoforge-26.1.2-26.1.2.5.jar",
+      "origem_url": "modrinth",
+      "deps": [
+        {
+          "de": "littlejoys",
+          "modId": "neoforge",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1.1.15-beta,)"
+        },
+        {
+          "de": "littlejoys",
+          "modId": "minecraft",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1-,26.2)"
+        },
+        {
+          "de": "littlejoys",
+          "modId": "balm",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1.2.9,)"
+        }
+      ],
+      "primeira_vez": "2026-12-01T13:26:22-03:00",
+      "projeto_modrinth": "little-joys"
+    },
+    {
       "nome": "lootr-neoforge-26.1.2-1.23.38.123.jar",
       "ids": [
         "lootr"
@@ -4211,6 +6238,38 @@
       "projeto_modrinth": "lootr"
     },
     {
+      "nome": "LootSentinel-neo-26.1.2_v1.0.0.jar",
+      "ids": [
+        "lootsentinel"
+      ],
+      "versao": "1.0.0",
+      "nome_exibicao": "Loot Sentinel",
+      "sha256": "e39dbb6cd7a57cc48e3035fc92bbd659ade7badd5a89bcd980ada9410a8ee802",
+      "tamanho": 65003,
+      "classificacao": "ambos",
+      "motivo_classificacao": "Modrinth: cliente required, servidor required",
+      "url": "https://cdn.modrinth.com/data/xMXPQgZY/versions/JdtIoqsZ/LootSentinel-neo-26.1.2_v1.0.0.jar",
+      "origem_url": "modrinth",
+      "deps": [
+        {
+          "de": "lootsentinel",
+          "modId": "neoforge",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1.2.87,)"
+        },
+        {
+          "de": "lootsentinel",
+          "modId": "minecraft",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1.2]"
+        }
+      ],
+      "primeira_vez": "2026-12-01T13:26:22-03:00",
+      "projeto_modrinth": "loot-sentinel"
+    },
+    {
       "nome": "ly-clumps-v1.1.0.jar",
       "ids": [
         "mr_ly_clumps"
@@ -4245,6 +6304,9 @@
       "url": "https://cdn.modrinth.com/data/DuUMFIfX/versions/BRj3SJWL/mastercutter-1.6.2-mc26.1.jar",
       "origem_url": "modrinth",
       "primeira_vez": "2026-12-01T07:37:57-03:00",
+      "modpacks": [
+        "VANILLA"
+      ],
       "projeto_modrinth": "mastercutter"
     },
     {
@@ -4390,6 +6452,22 @@
         "Principal"
       ],
       "projeto_modrinth": "midnightlib"
+    },
+    {
+      "nome": "mine-treasure-1.6.3.jar",
+      "ids": [
+        "mr_mine_treasure"
+      ],
+      "versao": "1.6.3",
+      "nome_exibicao": "Mine Treasure",
+      "sha256": "bb2ff11b0c528c87234f5c2c83dfe0589fe7edf95654d3f4aba99bf2c12d196e",
+      "tamanho": 10994380,
+      "classificacao": "ambos",
+      "motivo_classificacao": "Modrinth: cliente optional, servidor required",
+      "url": "https://cdn.modrinth.com/data/5y2R1ofr/versions/FoXF7dXg/mine-treasure-1.6.3.jar",
+      "origem_url": "modrinth",
+      "primeira_vez": "2026-12-01T13:26:22-03:00",
+      "projeto_modrinth": "mine-treasure"
     },
     {
       "nome": "minopp-1.5.0+26.1.2-neoforge.jar",
@@ -4826,6 +6904,68 @@
       "projeto_modrinth": "moreculling"
     },
     {
+      "nome": "MossyLib-2.0.0+26.1+neoforge.jar",
+      "ids": [
+        "mossylib"
+      ],
+      "versao": "2.0.0+26.1+neoforge",
+      "nome_exibicao": "MossyLib",
+      "sha256": "ba07bad51395623cab0b8732de35690c3ab6b6021aeff22dd0eb12778852ec8b",
+      "tamanho": 228771,
+      "classificacao": "cliente",
+      "motivo_classificacao": "Modrinth: so cliente",
+      "url": "https://cdn.modrinth.com/data/ffLDUGbm/versions/KEj9SzK1/MossyLib-2.0.0%2B26.1%2Bneoforge.jar",
+      "origem_url": "modrinth",
+      "deps": [
+        {
+          "de": "mossylib",
+          "modId": "neoforge",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[1,)"
+        },
+        {
+          "de": "mossylib",
+          "modId": "minecraft",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "26.1"
+        }
+      ],
+      "primeira_vez": "2026-12-01T13:26:22-03:00",
+      "projeto_modrinth": "mossylib"
+    },
+    {
+      "nome": "naturally_trimmed-3.6.1+26.1-neoforge.jar",
+      "ids": [
+        "naturally_trimmed"
+      ],
+      "versao": "3.6.1",
+      "nome_exibicao": "Naturally Trimmed",
+      "sha256": "f9847d071bf51c137405732414f1b098425662fc44bf98081ec499ec6af63d96",
+      "tamanho": 132287,
+      "classificacao": "servidor",
+      "motivo_classificacao": "Modrinth: nao suportado no cliente",
+      "url": "https://cdn.modrinth.com/data/hHVaPgFK/versions/G7AZQG01/naturally_trimmed-3.6.1%2B26.1-neoforge.jar",
+      "origem_url": "modrinth",
+      "embutidos": [
+        {
+          "arquivo": "gson-0.3.1.jar",
+          "ids": [],
+          "versao": "",
+          "deps": []
+        },
+        {
+          "arquivo": "json-0.3.1.jar",
+          "ids": [],
+          "versao": "",
+          "deps": []
+        }
+      ],
+      "primeira_vez": "2026-12-01T13:26:22-03:00",
+      "projeto_modrinth": "naturally-trimmed"
+    },
+    {
       "nome": "NeoEnchant-5.15.1.jar",
       "ids": [
         "mr_neoenchant"
@@ -4898,7 +7038,8 @@
       "primeira_vez": "2026-11-29T20:14:59-03:00",
       "modpacks": [
         "INICIAL",
-        "Principal"
+        "Principal",
+        "VANILLA"
       ],
       "projeto_modrinth": "not-enough-trials"
     },
@@ -5241,6 +7382,64 @@
       "projeto_modrinth": "placebo"
     },
     {
+      "nome": "PlayerAnimationLibMerged-1.2.10+mc.26.1.jar",
+      "ids": [
+        "player_animation_library"
+      ],
+      "versao": "1.2.10+mc.26.1",
+      "nome_exibicao": "Player Animation Library",
+      "sha256": "11c2717aa4780ad7e637dacb50213d8727ce11b715c6e6019a3c9b4e2d74961b",
+      "tamanho": 402113,
+      "classificacao": "ambos",
+      "motivo_classificacao": "Modrinth: cliente required, servidor optional",
+      "url": "https://cdn.modrinth.com/data/ha1mEyJS/versions/edC6tpuF/PlayerAnimationLibMerged-1.2.10%2Bmc.26.1.jar",
+      "origem_url": "modrinth",
+      "deps": [
+        {
+          "de": "player_animation_library",
+          "modId": "neoforge",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1.0.1-beta,)"
+        },
+        {
+          "de": "player_animation_library",
+          "modId": "minecraft",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1,)"
+        }
+      ],
+      "embutidos": [
+        {
+          "arquivo": "services-1.2.8.jar",
+          "ids": [],
+          "versao": "",
+          "deps": []
+        },
+        {
+          "arquivo": "parser-6.2.0.jar",
+          "ids": [],
+          "versao": "",
+          "deps": []
+        },
+        {
+          "arquivo": "lexer-6.2.0.jar",
+          "ids": [],
+          "versao": "",
+          "deps": []
+        },
+        {
+          "arquivo": "runtime-6.2.0.jar",
+          "ids": [],
+          "versao": "",
+          "deps": []
+        }
+      ],
+      "primeira_vez": "2026-12-01T13:26:22-03:00",
+      "projeto_modrinth": "player-animation-library"
+    },
+    {
       "nome": "PlayerAnimationLibMerged-1.2.9+mc.26.1.jar",
       "ids": [
         "player_animation_library"
@@ -5467,6 +7666,38 @@
         "INICIAL",
         "Principal"
       ]
+    },
+    {
+      "nome": "punchy-3.2b-neoforge-26.1-26.1.1-26.1.2.jar",
+      "ids": [
+        "punchy"
+      ],
+      "versao": "3.2b",
+      "nome_exibicao": "Punchy",
+      "sha256": "5fbdb486795990e0a44f9006051cb35a32d68ecbc21399b8c241187e057a56af",
+      "tamanho": 4733271,
+      "classificacao": "cliente",
+      "motivo_classificacao": "Modrinth: so cliente",
+      "url": "https://cdn.modrinth.com/data/8aoMKplv/versions/Szqxz9da/punchy-3.2b-neoforge-26.1-26.1.1-26.1.2.jar",
+      "origem_url": "modrinth",
+      "deps": [
+        {
+          "de": "punchy",
+          "modId": "neoforge",
+          "tipo": "required",
+          "lado": "CLIENT",
+          "versao": "[26.1.2.0-beta,)"
+        },
+        {
+          "de": "punchy",
+          "modId": "minecraft",
+          "tipo": "required",
+          "lado": "CLIENT",
+          "versao": "[26.1,26.1.2]"
+        }
+      ],
+      "primeira_vez": "2026-12-01T13:26:22-03:00",
+      "projeto_modrinth": "punchy-fpa"
     },
     {
       "nome": "puzzleslib-v26.1.16-mc26.1.x+neoforge.jar",
@@ -5803,6 +8034,52 @@
       "projeto_modrinth": "resourceful-lib"
     },
     {
+      "nome": "ResourcefulLib-neoforge-4.0.2.jar",
+      "ids": [
+        "resourcefullib"
+      ],
+      "versao": "4.0.2",
+      "nome_exibicao": "Resourceful Lib",
+      "sha256": "54d3419ff1d05265d8a9cbc48f547e63f854e917c60fab8f91f59012b0b19d7f",
+      "tamanho": 447199,
+      "classificacao": "ambos",
+      "motivo_classificacao": "Modrinth: cliente required, servidor required",
+      "url": "https://cdn.modrinth.com/data/G1hIVOrD/versions/2wWp7MFY/ResourcefulLib-neoforge-4.0.2.jar",
+      "origem_url": "modrinth",
+      "deps": [
+        {
+          "de": "resourcefullib",
+          "modId": "neoforge",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[21.11.0-beta,)"
+        },
+        {
+          "de": "resourcefullib",
+          "modId": "minecraft",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[1.21.11,)"
+        }
+      ],
+      "embutidos": [
+        {
+          "arquivo": "bytecodecs-1.1.3.jar",
+          "ids": [],
+          "versao": "",
+          "deps": []
+        },
+        {
+          "arquivo": "yabn-1.0.3.jar",
+          "ids": [],
+          "versao": "",
+          "deps": []
+        }
+      ],
+      "primeira_vez": "2026-12-01T13:26:22-03:00",
+      "projeto_modrinth": "resourceful-lib"
+    },
+    {
       "nome": "revive_through_grass-0.1.1+26.1.2-NeoForge.jar",
       "ids": [
         "revive_through_grass"
@@ -6006,6 +8283,38 @@
         "INICIAL",
         "Principal"
       ]
+    },
+    {
+      "nome": "rtsbuilding-neoforge-26.1.2-0.0.1.jar",
+      "ids": [
+        "rtsbuilding"
+      ],
+      "versao": "0.0.1",
+      "nome_exibicao": "RTS building Build From Above",
+      "sha256": "b2bf5015298eb4798847a67876a46de342f0f910b3c103c2f088d4cf406376d5",
+      "tamanho": 3384951,
+      "classificacao": "ambos",
+      "motivo_classificacao": "Modrinth: cliente required, servidor required",
+      "url": "https://cdn.modrinth.com/data/5PkY7RJI/versions/Ao1znvNN/rtsbuilding-neoforge-26.1.2-0.0.1.jar",
+      "origem_url": "modrinth",
+      "deps": [
+        {
+          "de": "rtsbuilding",
+          "modId": "neoforge",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1.2.81,)"
+        },
+        {
+          "de": "rtsbuilding",
+          "modId": "minecraft",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1.2]"
+        }
+      ],
+      "primeira_vez": "2026-12-01T13:26:22-03:00",
+      "projeto_modrinth": "rts-building-build-from-above"
     },
     {
       "nome": "runes-neoforge-1.3.2+26.1.2.jar",
@@ -7044,6 +9353,52 @@
       "projeto_modrinth": "supermartijn642s-core-lib"
     },
     {
+      "nome": "takesapillage-neoforge-1.0.13+mc26.1.2.jar",
+      "ids": [
+        "takesapillage"
+      ],
+      "versao": "1.0.13",
+      "nome_exibicao": "It Takes a Pillage Continuation",
+      "sha256": "644e85c469532a8ffcd493f4970bc654fc326e1d009263abd63f99ea4226aa0c",
+      "tamanho": 2786264,
+      "classificacao": "ambos",
+      "motivo_classificacao": "Modrinth: cliente required, servidor required",
+      "url": "https://cdn.modrinth.com/data/QOJOg1gE/versions/iqacLui4/takesapillage-neoforge-1.0.13%2Bmc26.1.2.jar",
+      "origem_url": "modrinth",
+      "deps": [
+        {
+          "de": "takesapillage",
+          "modId": "neoforge",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "*"
+        },
+        {
+          "de": "takesapillage",
+          "modId": "minecraft",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1,)"
+        },
+        {
+          "de": "takesapillage",
+          "modId": "yet_another_config_lib_v3",
+          "tipo": "optional",
+          "lado": "BOTH",
+          "versao": "*"
+        },
+        {
+          "de": "takesapillage",
+          "modId": "resourcefullib",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[4.0.0,)"
+        }
+      ],
+      "primeira_vez": "2026-12-01T13:26:22-03:00",
+      "projeto_modrinth": "it-takes-a-pillage-continuation"
+    },
+    {
       "nome": "too-many-trials-1.0.0.jar",
       "ids": [
         "mr_too_manytrials"
@@ -7057,6 +9412,9 @@
       "url": "https://cdn.modrinth.com/data/zDZHzg5L/versions/ycy0Ps9s/too-many-trials-1.0.0.jar",
       "origem_url": "modrinth",
       "primeira_vez": "2026-12-01T07:37:57-03:00",
+      "modpacks": [
+        "VANILLA"
+      ],
       "projeto_modrinth": "too-many-trials"
     },
     {
@@ -7179,6 +9537,45 @@
       "projeto_modrinth": "underground-village-stoneholm"
     },
     {
+      "nome": "universalenchants-v26.1.3-mc26.1.x+neoforge.jar",
+      "ids": [
+        "universalenchants"
+      ],
+      "versao": "26.1.3",
+      "nome_exibicao": "Universal Enchants",
+      "sha256": "f2b0856753cbbf5b6b8be3b2c1aac364831eb3b8a8e7eedb0a912770ae815477",
+      "tamanho": 199921,
+      "classificacao": "ambos",
+      "motivo_classificacao": "Modrinth: cliente optional, servidor required",
+      "url": "https://cdn.modrinth.com/data/DT56YDir/versions/f8fLiVLf/universalenchants-v26.1.3-mc26.1.x%2Bneoforge.jar",
+      "origem_url": "modrinth",
+      "deps": [
+        {
+          "de": "universalenchants",
+          "modId": "minecraft",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1,26.2)"
+        },
+        {
+          "de": "universalenchants",
+          "modId": "neoforge",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1.2.99,)"
+        },
+        {
+          "de": "universalenchants",
+          "modId": "puzzleslib",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1.15,)"
+        }
+      ],
+      "primeira_vez": "2026-12-01T13:26:22-03:00",
+      "projeto_modrinth": "universal-enchants"
+    },
+    {
       "nome": "villagertradingplus-neoforge-mc26.1.2-1.1.0.jar",
       "ids": [
         "villagertradingplus"
@@ -7262,6 +9659,52 @@
         "INICIAL",
         "Principal"
       ],
+      "projeto_modrinth": "waystones"
+    },
+    {
+      "nome": "waystones-neoforge-26.1.2-26.1.2.18.jar",
+      "ids": [
+        "waystones"
+      ],
+      "versao": "26.1.2.18",
+      "nome_exibicao": "Waystones",
+      "sha256": "f5d74f09c4d085116414f22f080bad041b450c3bfa86c69e773ed35216430e9a",
+      "tamanho": 1217671,
+      "classificacao": "ambos",
+      "motivo_classificacao": "Modrinth: cliente required, servidor required",
+      "url": "https://cdn.modrinth.com/data/LOpKHB2A/versions/TfAH91Gv/waystones-neoforge-26.1.2-26.1.2.18.jar",
+      "origem_url": "modrinth",
+      "deps": [
+        {
+          "de": "waystones",
+          "modId": "neoforge",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1.1.15-beta,)"
+        },
+        {
+          "de": "waystones",
+          "modId": "minecraft",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1-,26.2)"
+        },
+        {
+          "de": "waystones",
+          "modId": "balm",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1.2.12,)"
+        },
+        {
+          "de": "waystones",
+          "modId": "shogi",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1.2.8,)"
+        }
+      ],
+      "primeira_vez": "2026-12-01T13:26:22-03:00",
       "projeto_modrinth": "waystones"
     },
     {
