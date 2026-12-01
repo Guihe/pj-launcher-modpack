@@ -1,6 +1,6 @@
 {
   "descricao": "Cadastro permanente de todos os mods que ja passaram pelo servidor PJ.",
-  "total": 177,
+  "total": 178,
   "mods": [
     {
       "nome": "accelerated-decay-neoforge-26.1.2.4.jar",
@@ -2413,6 +2413,52 @@
         "Principal"
       ],
       "projeto_modrinth": "collective"
+    },
+    {
+      "nome": "connectedglass-1.1.14-neoforge-mc26.1.jar",
+      "ids": [
+        "connectedglass"
+      ],
+      "versao": "1.1.14",
+      "nome_exibicao": "Connected Glass",
+      "sha256": "aabeee7f40a7118f25a343480534c2614665d1cdc09890054e6d1eb785965b1c",
+      "tamanho": 829553,
+      "classificacao": "ambos",
+      "motivo_classificacao": "Modrinth: cliente required, servidor required",
+      "url": "https://cdn.modrinth.com/data/DghO0R02/versions/TVXgEaL7/connectedglass-1.1.14-neoforge-mc26.1.jar",
+      "origem_url": "modrinth",
+      "deps": [
+        {
+          "de": "connectedglass",
+          "modId": "neoforge",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "*"
+        },
+        {
+          "de": "connectedglass",
+          "modId": "minecraft",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1,26.2)"
+        },
+        {
+          "de": "connectedglass",
+          "modId": "supermartijn642corelib",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[1.1.17,1.2.0)"
+        },
+        {
+          "de": "connectedglass",
+          "modId": "fusion",
+          "tipo": "required",
+          "lado": "CLIENT",
+          "versao": "[1.2.9,)"
+        }
+      ],
+      "primeira_vez": "2026-12-01T13:40:26-03:00",
+      "projeto_modrinth": "connected-glass"
     },
     {
       "nome": "connector-3.0.0-beta.7+26.1.2-full.jar",
