@@ -14,6 +14,15 @@
       ]
     },
     {
+      "nome": "Clumps-neoforge-26.1.2-26.1.2.1.jar",
+      "tamanho": 18775,
+      "sha256": "7080b16dca245055244920f0ff08fe6929ab6a07fea13809d0ed2a6a119bd4d6",
+      "url": "https://cdn.modrinth.com/data/Wnxd13zP/versions/MYKeTBJr/Clumps-neoforge-26.1.2-26.1.2.1.jar",
+      "ids": [
+        "clumps"
+      ]
+    },
+    {
       "nome": "corpse-neoforge-1.1.22+26.1.2.jar",
       "tamanho": 257903,
       "sha256": "83615733e05c229fb23d41bc0e79f6ff273ad0b4846b30f0f1f0470c1cf30fbd",
@@ -77,12 +86,30 @@
       ]
     },
     {
+      "nome": "packetfixer-neoforge-3.3.4-26.1.jar",
+      "tamanho": 29133,
+      "sha256": "20b292a42573995efb6b1842114476dd934c3b8edfe478a0af3327a21419c69a",
+      "url": "https://www.curseforge.com/api/v1/mods/689467/files/7812297/download",
+      "ids": [
+        "packetfixer"
+      ]
+    },
+    {
       "nome": "pjassistir-1.0.1.jar",
       "tamanho": 38862,
       "sha256": "70cbb8c0fce14ff8dc2b8e02c4fd9893dacbfd8745388cb78988d99509c233b5",
       "url": "https://github.com/Guihe/pj-launcher-modpack/releases/download/biblioteca/pjassistir-1.0.1.jar",
       "ids": [
         "pjassistir"
+      ]
+    },
+    {
+      "nome": "ScalableLux-0.2.0+neoforge.cd0897f-all.jar",
+      "tamanho": 184270,
+      "sha256": "c0ab35ba7e01cfe877d87ff616bf8bc3b2158ca4b8e7100d70bffaf1e8d81fa1",
+      "url": "https://cdn.modrinth.com/data/Ps1zyz6x/versions/yUKGUtvc/ScalableLux-0.2.0%2Bneoforge.cd0897f-all.jar",
+      "ids": [
+        "scalablelux"
       ]
     },
     {
