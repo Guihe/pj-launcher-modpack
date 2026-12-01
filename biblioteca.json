@@ -1,6 +1,6 @@
 {
   "descricao": "Cadastro permanente de todos os mods que ja passaram pelo servidor PJ.",
-  "total": 129,
+  "total": 131,
   "mods": [
     {
       "nome": "accelerated-decay-neoforge-26.1.2.4.jar",
@@ -115,7 +115,8 @@
       "primeira_vez": "2026-11-29T20:14:58-03:00",
       "modpacks": [
         "INICIAL",
-        "Principal"
+        "Principal",
+        "VANILLA"
       ],
       "projeto_modrinth": "ai-improvements"
     },
@@ -183,7 +184,8 @@
       "primeira_vez": "2026-11-29T20:14:59-03:00",
       "modpacks": [
         "INICIAL",
-        "Principal"
+        "Principal",
+        "VANILLA"
       ],
       "projeto_modrinth": "almanac"
     },
@@ -1632,6 +1634,38 @@
       "projeto_modrinth": "cloth-config"
     },
     {
+      "nome": "Clumps-neoforge-26.1.2-26.1.2.1.jar",
+      "ids": [
+        "clumps"
+      ],
+      "versao": "26.1.2.1",
+      "nome_exibicao": "Clumps",
+      "sha256": "7080b16dca245055244920f0ff08fe6929ab6a07fea13809d0ed2a6a119bd4d6",
+      "tamanho": 18775,
+      "classificacao": "ambos",
+      "motivo_classificacao": "Modrinth: cliente optional, servidor optional",
+      "url": "https://cdn.modrinth.com/data/Wnxd13zP/versions/MYKeTBJr/Clumps-neoforge-26.1.2-26.1.2.1.jar",
+      "origem_url": "modrinth",
+      "deps": [
+        {
+          "de": "clumps",
+          "modId": "neoforge",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[4,)"
+        },
+        {
+          "de": "clumps",
+          "modId": "minecraft",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1.2]"
+        }
+      ],
+      "primeira_vez": "2026-11-30T23:05:35-03:00",
+      "projeto_modrinth": "clumps"
+    },
+    {
       "nome": "collective-26.1.2-8.87.jar",
       "ids": [
         "collective"
@@ -2977,7 +3011,8 @@
       "primeira_vez": "2026-11-29T20:15:01-03:00",
       "modpacks": [
         "INICIAL",
-        "Principal"
+        "Principal",
+        "VANILLA"
       ],
       "projeto_modrinth": "lmd"
     },
@@ -4808,7 +4843,8 @@
       "primeira_vez": "2026-11-29T20:15:03-03:00",
       "modpacks": [
         "INICIAL",
-        "Principal"
+        "Principal",
+        "VANILLA"
       ],
       "projeto_modrinth": "servercore"
     },
@@ -5368,6 +5404,45 @@
         "INICIAL",
         "Principal"
       ],
+      "projeto_modrinth": "structure-layout-optimizer"
+    },
+    {
+      "nome": "structure_layout_optimizer-1.1.5+26.1-neoforge.jar",
+      "ids": [
+        "structure_layout_optimizer"
+      ],
+      "versao": "1.1.5+26.1-neoforge",
+      "nome_exibicao": "Structure Layout Optimizer",
+      "sha256": "2a1bae87557b789136e5e42d81bbe039341c9901919701dfcce6bfa8d440c0fb",
+      "tamanho": 103660,
+      "classificacao": "servidor",
+      "motivo_classificacao": "Modrinth: nao suportado no cliente",
+      "url": "https://cdn.modrinth.com/data/ayPU0OHc/versions/J9CQkpWb/structure_layout_optimizer-1.1.5%2B26.1-neoforge.jar",
+      "origem_url": "modrinth",
+      "deps": [
+        {
+          "de": "structure_layout_optimizer",
+          "modId": "neoforge",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "*"
+        },
+        {
+          "de": "structure_layout_optimizer",
+          "modId": "minecraft",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1,)"
+        },
+        {
+          "de": "structure_layout_optimizer",
+          "modId": "resourcefulconfig",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "*"
+        }
+      ],
+      "primeira_vez": "2026-11-30T23:05:35-03:00",
       "projeto_modrinth": "structure-layout-optimizer"
     },
     {
