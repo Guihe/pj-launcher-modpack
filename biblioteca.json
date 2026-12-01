@@ -1,6 +1,6 @@
 {
   "descricao": "Cadastro permanente de todos os mods que ja passaram pelo servidor PJ.",
-  "total": 179,
+  "total": 187,
   "mods": [
     {
       "nome": "accelerated-decay-neoforge-26.1.2.4.jar",
@@ -779,6 +779,31 @@
         "VANILLA"
       ],
       "projeto_modrinth": "badoptimizations"
+    },
+    {
+      "nome": "badpackets-neo-0.12.2.jar",
+      "ids": [
+        "badpackets"
+      ],
+      "versao": "0.12.2",
+      "nome_exibicao": "Bad Packets",
+      "sha256": "4aad26f63d390c5a27948348aa7b539a77380985ff78953b8e473703563830a4",
+      "tamanho": 54584,
+      "classificacao": "ambos",
+      "motivo_classificacao": "Modrinth: cliente optional, servidor optional",
+      "url": "https://cdn.modrinth.com/data/ftdbN0KK/versions/8PgyQyuN/badpackets-neo-0.12.2.jar",
+      "origem_url": "modrinth",
+      "deps": [
+        {
+          "de": "badpackets",
+          "modId": "minecraft",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1,)"
+        }
+      ],
+      "primeira_vez": "2026-12-01T17:40:23-03:00",
+      "projeto_modrinth": "badpackets"
     },
     {
       "nome": "baguettelib-26.1.2-NeoForge-2.0.7.jar",
@@ -5950,6 +5975,31 @@
       "projeto_modrinth": "ixeris"
     },
     {
+      "nome": "Jade-mc26.1-NeoForge-26.1.12.jar",
+      "ids": [
+        "jade"
+      ],
+      "versao": "26.1.12+neoforge",
+      "nome_exibicao": "Jade",
+      "sha256": "3cd0629abfbacfb90a32d10f8c613549cf2580926a0e267dc9ad6fadd301b502",
+      "tamanho": 1028720,
+      "classificacao": "ambos",
+      "motivo_classificacao": "Modrinth: cliente optional, servidor optional",
+      "url": "https://cdn.modrinth.com/data/nvQzSEkH/versions/Pr1h4azo/Jade-mc26.1-NeoForge-26.1.12.jar",
+      "origem_url": "modrinth",
+      "deps": [
+        {
+          "de": "jade",
+          "modId": "neoforge",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1-beta, )"
+        }
+      ],
+      "primeira_vez": "2026-12-01T17:40:23-03:00",
+      "projeto_modrinth": "jade"
+    },
+    {
       "nome": "jakes-build-tools-v5.0.5.jar",
       "ids": [
         "mr_jakes_buildtools"
@@ -6047,6 +6097,111 @@
         "Principal"
       ],
       "projeto_modrinth": "katters-structures"
+    },
+    {
+      "nome": "KotlinLangForge-2.20.1-k2.4.21-3.1+neoforge.jar",
+      "ids": [
+        "klf"
+      ],
+      "versao": "2.20.1-k2.4.21-3.1+neoforge",
+      "nome_exibicao": "KotlinLangForge",
+      "sha256": "c2508af8f730274d3bcaa29738da47f8a05a6e4378be57cc71ac37518fac408a",
+      "tamanho": 8244223,
+      "classificacao": "ambos",
+      "motivo_classificacao": "Modrinth: cliente optional, servidor optional",
+      "url": "https://cdn.modrinth.com/data/1vrSzlao/versions/JKJgsTXD/KotlinLangForge-2.20.1-k2.4.21-3.1%2Bneoforge.jar",
+      "origem_url": "modrinth",
+      "deps": [
+        {
+          "de": "klf",
+          "modId": "minecraft",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[1.21.9],[1.21.10],[1.21.11],[26.1],[26.1.1],[26.1.2],[26.2],[26.3]"
+        }
+      ],
+      "embutidos": [
+        {
+          "arquivo": "kotlinx-datetime-jvm-0.8.0-0.6.x-compat.jar",
+          "ids": [],
+          "versao": "",
+          "deps": []
+        },
+        {
+          "arquivo": "kotlin-stdlib-2.4.21.jar",
+          "ids": [],
+          "versao": "",
+          "deps": []
+        },
+        {
+          "arquivo": "kotlinx-serialization-json-jvm-1.13.0.jar",
+          "ids": [],
+          "versao": "",
+          "deps": []
+        },
+        {
+          "arquivo": "kotlinx-serialization-cbor-jvm-1.13.0.jar",
+          "ids": [],
+          "versao": "",
+          "deps": []
+        },
+        {
+          "arquivo": "atomicfu-jvm-0.33.0.jar",
+          "ids": [],
+          "versao": "",
+          "deps": []
+        },
+        {
+          "arquivo": "kotlin-reflect-2.4.21.jar",
+          "ids": [],
+          "versao": "",
+          "deps": []
+        },
+        {
+          "arquivo": "kotlin-stdlib-jdk7-2.4.21.jar",
+          "ids": [],
+          "versao": "",
+          "deps": []
+        },
+        {
+          "arquivo": "kotlinx-coroutines-jdk8-1.11.0.jar",
+          "ids": [],
+          "versao": "",
+          "deps": []
+        },
+        {
+          "arquivo": "kotlinx-serialization-core-jvm-1.13.0.jar",
+          "ids": [],
+          "versao": "",
+          "deps": []
+        },
+        {
+          "arquivo": "kotlin-stdlib-jdk8-2.4.21.jar",
+          "ids": [],
+          "versao": "",
+          "deps": []
+        },
+        {
+          "arquivo": "kotlinx-io-bytestring-jvm-0.9.3.jar",
+          "ids": [],
+          "versao": "",
+          "deps": []
+        },
+        {
+          "arquivo": "kotlinx-coroutines-core-jvm-1.11.0.jar",
+          "ids": [],
+          "versao": "",
+          "deps": []
+        },
+        {
+          "arquivo": "kotlinx-io-core-jvm-0.9.3.jar",
+          "ids": [],
+          "versao": "",
+          "deps": []
+        }
+      ],
+      "primeira_vez": "2026-12-01T17:40:23-03:00",
+      "projeto_modrinth": "kotlin-lang-forge"
     },
     {
       "nome": "kreno-neoforge-26.1.2-26.3.2-26.1.2.jar",
@@ -6813,6 +6968,38 @@
       "projeto_modrinth": "mos-moogs-ocean-structures"
     },
     {
+      "nome": "MoogsPaths-neoforge-26.1.2-1.2.0.jar",
+      "ids": [
+        "moogs_paths"
+      ],
+      "versao": "1.2.0",
+      "nome_exibicao": "Moog's Paths",
+      "sha256": "b87858beebd59765db1364251ebb0aebc45b0b430687b3e1fed8708af8a01983",
+      "tamanho": 376279,
+      "classificacao": "servidor",
+      "motivo_classificacao": "Modrinth: nao suportado no cliente",
+      "url": "https://cdn.modrinth.com/data/HDB8pnki/versions/uYNatdF6/MoogsPaths-neoforge-26.1.2-1.2.0.jar",
+      "origem_url": "modrinth",
+      "deps": [
+        {
+          "de": "moogs_paths",
+          "modId": "neoforge",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1, 26.2)"
+        },
+        {
+          "de": "moogs_paths",
+          "modId": "minecraft",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1, 26.2)"
+        }
+      ],
+      "primeira_vez": "2026-12-01T17:40:23-03:00",
+      "projeto_modrinth": "mp-moogs-paths"
+    },
+    {
       "nome": "MoogsSoaringStructures-universal-1.21-2.2.0.jar",
       "ids": [
         "mss"
@@ -6886,6 +7073,31 @@
         "Principal"
       ],
       "projeto_modrinth": "moogs-structure-lib"
+    },
+    {
+      "nome": "MoogsTemplesReimagined-universal-1.21-2.0.4.jar",
+      "ids": [
+        "mtr"
+      ],
+      "versao": "2.0.4",
+      "nome_exibicao": "MoogsTemplesReimagined",
+      "sha256": "a0c2d78808ad101d4e8c12945ce3b1465cad61296751be6bc2f86074c9480335",
+      "tamanho": 1709776,
+      "classificacao": "servidor",
+      "motivo_classificacao": "Modrinth: nao suportado no cliente",
+      "url": "https://cdn.modrinth.com/data/UNanzCXS/versions/RvfqP9Zb/MoogsTemplesReimagined-universal-1.21-2.0.4.jar",
+      "origem_url": "modrinth",
+      "deps": [
+        {
+          "de": "mtr",
+          "modId": "moogs_structures",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[3.1.2,)"
+        }
+      ],
+      "primeira_vez": "2026-12-01T17:40:23-03:00",
+      "projeto_modrinth": "mtr-moogs-temples-reimagined"
     },
     {
       "nome": "more_lights-1.4-neoforge-26.2.jar",
@@ -9729,6 +9941,59 @@
       "projeto_modrinth": "universal-enchants"
     },
     {
+      "nome": "villager-inventory-hwyla-plugin-2.0.3.jar",
+      "ids": [
+        "villager_inventory_hwyla_plugin"
+      ],
+      "versao": "2.0.3",
+      "nome_exibicao": "Villager Inventory Plugin for Hwyla forks",
+      "sha256": "e7c1aebce46e852f731e58c6abdb83f10ef4d0cdfb595f1b9cbd61d573438f32",
+      "tamanho": 32786,
+      "classificacao": "ambos",
+      "motivo_classificacao": "Modrinth: cliente required, servidor required",
+      "url": "https://cdn.modrinth.com/data/ESa9RivE/versions/Gd7wQWhA/villager-inventory-hwyla-plugin-2.0.3.jar",
+      "origem_url": "modrinth",
+      "deps": [
+        {
+          "de": "villager_inventory_hwyla_plugin",
+          "modId": "minecraft",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1,)"
+        },
+        {
+          "de": "villager_inventory_hwyla_plugin",
+          "modId": "klf",
+          "tipo": "optional",
+          "lado": "BOTH",
+          "versao": ""
+        },
+        {
+          "de": "villager_inventory_hwyla_plugin",
+          "modId": "kotlinforforge",
+          "tipo": "optional",
+          "lado": "BOTH",
+          "versao": "[6.1,)"
+        },
+        {
+          "de": "villager_inventory_hwyla_plugin",
+          "modId": "jade",
+          "tipo": "optional",
+          "lado": "BOTH",
+          "versao": "[26.0.4+neoforge,)"
+        },
+        {
+          "de": "villager_inventory_hwyla_plugin",
+          "modId": "wthit",
+          "tipo": "optional",
+          "lado": "BOTH",
+          "versao": "[19.0.0,)"
+        }
+      ],
+      "primeira_vez": "2026-12-01T17:40:23-03:00",
+      "projeto_modrinth": "villager-inventory-hwyla-plugin"
+    },
+    {
       "nome": "villagertradingplus-neoforge-mc26.1.2-1.1.0.jar",
       "ids": [
         "villagertradingplus"
@@ -9763,6 +10028,31 @@
         "Principal"
       ],
       "projeto_modrinth": "villagerstradingplus"
+    },
+    {
+      "nome": "Visible Traders-2.4.0-universal.jar",
+      "ids": [
+        "visibletraders"
+      ],
+      "versao": "2.4.0",
+      "nome_exibicao": "Visible Traders",
+      "sha256": "f276224a82aaa4310febbe6dfe31747585073c2bef9eb3796e2874a25bdc9c6b",
+      "tamanho": 57426,
+      "classificacao": "ambos",
+      "motivo_classificacao": "Modrinth: cliente required, servidor required",
+      "url": "https://cdn.modrinth.com/data/AhllI99f/versions/FJtHZc7C/Visible%20Traders-2.4.0-universal.jar",
+      "origem_url": "modrinth",
+      "deps": [
+        {
+          "de": "visibletraders",
+          "modId": "minecraft",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1,)"
+        }
+      ],
+      "primeira_vez": "2026-12-01T17:40:23-03:00",
+      "projeto_modrinth": "visible-traders"
     },
     {
       "nome": "waystones-neoforge-26.1.2-26.1.2.17.jar",
@@ -9926,6 +10216,46 @@
         "Principal"
       ],
       "projeto_modrinth": "wizards"
+    },
+    {
+      "nome": "wthit-26.1-neo-19.0.1.jar",
+      "ids": [
+        "waila",
+        "wthit"
+      ],
+      "versao": "19.0.1",
+      "nome_exibicao": "wthit",
+      "sha256": "a6bb933692af6d672ebf532c5b3af6b98364e3bd8e7dc188b280f6d2b9b3a095",
+      "tamanho": 896960,
+      "classificacao": "ambos",
+      "motivo_classificacao": "Modrinth: cliente optional, servidor optional",
+      "url": "https://cdn.modrinth.com/data/6AQIaxuO/versions/86roxNra/wthit-26.1-neo-19.0.1.jar",
+      "origem_url": "modrinth",
+      "deps": [
+        {
+          "de": "wthit",
+          "modId": "neoforge",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[21.11.0-beta,)"
+        },
+        {
+          "de": "wthit",
+          "modId": "minecraft",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[1.21.11,)"
+        },
+        {
+          "de": "wthit",
+          "modId": "badpackets",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[0.11.1,)"
+        }
+      ],
+      "primeira_vez": "2026-12-01T17:40:23-03:00",
+      "projeto_modrinth": "wthit"
     },
     {
       "nome": "yet_another_config_lib_v3-3.9.7+26.1-neoforge.jar",
