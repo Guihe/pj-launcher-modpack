@@ -1,6 +1,6 @@
 {
   "descricao": "Cadastro permanente de todos os mods que ja passaram pelo servidor PJ.",
-  "total": 145,
+  "total": 147,
   "mods": [
     {
       "nome": "accelerated-decay-neoforge-26.1.2.4.jar",
@@ -2172,6 +2172,31 @@
       "projeto_modrinth": "c2me-neoforge"
     },
     {
+      "nome": "cerulean-neoforge-1.0.1-26.1.jar",
+      "ids": [
+        "cerulean"
+      ],
+      "versao": "1.0.1",
+      "nome_exibicao": "Cerulean",
+      "sha256": "2f77af8d47527c9769c9a07530d76dc7d7f84f792621093843544df1eff664b0",
+      "tamanho": 343717,
+      "classificacao": "servidor",
+      "motivo_classificacao": "Modrinth: nao suportado no cliente",
+      "url": "https://cdn.modrinth.com/data/Zz1rwLuI/versions/Ge7Fb7oP/cerulean-neoforge-1.0.1-26.1.jar",
+      "origem_url": "modrinth",
+      "deps": [
+        {
+          "de": "cerulean",
+          "modId": "minecraft",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1,26.1.2]"
+        }
+      ],
+      "primeira_vez": "2026-11-30T23:40:21-03:00",
+      "projeto_modrinth": "cerulean-fork"
+    },
+    {
       "nome": "Chipped-5.0.0.jar",
       "ids": [
         "chipped"
@@ -3865,6 +3890,63 @@
         "VANILLA"
       ],
       "projeto_modrinth": "ixeris"
+    },
+    {
+      "nome": "jasione-1.0.9+26.1.2-neoforge.jar",
+      "ids": [
+        "jasione"
+      ],
+      "versao": "1.0.9+26.1.2-neoforge",
+      "nome_exibicao": "Jasione",
+      "sha256": "d29c3ca0d7a9c753fa57259b2f61199657185e4509edb889fef402955ed5d65e",
+      "tamanho": 743262,
+      "classificacao": "ambos",
+      "motivo_classificacao": "Modrinth: cliente optional, servidor optional",
+      "url": "https://cdn.modrinth.com/data/qlDkBPij/versions/qUkhI2Ba/jasione-1.0.9%2B26.1.2-neoforge.jar",
+      "origem_url": "modrinth",
+      "deps": [
+        {
+          "de": "jasione",
+          "modId": "neoforge",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": ""
+        },
+        {
+          "de": "jasione",
+          "modId": "minecraft",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1,]"
+        }
+      ],
+      "embutidos": [
+        {
+          "arquivo": "jasione-1.0.9+26.1.2-neoforge-mod.jar",
+          "ids": [
+            "jasione"
+          ],
+          "versao": "1.0.9+26.1.2-neoforge",
+          "deps": [
+            {
+              "de": "jasione",
+              "modId": "neoforge",
+              "tipo": "required",
+              "lado": "BOTH",
+              "versao": ""
+            },
+            {
+              "de": "jasione",
+              "modId": "minecraft",
+              "tipo": "required",
+              "lado": "BOTH",
+              "versao": "[26.1,]"
+            }
+          ]
+        }
+      ],
+      "primeira_vez": "2026-11-30T23:40:21-03:00",
+      "projeto_modrinth": "jasione"
     },
     {
       "nome": "katters-structures-2.4.jar",
