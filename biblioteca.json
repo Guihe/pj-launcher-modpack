@@ -1,6 +1,6 @@
 {
   "descricao": "Cadastro permanente de todos os mods que ja passaram pelo servidor PJ.",
-  "total": 194,
+  "total": 195,
   "mods": [
     {
       "nome": "accelerated-decay-neoforge-26.1.2.4.jar",
@@ -1050,7 +1050,8 @@
       "primeira_vez": "2026-11-29T20:15:00-03:00",
       "modpacks": [
         "INICIAL",
-        "Principal"
+        "Principal",
+        "VANILLA"
       ],
       "projeto_modrinth": "better-combat"
     },
@@ -5868,6 +5869,9 @@
         }
       ],
       "primeira_vez": "2026-12-01T18:21:44-03:00",
+      "modpacks": [
+        "VANILLA"
+      ],
       "projeto_modrinth": "guideme"
     },
     {
@@ -6727,6 +6731,100 @@
         "VANILLA"
       ],
       "projeto_modrinth": "little-joys"
+    },
+    {
+      "nome": "logisticsnetworks-26.1.2-1.14.0.jar",
+      "ids": [
+        "logisticsnetworks"
+      ],
+      "versao": "1.14.0",
+      "nome_exibicao": "LogisticsNetworks",
+      "sha256": "4b0b3855aed6c555250d2bc15f27460af45fa1b94b36a4a5b4736d4b77f393bd",
+      "tamanho": 2447927,
+      "classificacao": "ambos",
+      "motivo_classificacao": "adiciona texturas/modelos/idiomas (blocos, itens ou entidades)",
+      "url": "https://edge.forgecdn.net/files/9613/294/logisticsnetworks-26.1.2-1.14.0.jar",
+      "origem_url": "curseforge",
+      "deps": [
+        {
+          "de": "logisticsnetworks",
+          "modId": "neoforge",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1.2.126,26.2)"
+        },
+        {
+          "de": "logisticsnetworks",
+          "modId": "minecraft",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1.2,26.2)"
+        },
+        {
+          "de": "logisticsnetworks",
+          "modId": "jei",
+          "tipo": "optional",
+          "lado": "CLIENT",
+          "versao": "[29.5.0,)"
+        },
+        {
+          "de": "logisticsnetworks",
+          "modId": "ftbteams",
+          "tipo": "optional",
+          "lado": "BOTH",
+          "versao": "[26.1.0,)"
+        },
+        {
+          "de": "logisticsnetworks",
+          "modId": "jade",
+          "tipo": "optional",
+          "lado": "CLIENT",
+          "versao": "[21.1.0,)"
+        },
+        {
+          "de": "logisticsnetworks",
+          "modId": "guideme",
+          "tipo": "optional",
+          "lado": "CLIENT",
+          "versao": "[26.1.0,)"
+        },
+        {
+          "de": "logisticsnetworks",
+          "modId": "ae2",
+          "tipo": "optional",
+          "lado": "BOTH",
+          "versao": "[26.1.10-beta,)"
+        },
+        {
+          "de": "logisticsnetworks",
+          "modId": "refinedstorage",
+          "tipo": "optional",
+          "lado": "BOTH",
+          "versao": "[3.2.1,)"
+        },
+        {
+          "de": "logisticsnetworks",
+          "modId": "buildinggadgets2",
+          "tipo": "optional",
+          "lado": "BOTH",
+          "versao": "[1.4.6,)"
+        },
+        {
+          "de": "logisticsnetworks",
+          "modId": "computercraft",
+          "tipo": "optional",
+          "lado": "BOTH",
+          "versao": "[1.120.0,)"
+        },
+        {
+          "de": "logisticsnetworks",
+          "modId": "curios",
+          "tipo": "optional",
+          "lado": "BOTH",
+          "versao": "[15.0.0,)"
+        }
+      ],
+      "primeira_vez": "2026-12-01T18:53:45-03:00"
     },
     {
       "nome": "lootr-neoforge-26.1.2-1.23.38.123.jar",
