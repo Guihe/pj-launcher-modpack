@@ -221,7 +221,8 @@
       "primeira_vez": "2026-11-29T20:14:59-03:00",
       "modpacks": [
         "INICIAL",
-        "Principal"
+        "Principal",
+        "VANILLA"
       ],
       "projeto_modrinth": "alternate-current"
     },
@@ -1663,6 +1664,9 @@
         }
       ],
       "primeira_vez": "2026-11-30T23:05:35-03:00",
+      "modpacks": [
+        "VANILLA"
+      ],
       "projeto_modrinth": "clumps"
     },
     {
@@ -3807,7 +3811,8 @@
       "primeira_vez": "2026-11-29T20:15:01-03:00",
       "modpacks": [
         "INICIAL",
-        "Principal"
+        "Principal",
+        "VANILLA"
       ],
       "projeto_modrinth": "packet-fixer"
     },
@@ -4443,7 +4448,8 @@
       "bloqueado": true,
       "modpacks": [
         "INICIAL",
-        "Principal"
+        "Principal",
+        "VANILLA"
       ],
       "projeto_modrinth": "resourceful-config"
     },
@@ -4787,7 +4793,8 @@
       ],
       "primeira_vez": "2026-11-29T20:14:59-03:00",
       "modpacks": [
-        "Principal"
+        "Principal",
+        "VANILLA"
       ],
       "projeto_modrinth": "scalablelux"
     },
@@ -5443,6 +5450,9 @@
         }
       ],
       "primeira_vez": "2026-11-30T23:05:35-03:00",
+      "modpacks": [
+        "VANILLA"
+      ],
       "projeto_modrinth": "structure-layout-optimizer"
     },
     {
