@@ -5,15 +5,6 @@
   "modpack": "VANILLA",
   "mods": [
     {
-      "nome": "ancient_remnants-neoforge-26.1-1.3.1.jar",
-      "tamanho": 12690874,
-      "sha256": "2f169e57597e4c9c701fb59e79f3e7ad38636abc949c9038540506094e7adae2",
-      "url": "https://raw.githubusercontent.com/Guihe/pj-launcher-modpack/main/mods/ancient_remnants-neoforge-26.1-1.3.1.jar",
-      "ids": [
-        "ancient_remnants"
-      ]
-    },
-    {
       "nome": "antiblocksrechiseled-neo-26.1.1.1.jar",
       "tamanho": 588020,
       "sha256": "1e4cd72e89985ac196d80c8c98ff0a11296343c7864cc3cbdd333d282f246804",
@@ -38,15 +29,6 @@
       "url": "https://cdn.modrinth.com/data/g96Z4WVZ/versions/J0NMnnFn/BadOptimizations-3.0.1-26.1-4.jar",
       "ids": [
         "badoptimizations"
-      ]
-    },
-    {
-      "nome": "balm-neoforge-26.1.2-26.1.2.15.jar",
-      "tamanho": 1072715,
-      "sha256": "0dbe6d1714ea60558e8ab978205b8b69b5b3cd0004eb455bcff8831234259d6e",
-      "url": "https://raw.githubusercontent.com/Guihe/pj-launcher-modpack/main/mods/balm-neoforge-26.1.2-26.1.2.15.jar",
-      "ids": [
-        "balm"
       ]
     },
     {
@@ -86,33 +68,6 @@
       ]
     },
     {
-      "nome": "connectedglass-1.1.14-neoforge-mc26.1.jar",
-      "tamanho": 829553,
-      "sha256": "aabeee7f40a7118f25a343480534c2614665d1cdc09890054e6d1eb785965b1c",
-      "url": "https://cdn.modrinth.com/data/DghO0R02/versions/TVXgEaL7/connectedglass-1.1.14-neoforge-mc26.1.jar",
-      "ids": [
-        "connectedglass"
-      ]
-    },
-    {
-      "nome": "connector-3.0.0-beta.7+26.1.2-full.jar",
-      "tamanho": 1068805,
-      "sha256": "a10314039d51fe6e6980d57dee957a959b3a6e81b4ed66bcd416cadbb09f254d",
-      "url": "https://cdn.modrinth.com/data/u58R1TMW/versions/Fdq3p4uT/connector-3.0.0-beta.7%2B26.1.2-full.jar",
-      "ids": [
-        "connector"
-      ]
-    },
-    {
-      "nome": "ConnectorExtras-2.0.4+26.1.2.jar",
-      "tamanho": 139577,
-      "sha256": "e5fd360e3b125e3acaa372a735bd321150b7bb302bc678471a8e587861fba3af",
-      "url": "https://cdn.modrinth.com/data/FYpiwiBR/versions/iHaZEnHy/ConnectorExtras-2.0.4%2B26.1.2.jar",
-      "ids": [
-        "connectorextras"
-      ]
-    },
-    {
       "nome": "corpse-neoforge-1.1.22+26.1.2.jar",
       "tamanho": 257903,
       "sha256": "83615733e05c229fb23d41bc0e79f6ff273ad0b4846b30f0f1f0470c1cf30fbd",
@@ -146,24 +101,6 @@
       "url": "https://cdn.modrinth.com/data/LQ3K71Q1/versions/V6JHyPSD/dynamic-fps-3.11.7%2Bminecraft-26.1.0-neoforge.jar",
       "ids": [
         "dynamic_fps"
-      ]
-    },
-    {
-      "nome": "emotecraft-for-MC26.1.2-3.3.0-b.build.177.jar",
-      "tamanho": 931206,
-      "sha256": "35671269ab94457c3cd2a89dc4c3ae8650ef4b8d40459dbc9f1528de82ac1776",
-      "url": "https://cdn.modrinth.com/data/pZ2wrerK/versions/7xQ43ksm/emotecraft-for-MC26.1.2-3.3.0-b.build.177.jar",
-      "ids": [
-        "emotecraft"
-      ]
-    },
-    {
-      "nome": "enchanted_fishing_line-1.1.1-neoforge-26.1-26.1.1-26.1.2.jar",
-      "tamanho": 74770,
-      "sha256": "b5838d3a69c23f1c09710f668c9f40a292c5e5722383a71e3daff32153e68cdd",
-      "url": "https://cdn.modrinth.com/data/FtXZNeim/versions/BpKRzDdh/enchanted_fishing_line-1.1.1-neoforge-26.1-26.1.1-26.1.2.jar",
-      "ids": [
-        "enchanted_fishing_line"
       ]
     },
     {
@@ -212,33 +149,6 @@
       ]
     },
     {
-      "nome": "fishing-frontier-3.0.1.jar",
-      "tamanho": 969408,
-      "sha256": "1a0ceee414bf0d6657454938cba83a56d75ecf6096b9fc31bb70cefbc78e54f0",
-      "url": "https://cdn.modrinth.com/data/Jx0c12oz/versions/Qtpg0o8Z/fishing-frontier-3.0.1.jar",
-      "ids": [
-        "mr_fishing_frontier"
-      ]
-    },
-    {
-      "nome": "forgified-fabric-api-0.155.3+26.1.2+3.5.10.jar",
-      "tamanho": 2980640,
-      "sha256": "cfa12aefd358ccc30595a5fe95542da6307a08e53e072383d2521cfd6b758a33",
-      "url": "https://cdn.modrinth.com/data/Aqlf1Shp/versions/bqnuKGQ4/forgified-fabric-api-0.155.3%2B26.1.2%2B3.5.10.jar",
-      "ids": [
-        "fabric_api"
-      ]
-    },
-    {
-      "nome": "fragmentum-neoforge-26.1-4.1.0.jar",
-      "tamanho": 1376047,
-      "sha256": "2160866310e4fb0e850b61d5c75de4563b40d365dc40f0598f43acb37443a073",
-      "url": "https://raw.githubusercontent.com/Guihe/pj-launcher-modpack/main/mods/fragmentum-neoforge-26.1-4.1.0.jar",
-      "ids": [
-        "fragmentum"
-      ]
-    },
-    {
       "nome": "fusion-1.3.16-neoforge-mc26.1.jar",
       "tamanho": 935257,
       "sha256": "39894deae0c8fae5ff3b28cf87e1578335017da8b6892b50198e5580e1ad33c7",
@@ -275,15 +185,6 @@
       ]
     },
     {
-      "nome": "immersive_gateways-neoforge-0.0.8.jar",
-      "tamanho": 516398,
-      "sha256": "189cc5faced7b2e600e6407c38166543f5a1007687a5d05fc9b3c2c246b05367",
-      "url": "https://cdn.modrinth.com/data/3hZmBMYA/versions/bI40UXjJ/immersive_gateways-neoforge-0.0.8.jar",
-      "ids": [
-        "immersive_gateways"
-      ]
-    },
-    {
       "nome": "Ixeris-4.6.11+26.1.2-neoforge.jar",
       "tamanho": 695526,
       "sha256": "34a306cc82a7593b859c68293dd71edc47c38431687a3d0560179bdf8f7f8680",
@@ -311,15 +212,6 @@
       ]
     },
     {
-      "nome": "launchpad-1.10.2+26.1.2-full.jar",
-      "tamanho": 464898,
-      "sha256": "ccf3509a9cbd183bba394323c90c401bd2ca5bb602b51cf07a133428812d23e4",
-      "url": "https://cdn.modrinth.com/data/voWgQoWV/versions/isqNNLhL/launchpad-1.10.2%2B26.1.2-full.jar",
-      "ids": [
-        "launchpad"
-      ]
-    },
-    {
       "nome": "lithium-neoforge-0.24.7+mc26.1.2.jar",
       "tamanho": 904051,
       "sha256": "814b1afb97522066b83d82d76ea8150e3de03a7e346593d3e4380368972f4337",
@@ -329,48 +221,12 @@
       ]
     },
     {
-      "nome": "littlejoys-neoforge-26.1.2-26.1.2.5.jar",
-      "tamanho": 1182950,
-      "sha256": "0e0509e737335026716b329eae09283147fb855d7995d822108d0f132a9ded3e",
-      "url": "https://cdn.modrinth.com/data/v0j2ftEp/versions/gyEMtcYr/littlejoys-neoforge-26.1.2-26.1.2.5.jar",
-      "ids": [
-        "littlejoys"
-      ]
-    },
-    {
-      "nome": "lootr-neoforge-26.1.2-1.23.38.123.jar",
-      "tamanho": 1514826,
-      "sha256": "ee1b35b0ddb890936795031859ad99a2cc1b6f88a46769303bca8e0b4b1ac048",
-      "url": "https://raw.githubusercontent.com/Guihe/pj-launcher-modpack/main/mods/lootr-neoforge-26.1.2-1.23.38.123.jar",
-      "ids": [
-        "lootr"
-      ]
-    },
-    {
-      "nome": "LootSentinel-neo-26.1.2_v1.0.0.jar",
-      "tamanho": 65003,
-      "sha256": "e39dbb6cd7a57cc48e3035fc92bbd659ade7badd5a89bcd980ada9410a8ee802",
-      "url": "https://cdn.modrinth.com/data/xMXPQgZY/versions/JdtIoqsZ/LootSentinel-neo-26.1.2_v1.0.0.jar",
-      "ids": [
-        "lootsentinel"
-      ]
-    },
-    {
       "nome": "mastercutter-1.6.2-mc26.1.jar",
       "tamanho": 407239,
       "sha256": "4c40eacd3b6467e99cca6ebd369ab4ed067af5920a4779f43a40e8654420e3b4",
       "url": "https://cdn.modrinth.com/data/DuUMFIfX/versions/BRj3SJWL/mastercutter-1.6.2-mc26.1.jar",
       "ids": [
         "mr_mastercutter"
-      ]
-    },
-    {
-      "nome": "mine-treasure-1.6.3.jar",
-      "tamanho": 10994380,
-      "sha256": "bb2ff11b0c528c87234f5c2c83dfe0589fe7edf95654d3f4aba99bf2c12d196e",
-      "url": "https://cdn.modrinth.com/data/5y2R1ofr/versions/FoXF7dXg/mine-treasure-1.6.3.jar",
-      "ids": [
-        "mr_mine_treasure"
       ]
     },
     {
@@ -437,30 +293,12 @@
       ]
     },
     {
-      "nome": "PlayerAnimationLibMerged-1.2.10+mc.26.1.jar",
-      "tamanho": 402113,
-      "sha256": "11c2717aa4780ad7e637dacb50213d8727ce11b715c6e6019a3c9b4e2d74961b",
-      "url": "https://cdn.modrinth.com/data/ha1mEyJS/versions/edC6tpuF/PlayerAnimationLibMerged-1.2.10%2Bmc.26.1.jar",
-      "ids": [
-        "player_animation_library"
-      ]
-    },
-    {
       "nome": "polymorph_plus-neoforge-1.5.1+26.1.2.jar",
       "tamanho": 320817,
       "sha256": "5f03f6dcb331be26472d9a0bf4e8917f03c79613225d7336f0252bfe42663d9b",
       "url": "https://cdn.modrinth.com/data/3uT4J18I/versions/6FFBbkwf/polymorph_plus-neoforge-1.5.1%2B26.1.2.jar",
       "ids": [
         "polymorph_plus"
-      ]
-    },
-    {
-      "nome": "puzzleslib-v26.1.16-mc26.1.x+neoforge.jar",
-      "tamanho": 1077103,
-      "sha256": "129df40bd8f4dd95eb22e401ba8f1b7c8057ebe680038db64b887995b3b6270f",
-      "url": "https://raw.githubusercontent.com/Guihe/pj-launcher-modpack/main/mods/puzzleslib-v26.1.16-mc26.1.x%2Bneoforge.jar",
-      "ids": [
-        "puzzleslib"
       ]
     },
     {
@@ -482,39 +320,12 @@
       ]
     },
     {
-      "nome": "ResourcefulLib-neoforge-4.0.2.jar",
-      "tamanho": 447199,
-      "sha256": "54d3419ff1d05265d8a9cbc48f547e63f854e917c60fab8f91f59012b0b19d7f",
-      "url": "https://cdn.modrinth.com/data/G1hIVOrD/versions/2wWp7MFY/ResourcefulLib-neoforge-4.0.2.jar",
-      "ids": [
-        "resourcefullib"
-      ]
-    },
-    {
-      "nome": "rtsbuilding-neoforge-26.1.2-0.0.1.jar",
-      "tamanho": 3384951,
-      "sha256": "b2bf5015298eb4798847a67876a46de342f0f910b3c103c2f088d4cf406376d5",
-      "url": "https://cdn.modrinth.com/data/5PkY7RJI/versions/Ao1znvNN/rtsbuilding-neoforge-26.1.2-0.0.1.jar",
-      "ids": [
-        "rtsbuilding"
-      ]
-    },
-    {
       "nome": "ScalableLux-0.2.0+neoforge.cd0897f-all.jar",
       "tamanho": 184270,
       "sha256": "c0ab35ba7e01cfe877d87ff616bf8bc3b2158ca4b8e7100d70bffaf1e8d81fa1",
       "url": "https://cdn.modrinth.com/data/Ps1zyz6x/versions/yUKGUtvc/ScalableLux-0.2.0%2Bneoforge.cd0897f-all.jar",
       "ids": [
         "scalablelux"
-      ]
-    },
-    {
-      "nome": "shogi-neoforge-26.1.2-26.1.2.12.jar",
-      "tamanho": 424108,
-      "sha256": "7a211e2899f6bbaded2c03a468f651fece0bec22c1738b907999a8fefb75e2d8",
-      "url": "https://raw.githubusercontent.com/Guihe/pj-launcher-modpack/main/mods/shogi-neoforge-26.1.2-26.1.2.12.jar",
-      "ids": [
-        "shogi"
       ]
     },
     {
@@ -581,39 +392,12 @@
       ]
     },
     {
-      "nome": "takesapillage-neoforge-1.0.13+mc26.1.2.jar",
-      "tamanho": 2786264,
-      "sha256": "644e85c469532a8ffcd493f4970bc654fc326e1d009263abd63f99ea4226aa0c",
-      "url": "https://cdn.modrinth.com/data/QOJOg1gE/versions/iqacLui4/takesapillage-neoforge-1.0.13%2Bmc26.1.2.jar",
-      "ids": [
-        "takesapillage"
-      ]
-    },
-    {
       "nome": "too-many-trials-1.0.0.jar",
       "tamanho": 632871,
       "sha256": "be71ad114963694fc7f167950e45738d7ae8f2f90570b4c66f6e90b8525525af",
       "url": "https://cdn.modrinth.com/data/zDZHzg5L/versions/ycy0Ps9s/too-many-trials-1.0.0.jar",
       "ids": [
         "mr_too_manytrials"
-      ]
-    },
-    {
-      "nome": "universalenchants-v26.1.3-mc26.1.x+neoforge.jar",
-      "tamanho": 199921,
-      "sha256": "f2b0856753cbbf5b6b8be3b2c1aac364831eb3b8a8e7eedb0a912770ae815477",
-      "url": "https://cdn.modrinth.com/data/DT56YDir/versions/f8fLiVLf/universalenchants-v26.1.3-mc26.1.x%2Bneoforge.jar",
-      "ids": [
-        "universalenchants"
-      ]
-    },
-    {
-      "nome": "waystones-neoforge-26.1.2-26.1.2.18.jar",
-      "tamanho": 1217671,
-      "sha256": "f5d74f09c4d085116414f22f080bad041b450c3bfa86c69e773ed35216430e9a",
-      "url": "https://cdn.modrinth.com/data/LOpKHB2A/versions/TfAH91Gv/waystones-neoforge-26.1.2-26.1.2.18.jar",
-      "ids": [
-        "waystones"
       ]
     }
   ]
