@@ -419,6 +419,15 @@
       ]
     },
     {
+      "nome": "mystianapiary-neoforge-1.11.jar",
+      "tamanho": 399723,
+      "sha256": "8ca862a09ff0fdbb3c0c41c1c36744ff87a12092ff78b418b379ef9b4e6f6d16",
+      "url": "https://cdn.modrinth.com/data/4YKkzsCe/versions/Ze9x7Dgj/mystianapiary-neoforge-1.11.jar",
+      "ids": [
+        "mystianapiary"
+      ]
+    },
+    {
       "nome": "NotEnoughTrials-1.21.11-v6.0.jar",
       "tamanho": 5068087,
       "sha256": "edd3ae321454694eb9d9a857a6f3e6c729ede53b3b5292b5757d1d9217b21b75",
