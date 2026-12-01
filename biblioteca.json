@@ -1,6 +1,6 @@
 {
   "descricao": "Cadastro permanente de todos os mods que ja passaram pelo servidor PJ.",
-  "total": 187,
+  "total": 192,
   "mods": [
     {
       "nome": "accelerated-decay-neoforge-26.1.2.4.jar",
@@ -803,6 +803,9 @@
         }
       ],
       "primeira_vez": "2026-12-01T17:40:23-03:00",
+      "modpacks": [
+        "VANILLA"
+      ],
       "projeto_modrinth": "badpackets"
     },
     {
@@ -936,7 +939,8 @@
       "primeira_vez": "2026-11-29T20:15:00-03:00",
       "modpacks": [
         "INICIAL",
-        "Principal"
+        "Principal",
+        "VANILLA"
       ],
       "projeto_modrinth": "better-library"
     },
@@ -2921,6 +2925,260 @@
         "VANILLA"
       ],
       "projeto_modrinth": "crazy-chambers"
+    },
+    {
+      "nome": "create-adapted-26.1.2-1.31-public-external-assets.jar",
+      "ids": [
+        "create"
+      ],
+      "versao": "6.0.11-adapted-1.31",
+      "nome_exibicao": "Create: Adapted",
+      "sha256": "b87f00ce968b6b8751f6175fc3c75daad67db114cc11be5413a208803fc2a3c3",
+      "tamanho": 11606209,
+      "classificacao": "ambos",
+      "motivo_classificacao": "adiciona texturas/modelos/idiomas (blocos, itens ou entidades)",
+      "url": "https://edge.forgecdn.net/files/9075/357/create-adapted-26.1.2-1.31-public-external-assets.jar",
+      "origem_url": "curseforge",
+      "deps": [
+        {
+          "de": "create",
+          "modId": "neoforge",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1.2,26.2)"
+        },
+        {
+          "de": "create",
+          "modId": "minecraft",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1.2]"
+        },
+        {
+          "de": "create",
+          "modId": "flywheel",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[1.0.0,2.0)"
+        },
+        {
+          "de": "create",
+          "modId": "ponder",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[1.0.82,)"
+        },
+        {
+          "de": "create",
+          "modId": "roughlyenoughitems",
+          "tipo": "optional",
+          "lado": "CLIENT",
+          "versao": "[26.1.819,)"
+        },
+        {
+          "de": "create",
+          "modId": "sophisticatedstorage",
+          "tipo": "optional",
+          "lado": "BOTH",
+          "versao": "[1.5.115,)"
+        },
+        {
+          "de": "create",
+          "modId": "sophisticatedcore",
+          "tipo": "optional",
+          "lado": "BOTH",
+          "versao": "[1.5.3,)"
+        }
+      ],
+      "embutidos": [
+        {
+          "arquivo": "Registrate-MC1.21-1.3.0+67.jar",
+          "ids": [],
+          "versao": "",
+          "deps": []
+        },
+        {
+          "arquivo": "net.createmod.ponder.ponder-neoforge-1.0.99999+mc26.1.2.jar",
+          "ids": [
+            "ponder"
+          ],
+          "versao": "1.0.99999+mc26.1.2",
+          "deps": [
+            {
+              "de": "ponder",
+              "modId": "neoforge",
+              "tipo": "required",
+              "lado": "BOTH",
+              "versao": "[26.1.2.75,)"
+            },
+            {
+              "de": "ponder",
+              "modId": "minecraft",
+              "tipo": "required",
+              "lado": "BOTH",
+              "versao": "[26.1.2]"
+            },
+            {
+              "de": "ponder",
+              "modId": "catnip",
+              "tipo": "required",
+              "lado": "BOTH",
+              "versao": "[1.0.99999+mc26.1.2]"
+            }
+          ]
+        },
+        {
+          "arquivo": "flywheel-neoforge-26.1-1.0.6.jar",
+          "ids": [
+            "flywheel"
+          ],
+          "versao": "1.0.6",
+          "deps": [
+            {
+              "de": "flywheel",
+              "modId": "minecraft",
+              "tipo": "required",
+              "lado": "CLIENT",
+              "versao": "[26.1.2]"
+            },
+            {
+              "de": "flywheel",
+              "modId": "neoforge",
+              "tipo": "required",
+              "lado": "CLIENT",
+              "versao": "[26.1.2.109,)"
+            }
+          ]
+        },
+        {
+          "arquivo": "catnip-neoforge-1.0.99999+mc26.1.2.jar",
+          "ids": [
+            "catnip"
+          ],
+          "versao": "1.0.99999+mc26.1.2",
+          "deps": [
+            {
+              "de": "catnip",
+              "modId": "neoforge",
+              "tipo": "required",
+              "lado": "BOTH",
+              "versao": "[26.1.2.75,)"
+            },
+            {
+              "de": "catnip",
+              "modId": "minecraft",
+              "tipo": "required",
+              "lado": "BOTH",
+              "versao": "[26.1.2]"
+            }
+          ]
+        }
+      ],
+      "primeira_vez": "2026-12-01T18:15:40-03:00"
+    },
+    {
+      "nome": "create_connected-1.3.3-adapted-26.1.2-0.7.jar",
+      "ids": [
+        "create_connected"
+      ],
+      "versao": "1.3.3-adapted-26.1.2-0.7",
+      "nome_exibicao": "Create: Connected (Adapted)",
+      "sha256": "73ddb30f76f6bb6fcb5088e160c2099dd6c4191732458523612e3c52e1036701",
+      "tamanho": 6682612,
+      "classificacao": "ambos",
+      "motivo_classificacao": "adiciona texturas/modelos/idiomas (blocos, itens ou entidades)",
+      "url": "https://edge.forgecdn.net/files/9041/943/create_connected-1.3.3-adapted-26.1.2-0.7.jar",
+      "origem_url": "curseforge",
+      "deps": [
+        {
+          "de": "create_connected",
+          "modId": "neoforge",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1.2.109,)"
+        },
+        {
+          "de": "create_connected",
+          "modId": "minecraft",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1.2]"
+        },
+        {
+          "de": "create_connected",
+          "modId": "create",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[6.0.11-adapted-1.27,)"
+        }
+      ],
+      "primeira_vez": "2026-12-01T18:15:40-03:00"
+    },
+    {
+      "nome": "createaddition-26.1.2-1.7.0-adapted-0.17.jar",
+      "ids": [
+        "createaddition"
+      ],
+      "versao": "26.1.2-1.7.0-adapted-0.17",
+      "nome_exibicao": "Create Crafts & Additions: Adapted",
+      "sha256": "f8d080a3f24c7a206ca2c1f77ce56844326156fe60c4b5b5cff1ad6fd81afd8f",
+      "tamanho": 1919027,
+      "classificacao": "ambos",
+      "motivo_classificacao": "adiciona texturas/modelos/idiomas (blocos, itens ou entidades)",
+      "url": "https://edge.forgecdn.net/files/9039/277/createaddition-26.1.2-1.7.0-adapted-0.17.jar",
+      "origem_url": "curseforge",
+      "deps": [
+        {
+          "de": "createaddition",
+          "modId": "neoforge",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1.2.109,)"
+        },
+        {
+          "de": "createaddition",
+          "modId": "create",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[6.0.11-adapted-1.27,)"
+        },
+        {
+          "de": "createaddition",
+          "modId": "jei",
+          "tipo": "optional",
+          "lado": "BOTH",
+          "versao": "[15.0.0.0,)"
+        },
+        {
+          "de": "createaddition",
+          "modId": "jade",
+          "tipo": "optional",
+          "lado": "BOTH",
+          "versao": "[26.1.0,)"
+        },
+        {
+          "de": "createaddition",
+          "modId": "computercraft",
+          "tipo": "optional",
+          "lado": "BOTH",
+          "versao": "[0,)"
+        },
+        {
+          "de": "createaddition",
+          "modId": "simulated",
+          "tipo": "optional",
+          "lado": "BOTH",
+          "versao": ""
+        },
+        {
+          "de": "createaddition",
+          "modId": "minecraft",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1.2]"
+        }
+      ],
+      "primeira_vez": "2026-12-01T18:15:40-03:00"
     },
     {
       "nome": "CreativeCore_NEOFORGE_v2.14.16_mc26.1.2.jar",
@@ -5997,6 +6255,9 @@
         }
       ],
       "primeira_vez": "2026-12-01T17:40:23-03:00",
+      "modpacks": [
+        "VANILLA"
+      ],
       "projeto_modrinth": "jade"
     },
     {
@@ -6201,6 +6462,9 @@
         }
       ],
       "primeira_vez": "2026-12-01T17:40:23-03:00",
+      "modpacks": [
+        "VANILLA"
+      ],
       "projeto_modrinth": "kotlin-lang-forge"
     },
     {
@@ -6657,7 +6921,8 @@
       "primeira_vez": "2026-11-29T20:15:01-03:00",
       "modpacks": [
         "INICIAL",
-        "Principal"
+        "Principal",
+        "VANILLA"
       ],
       "projeto_modrinth": "medieval-buildings-nether-edition"
     },
@@ -6876,7 +7141,8 @@
       "primeira_vez": "2026-11-29T20:14:59-03:00",
       "modpacks": [
         "INICIAL",
-        "Principal"
+        "Principal",
+        "VANILLA"
       ],
       "projeto_modrinth": "mes-moogs-end-structures"
     },
@@ -6905,7 +7171,8 @@
       "primeira_vez": "2026-11-29T20:14:59-03:00",
       "modpacks": [
         "INICIAL",
-        "Principal"
+        "Principal",
+        "VANILLA"
       ],
       "projeto_modrinth": "mmr-moogs-mineshafts-reimagined"
     },
@@ -6934,7 +7201,8 @@
       "primeira_vez": "2026-11-29T20:14:59-03:00",
       "modpacks": [
         "INICIAL",
-        "Principal"
+        "Principal",
+        "VANILLA"
       ],
       "projeto_modrinth": "mns-moogs-nether-structures"
     },
@@ -6963,7 +7231,8 @@
       "primeira_vez": "2026-11-29T20:14:59-03:00",
       "modpacks": [
         "INICIAL",
-        "Principal"
+        "Principal",
+        "VANILLA"
       ],
       "projeto_modrinth": "mos-moogs-ocean-structures"
     },
@@ -6997,6 +7266,9 @@
         }
       ],
       "primeira_vez": "2026-12-01T17:40:23-03:00",
+      "modpacks": [
+        "VANILLA"
+      ],
       "projeto_modrinth": "mp-moogs-paths"
     },
     {
@@ -7070,7 +7342,8 @@
       "primeira_vez": "2026-11-29T20:14:59-03:00",
       "modpacks": [
         "INICIAL",
-        "Principal"
+        "Principal",
+        "VANILLA"
       ],
       "projeto_modrinth": "moogs-structure-lib"
     },
@@ -7097,6 +7370,9 @@
         }
       ],
       "primeira_vez": "2026-12-01T17:40:23-03:00",
+      "modpacks": [
+        "VANILLA"
+      ],
       "projeto_modrinth": "mtr-moogs-temples-reimagined"
     },
     {
@@ -7655,6 +7931,37 @@
       ]
     },
     {
+      "nome": "PlacablePlants-Expanded-NeoForge-26.1.x-v1.2.0.jar",
+      "ids": [
+        "placeable"
+      ],
+      "versao": "1.2.0",
+      "nome_exibicao": "Placeable Plants: Expanded",
+      "sha256": "4afda4535bc22b5b3830c3eea799cc4311083769d4f2f9351f90864fde350f32",
+      "tamanho": 117721,
+      "classificacao": "ambos",
+      "motivo_classificacao": "adiciona texturas/modelos/idiomas (blocos, itens ou entidades)",
+      "url": "https://github.com/Guihe/pj-launcher-modpack/releases/download/biblioteca/PlacablePlants-Expanded-NeoForge-26.1.x-v1.2.0.jar",
+      "origem_url": "github-release",
+      "deps": [
+        {
+          "de": "placeable",
+          "modId": "neoforge",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1.0,)"
+        },
+        {
+          "de": "placeable",
+          "modId": "minecraft",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1,26.2)"
+        }
+      ],
+      "primeira_vez": "2026-12-01T18:15:40-03:00"
+    },
+    {
       "nome": "Placebo-26.1.2-10.0.2.jar",
       "ids": [
         "placebo"
@@ -7979,6 +8286,83 @@
         "INICIAL",
         "Principal"
       ]
+    },
+    {
+      "nome": "productivebees-26.1.2-15.6.0.jar",
+      "ids": [
+        "productivebees"
+      ],
+      "versao": "26.1.2-15.6.0",
+      "nome_exibicao": "Productive Bees",
+      "sha256": "0e44d4250f964550bae17f49971cdbb3ada01f7b92e68e34ffad8dd06d76b20f",
+      "tamanho": 5911138,
+      "classificacao": "ambos",
+      "motivo_classificacao": "adiciona texturas/modelos/idiomas (blocos, itens ou entidades)",
+      "url": "https://edge.forgecdn.net/files/9851/867/productivebees-26.1.2-15.6.0.jar",
+      "origem_url": "curseforge",
+      "deps": [
+        {
+          "de": "productivebees",
+          "modId": "neoforge",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1.2.59-beta,)"
+        },
+        {
+          "de": "productivebees",
+          "modId": "minecraft",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1,]"
+        },
+        {
+          "de": "productivebees",
+          "modId": "productivelib",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1.2-0.4.11,26.1.2-0.5.0)"
+        },
+        {
+          "de": "productivebees",
+          "modId": "geckolib",
+          "tipo": "optional",
+          "lado": "BOTH",
+          "versao": "[5.5.1,)"
+        },
+        {
+          "de": "productivebees",
+          "modId": "thaumaturge",
+          "tipo": "optional",
+          "lado": "BOTH",
+          "versao": "[1.1.0,)"
+        }
+      ],
+      "embutidos": [
+        {
+          "arquivo": "productivelib-26.1.2-0.4.11.jar",
+          "ids": [
+            "productivelib"
+          ],
+          "versao": "26.1.2-0.4.11",
+          "deps": [
+            {
+              "de": "productivelib",
+              "modId": "neoforge",
+              "tipo": "required",
+              "lado": "BOTH",
+              "versao": "[26.1.2.10-beta,)"
+            },
+            {
+              "de": "productivelib",
+              "modId": "minecraft",
+              "tipo": "required",
+              "lado": "BOTH",
+              "versao": "[26.1.2]"
+            }
+          ]
+        }
+      ],
+      "primeira_vez": "2026-12-01T18:15:40-03:00"
     },
     {
       "nome": "punchy-3.2b-neoforge-26.1-26.1.1-26.1.2.jar",
@@ -9894,7 +10278,8 @@
       "primeira_vez": "2026-11-29T20:15:04-03:00",
       "modpacks": [
         "INICIAL",
-        "Principal"
+        "Principal",
+        "VANILLA"
       ],
       "projeto_modrinth": "underground-village-stoneholm"
     },
@@ -9991,6 +10376,9 @@
         }
       ],
       "primeira_vez": "2026-12-01T17:40:23-03:00",
+      "modpacks": [
+        "VANILLA"
+      ],
       "projeto_modrinth": "villager-inventory-hwyla-plugin"
     },
     {
@@ -10052,6 +10440,9 @@
         }
       ],
       "primeira_vez": "2026-12-01T17:40:23-03:00",
+      "modpacks": [
+        "VANILLA"
+      ],
       "projeto_modrinth": "visible-traders"
     },
     {
@@ -10255,6 +10646,9 @@
         }
       ],
       "primeira_vez": "2026-12-01T17:40:23-03:00",
+      "modpacks": [
+        "VANILLA"
+      ],
       "projeto_modrinth": "wthit"
     },
     {
@@ -10360,7 +10754,8 @@
       "primeira_vez": "2026-11-29T20:14:59-03:00",
       "modpacks": [
         "INICIAL",
-        "Principal"
+        "Principal",
+        "VANILLA"
       ],
       "projeto_modrinth": "yungs-api"
     },
@@ -10403,7 +10798,8 @@
       "primeira_vez": "2026-11-29T20:14:59-03:00",
       "modpacks": [
         "INICIAL",
-        "Principal"
+        "Principal",
+        "VANILLA"
       ],
       "projeto_modrinth": "yungs-better-nether-fortresses"
     },
