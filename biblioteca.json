@@ -1,6 +1,6 @@
 {
   "descricao": "Cadastro permanente de todos os mods que ja passaram pelo servidor PJ.",
-  "total": 202,
+  "total": 209,
   "mods": [
     {
       "nome": "accelerated-decay-neoforge-26.1.2.4.jar",
@@ -120,6 +120,9 @@
         }
       ],
       "primeira_vez": "2026-12-01T18:55:21-03:00",
+      "modpacks": [
+        "VANILLA"
+      ],
       "projeto_modrinth": "ae2-omni-cells"
     },
     {
@@ -191,6 +194,9 @@
         }
       ],
       "primeira_vez": "2026-12-01T18:55:21-03:00",
+      "modpacks": [
+        "VANILLA"
+      ],
       "projeto_modrinth": "applied-energistics-2-wireless-terminals"
     },
     {
@@ -229,6 +235,45 @@
         "VANILLA"
       ],
       "projeto_modrinth": "ai-improvements"
+    },
+    {
+      "nome": "alexscaves-1.1.3-neoforge+26.1.2.jar",
+      "ids": [
+        "alexscaves"
+      ],
+      "versao": "1.1.3",
+      "nome_exibicao": "Alex's Caves Continued",
+      "sha256": "dedec7a9628d95a48c8a28666c422379225b809149d8fa67f3f8420486edad6b",
+      "tamanho": 75532824,
+      "classificacao": "ambos",
+      "motivo_classificacao": "Modrinth: cliente required, servidor required",
+      "url": "https://cdn.modrinth.com/data/cO2CvXug/versions/6s20qfE5/alexscaves-1.1.3-neoforge%2B26.1.2.jar",
+      "origem_url": "modrinth",
+      "deps": [
+        {
+          "de": "alexscaves",
+          "modId": "codxlib",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[1.3.6,)"
+        },
+        {
+          "de": "alexscaves",
+          "modId": "minecraft",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1.2]"
+        },
+        {
+          "de": "alexscaves",
+          "modId": "neoforge",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[1,)"
+        }
+      ],
+      "primeira_vez": "2026-12-01T19:19:22-03:00",
+      "projeto_modrinth": "alexs-caves-continued"
     },
     {
       "nome": "almanac-neoforge-26.1.2-1.26.11.1.jar",
@@ -548,6 +593,9 @@
         }
       ],
       "primeira_vez": "2026-12-01T18:55:21-03:00",
+      "modpacks": [
+        "VANILLA"
+      ],
       "projeto_modrinth": "ae2"
     },
     {
@@ -655,6 +703,38 @@
         "INICIAL",
         "Principal"
       ],
+      "projeto_modrinth": "architectury-api"
+    },
+    {
+      "nome": "architectury-neoforge-20.2.19.jar",
+      "ids": [
+        "architectury"
+      ],
+      "versao": "20.2.19",
+      "nome_exibicao": "Architectury",
+      "sha256": "f8d2f2a73ef2ed4c7e21c5b5e90826e9b3e6d8880c6f948db8c2ec6cdced3c1a",
+      "tamanho": 648821,
+      "classificacao": "ambos",
+      "motivo_classificacao": "Modrinth: cliente required, servidor required",
+      "url": "https://cdn.modrinth.com/data/lhGA9TYQ/versions/PEfNiMIG/architectury-neoforge-20.2.19.jar",
+      "origem_url": "modrinth",
+      "deps": [
+        {
+          "de": "architectury",
+          "modId": "minecraft",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1.2,)"
+        },
+        {
+          "de": "architectury",
+          "modId": "neoforge",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1.2.99,)"
+        }
+      ],
+      "primeira_vez": "2026-12-01T19:19:22-03:00",
       "projeto_modrinth": "architectury-api"
     },
     {
@@ -2536,6 +2616,9 @@
         }
       ],
       "primeira_vez": "2026-12-01T18:55:21-03:00",
+      "modpacks": [
+        "VANILLA"
+      ],
       "projeto_modrinth": "chunk-loaders"
     },
     {
@@ -2637,6 +2720,38 @@
         "VANILLA"
       ],
       "projeto_modrinth": "clumps"
+    },
+    {
+      "nome": "codxlib-1.6.1-neoforge+26.1.2.jar",
+      "ids": [
+        "codxlib"
+      ],
+      "versao": "1.6.1",
+      "nome_exibicao": "CodxLib",
+      "sha256": "d83f5f1609f2dcf1474e3fcf8e5533b9925aa40196888e1a01c29885e2a7d1c6",
+      "tamanho": 193697,
+      "classificacao": "servidor",
+      "motivo_classificacao": "Modrinth: nao suportado no cliente",
+      "url": "https://cdn.modrinth.com/data/6oyMM4yX/versions/sJnMZYnV/codxlib-1.6.1-neoforge%2B26.1.2.jar",
+      "origem_url": "modrinth",
+      "deps": [
+        {
+          "de": "codxlib",
+          "modId": "minecraft",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "26.1.2"
+        },
+        {
+          "de": "codxlib",
+          "modId": "neoforge",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[1,)"
+        }
+      ],
+      "primeira_vez": "2026-12-01T19:19:22-03:00",
+      "projeto_modrinth": "codxlib"
     },
     {
       "nome": "collective-26.1.2-8.87.jar",
@@ -7335,6 +7450,9 @@
         }
       ],
       "primeira_vez": "2026-12-01T18:55:21-03:00",
+      "modpacks": [
+        "VANILLA"
+      ],
       "projeto_modrinth": "merequester"
     },
     {
@@ -7818,7 +7936,8 @@
       "primeira_vez": "2026-11-29T20:15:01-03:00",
       "modpacks": [
         "INICIAL",
-        "Principal"
+        "Principal",
+        "VANILLA"
       ],
       "projeto_modrinth": "more-lights"
     },
@@ -8276,6 +8395,31 @@
       "projeto_modrinth": "paladins-and-priests"
     },
     {
+      "nome": "Paraglider-neoforge-26.1.4.jar",
+      "ids": [
+        "paraglider"
+      ],
+      "versao": "26.1.4",
+      "nome_exibicao": "Paraglider",
+      "sha256": "4fb1a8a6627ceced7698db3d5d388da0d17dd85f26428fa54d4b5d9cbdd1e59d",
+      "tamanho": 651978,
+      "classificacao": "ambos",
+      "motivo_classificacao": "Modrinth: cliente required, servidor required",
+      "url": "https://cdn.modrinth.com/data/esqWA0aQ/versions/1JGdKj7O/Paraglider-neoforge-26.1.4.jar",
+      "origem_url": "modrinth",
+      "deps": [
+        {
+          "de": "paraglider",
+          "modId": "minecraft",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1.2]"
+        }
+      ],
+      "primeira_vez": "2026-12-01T19:19:22-03:00",
+      "projeto_modrinth": "paragliders"
+    },
+    {
       "nome": "pipez-neoforge-1.2.31+26.1.2.jar",
       "ids": [
         "pipez"
@@ -8333,6 +8477,9 @@
         }
       ],
       "primeira_vez": "2026-12-01T18:55:21-03:00",
+      "modpacks": [
+        "VANILLA"
+      ],
       "projeto_modrinth": "pipez"
     },
     {
@@ -10205,6 +10352,38 @@
       "projeto_modrinth": "spark"
     },
     {
+      "nome": "sparsestructures-neoforge-26.1.2-3.1.2.jar",
+      "ids": [
+        "sparsestructures"
+      ],
+      "versao": "3.1.2",
+      "nome_exibicao": "SparseStructures",
+      "sha256": "0f6909ee9d1d0bf96b8e5e02acf8eb54b6346bda9929e410ca622d3e33bbcaf4",
+      "tamanho": 121222,
+      "classificacao": "servidor",
+      "motivo_classificacao": "Modrinth: nao suportado no cliente",
+      "url": "https://cdn.modrinth.com/data/qwvI41y9/versions/69IzuiQT/sparsestructures-neoforge-26.1.2-3.1.2.jar",
+      "origem_url": "modrinth",
+      "deps": [
+        {
+          "de": "sparsestructures",
+          "modId": "neoforge",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1.2.43-beta,)"
+        },
+        {
+          "de": "sparsestructures",
+          "modId": "minecraft",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1.2, 26.2)"
+        }
+      ],
+      "primeira_vez": "2026-12-01T19:19:22-03:00",
+      "projeto_modrinth": "sparsestructures"
+    },
+    {
       "nome": "spell_engine-neoforge-1.10.9+26.1.2.jar",
       "ids": [
         "spell_engine"
@@ -10446,6 +10625,22 @@
         "Principal"
       ],
       "projeto_modrinth": "stackable-trims"
+    },
+    {
+      "nome": "stellarity-lite-3.0.5.12.jar",
+      "ids": [
+        "mr_stellarity_lite"
+      ],
+      "versao": "3.0.5.12",
+      "nome_exibicao": "Stellarity ~ Lite",
+      "sha256": "3e927faa25c7dbc213f9a933db3276bd3c9e7cbbbfdeb662b5c5d8405ea8450d",
+      "tamanho": 11128336,
+      "classificacao": "ambos",
+      "motivo_classificacao": "Modrinth: cliente optional, servidor required",
+      "url": "https://cdn.modrinth.com/data/NsYxnUJm/versions/9nZyT3Y3/stellarity-lite-3.0.5.12.jar",
+      "origem_url": "modrinth",
+      "primeira_vez": "2026-12-01T19:19:22-03:00",
+      "projeto_modrinth": "stellarity-lite"
     },
     {
       "nome": "structure_layout_optimizer-1.1.4+26.1-neoforge.jar",
@@ -10692,6 +10887,52 @@
       "projeto_modrinth": "it-takes-a-pillage-continuation"
     },
     {
+      "nome": "Terrain Slabs v3.3.3b-26.1.2.jar",
+      "ids": [
+        "terrain_slabs"
+      ],
+      "versao": "3.3.3b",
+      "nome_exibicao": "Terrain Slabs",
+      "sha256": "5590bb184bd3b3881442aeb3f6023ac4ceced7434ca0160a0dec1c16237b2c24",
+      "tamanho": 321276,
+      "classificacao": "ambos",
+      "motivo_classificacao": "Modrinth: cliente required, servidor required",
+      "url": "https://cdn.modrinth.com/data/SJu6sklj/versions/awBvmPJY/Terrain%20Slabs%20v3.3.3b-26.1.2.jar",
+      "origem_url": "modrinth",
+      "deps": [
+        {
+          "de": "terrain_slabs",
+          "modId": "neoforge",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1.2,)"
+        },
+        {
+          "de": "terrain_slabs",
+          "modId": "minecraft",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1.2,)"
+        },
+        {
+          "de": "terrain_slabs",
+          "modId": "architectury",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[20.0.0,)"
+        },
+        {
+          "de": "terrain_slabs",
+          "modId": "midnightlib",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[1.9.2,)"
+        }
+      ],
+      "primeira_vez": "2026-12-01T19:19:22-03:00",
+      "projeto_modrinth": "countereds-terrain-slabs"
+    },
+    {
       "nome": "too-many-trials-1.0.0.jar",
       "ids": [
         "mr_too_manytrials"
@@ -10800,6 +11041,9 @@
       "url": "https://cdn.modrinth.com/data/MCnBYP0b/versions/A6RPFMyf/tru.e-ending-1.1.4d.jar",
       "origem_url": "modrinth",
       "primeira_vez": "2026-12-01T18:55:21-03:00",
+      "modpacks": [
+        "VANILLA"
+      ],
       "projeto_modrinth": "true-ending"
     },
     {
