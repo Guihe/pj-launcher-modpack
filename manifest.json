@@ -5,6 +5,24 @@
   "modpack": "VANILLA",
   "mods": [
     {
+      "nome": "ae2omnicells-26.1.2-neoforge-1.1.7.jar",
+      "tamanho": 908364,
+      "sha256": "502e3d60c9010c7402277d8d101838ba5edbec0e169eb601e8e6ce4d5ee123f1",
+      "url": "https://cdn.modrinth.com/data/RYE1pYyr/versions/wv0rLPsF/ae2omnicells-26.1.2-neoforge-1.1.7.jar",
+      "ids": [
+        "ae2omnicells"
+      ]
+    },
+    {
+      "nome": "ae2wtlib-26.1.3-beta.jar",
+      "tamanho": 247476,
+      "sha256": "a7e56cbe79045996d7eb2d783fe97285a0cc1cae4d4088f0c5eb2b23f1551a18",
+      "url": "https://cdn.modrinth.com/data/pNabrMMw/versions/cFIgbO20/ae2wtlib-26.1.3-beta.jar",
+      "ids": [
+        "ae2wtlib"
+      ]
+    },
+    {
       "nome": "ancient_remnants-neoforge-26.1-1.3.1.jar",
       "tamanho": 12690874,
       "sha256": "2f169e57597e4c9c701fb59e79f3e7ad38636abc949c9038540506094e7adae2",
@@ -20,6 +38,15 @@
       "url": "https://cdn.modrinth.com/data/uLWeFJiL/versions/yrg7O2Is/antiblocksrechiseled-neo-26.1.1.1.jar",
       "ids": [
         "antiblocksrechiseled"
+      ]
+    },
+    {
+      "nome": "appliedenergistics2-26.1.14-beta.jar",
+      "tamanho": 8400599,
+      "sha256": "d9033d4c7b8d2db09b991cd9979ad5e31f80c7ed374df6054d181fb8f445b8f1",
+      "url": "https://cdn.modrinth.com/data/XxWD5pD3/versions/mpyl4AMr/appliedenergistics2-26.1.14-beta.jar",
+      "ids": [
+        "ae2"
       ]
     },
     {
@@ -83,6 +110,15 @@
       "url": "https://raw.githubusercontent.com/Guihe/pj-launcher-modpack/main/mods/bettercombat-neoforge-3.2.2%2B26.1.2.jar",
       "ids": [
         "bettercombat"
+      ]
+    },
+    {
+      "nome": "chunkloaders-1.2.9-neoforge-mc26.1.jar",
+      "tamanho": 156041,
+      "sha256": "2c0563c7ca33abd9aa6f48469bc60f6ddef82080f377f486dfacb7c0ce034c3a",
+      "url": "https://cdn.modrinth.com/data/t1VgucWo/versions/Iy64Jptk/chunkloaders-1.2.9-neoforge-mc26.1.jar",
+      "ids": [
+        "chunkloaders"
       ]
     },
     {
@@ -419,6 +455,15 @@
       ]
     },
     {
+      "nome": "merequester-neoforge-26.1.2-1.5.2.jar",
+      "tamanho": 187542,
+      "sha256": "88b4c977cf9785fe1be619c4e35baa8cd855ed2402258fad984b780700677a00",
+      "url": "https://cdn.modrinth.com/data/E6BFl96N/versions/JOuKE4W4/merequester-neoforge-26.1.2-1.5.2.jar",
+      "ids": [
+        "merequester"
+      ]
+    },
+    {
       "nome": "mine-treasure-1.6.3.jar",
       "tamanho": 10994380,
       "sha256": "bb2ff11b0c528c87234f5c2c83dfe0589fe7edf95654d3f4aba99bf2c12d196e",
@@ -434,6 +479,15 @@
       "url": "https://cdn.modrinth.com/data/nmDcB62a/versions/J49h1v4I/modernfix-neoforge-5.27.27%2Bmc26.1.2.jar",
       "ids": [
         "modernfix"
+      ]
+    },
+    {
+      "nome": "more_lights-1.4-neoforge-26.2.jar",
+      "tamanho": 722813,
+      "sha256": "7f75ade5f205fc326db0297b435b372f360681f29cfa6f974c7af8dabbf7e023",
+      "url": "https://raw.githubusercontent.com/Guihe/pj-launcher-modpack/main/mods/more_lights-1.4-neoforge-26.2.jar",
+      "ids": [
+        "more_lights"
       ]
     },
     {
@@ -479,6 +533,15 @@
       "url": "https://www.curseforge.com/api/v1/mods/689467/files/7812297/download",
       "ids": [
         "packetfixer"
+      ]
+    },
+    {
+      "nome": "pipez-neoforge-1.2.31+26.1.2.jar",
+      "tamanho": 455657,
+      "sha256": "f477c14c7fc5f7080aa3dee11899fc9fc52c3b00a28eaffb81023371df42324e",
+      "url": "https://cdn.modrinth.com/data/iRmWy6ga/versions/1hVEeHBs/pipez-neoforge-1.2.31%2B26.1.2.jar",
+      "ids": [
+        "pipez"
       ]
     },
     {
@@ -677,6 +740,15 @@
       "url": "https://cdn.modrinth.com/data/zDZHzg5L/versions/ycy0Ps9s/too-many-trials-1.0.0.jar",
       "ids": [
         "mr_too_manytrials"
+      ]
+    },
+    {
+      "nome": "tru.e-ending-1.1.4d.jar",
+      "tamanho": 5564356,
+      "sha256": "b1c02ad08d55bec6eb197a43325429b36799058ffc2d1ad389955b990fffd03e",
+      "url": "https://cdn.modrinth.com/data/MCnBYP0b/versions/A6RPFMyf/tru.e-ending-1.1.4d.jar",
+      "ids": [
+        "mr_limesplatus_ending"
       ]
     },
     {
