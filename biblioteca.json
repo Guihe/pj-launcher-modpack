@@ -1,6 +1,6 @@
 {
   "descricao": "Cadastro permanente de todos os mods que ja passaram pelo servidor PJ.",
-  "total": 144,
+  "total": 145,
   "mods": [
     {
       "nome": "accelerated-decay-neoforge-26.1.2.4.jar",
@@ -1610,6 +1610,562 @@
         "INICIAL",
         "Principal"
       ],
+      "projeto_modrinth": "c2me-neoforge"
+    },
+    {
+      "nome": "c2me-neoforge-mc26.1.2-0.4.0-alpha.0.103.jar",
+      "ids": [
+        "c2me"
+      ],
+      "versao": "0.4.0-alpha.0.103+26.1.2",
+      "nome_exibicao": "Concurrent Chunk Management Engine",
+      "sha256": "9167d21bc8d94d6d9b717c8e5b91715cb82693d7e120c240f9cda7391abdd701",
+      "tamanho": 3727161,
+      "classificacao": "ambos",
+      "motivo_classificacao": "Modrinth: cliente optional, servidor required",
+      "url": "https://cdn.modrinth.com/data/COlSi5iR/versions/PLEwXKuI/c2me-neoforge-mc26.1.2-0.4.0-alpha.0.103.jar",
+      "origem_url": "modrinth",
+      "deps": [
+        {
+          "de": "c2me",
+          "modId": "minecraft",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[1.21.6-rc1,)"
+        },
+        {
+          "de": "c2me",
+          "modId": "dynview",
+          "tipo": "discouraged",
+          "lado": "BOTH",
+          "versao": ""
+        },
+        {
+          "de": "c2me",
+          "modId": "betterchunkloading",
+          "tipo": "discouraged",
+          "lado": "BOTH",
+          "versao": ""
+        }
+      ],
+      "embutidos": [
+        {
+          "arquivo": "c2me-neoforge-opts-scheduling-mc26.1.2-0.4.0-alpha.0.103.jar",
+          "ids": [
+            "c2me_opts_scheduling"
+          ],
+          "versao": "0.4.0-alpha.0.103+26.1.2",
+          "deps": [
+            {
+              "de": "c2me_opts_scheduling",
+              "modId": "minecraft",
+              "tipo": "required",
+              "lado": "BOTH",
+              "versao": "*"
+            },
+            {
+              "de": "c2me_opts_scheduling",
+              "modId": "c2me_base",
+              "tipo": "required",
+              "lado": "BOTH",
+              "versao": "*"
+            }
+          ]
+        },
+        {
+          "arquivo": "c2me-neoforge-opts-chunkio-mc26.1.2-0.4.0-alpha.0.103.jar",
+          "ids": [
+            "c2me_opts_chunkio"
+          ],
+          "versao": "0.4.0-alpha.0.103+26.1.2",
+          "deps": [
+            {
+              "de": "c2me_opts_chunkio",
+              "modId": "minecraft",
+              "tipo": "required",
+              "lado": "BOTH",
+              "versao": "*"
+            },
+            {
+              "de": "c2me_opts_chunkio",
+              "modId": "c2me_base",
+              "tipo": "required",
+              "lado": "BOTH",
+              "versao": "*"
+            }
+          ]
+        },
+        {
+          "arquivo": "mixinsquared-neoforge-0.3.7-beta.1.jar",
+          "ids": [],
+          "versao": "",
+          "deps": []
+        },
+        {
+          "arquivo": "MixinSquared-0.3.7-beta.1.jar",
+          "ids": [],
+          "versao": "",
+          "deps": []
+        },
+        {
+          "arquivo": "c2me-neoforge-opts-worldgen-general-mc26.1.2-0.4.0-alpha.0.103.jar",
+          "ids": [
+            "c2me_opts_worldgen_general"
+          ],
+          "versao": "0.4.0-alpha.0.103+26.1.2",
+          "deps": [
+            {
+              "de": "c2me_opts_worldgen_general",
+              "modId": "minecraft",
+              "tipo": "required",
+              "lado": "BOTH",
+              "versao": "*"
+            },
+            {
+              "de": "c2me_opts_worldgen_general",
+              "modId": "c2me_base",
+              "tipo": "required",
+              "lado": "BOTH",
+              "versao": "*"
+            }
+          ]
+        },
+        {
+          "arquivo": "asyncutil-0.1.0.jar",
+          "ids": [],
+          "versao": "",
+          "deps": []
+        },
+        {
+          "arquivo": "reactive-streams-1.0.4.jar",
+          "ids": [],
+          "versao": "",
+          "deps": []
+        },
+        {
+          "arquivo": "c2me-neoforge-opts-math-mc26.1.2-0.4.0-alpha.0.103.jar",
+          "ids": [
+            "c2me_opts_math"
+          ],
+          "versao": "0.4.0-alpha.0.103+26.1.2",
+          "deps": [
+            {
+              "de": "c2me_opts_math",
+              "modId": "minecraft",
+              "tipo": "required",
+              "lado": "BOTH",
+              "versao": "*"
+            },
+            {
+              "de": "c2me_opts_math",
+              "modId": "c2me_base",
+              "tipo": "required",
+              "lado": "BOTH",
+              "versao": "*"
+            }
+          ]
+        },
+        {
+          "arquivo": "c2me-neoforge-fixes-general-threading-issues-mc26.1.2-0.4.0-alpha.0.103.jar",
+          "ids": [
+            "c2me_fixes_general_threading_issues"
+          ],
+          "versao": "0.4.0-alpha.0.103+26.1.2",
+          "deps": [
+            {
+              "de": "c2me_fixes_general_threading_issues",
+              "modId": "minecraft",
+              "tipo": "required",
+              "lado": "BOTH",
+              "versao": "*"
+            },
+            {
+              "de": "c2me_fixes_general_threading_issues",
+              "modId": "c2me_base",
+              "tipo": "required",
+              "lado": "BOTH",
+              "versao": "*"
+            }
+          ]
+        },
+        {
+          "arquivo": "c2me-neoforge-fixes-worldgen-vanilla-bugs-mc26.1.2-0.4.0-alpha.0.103.jar",
+          "ids": [
+            "c2me_fixes_worldgen_vanilla_bugs"
+          ],
+          "versao": "0.4.0-alpha.0.103+26.1.2",
+          "deps": [
+            {
+              "de": "c2me_fixes_worldgen_vanilla_bugs",
+              "modId": "minecraft",
+              "tipo": "required",
+              "lado": "BOTH",
+              "versao": "*"
+            },
+            {
+              "de": "c2me_fixes_worldgen_vanilla_bugs",
+              "modId": "c2me_base",
+              "tipo": "required",
+              "lado": "BOTH",
+              "versao": "*"
+            }
+          ]
+        },
+        {
+          "arquivo": "c2me-neoforge-threading-lighting-mc26.1.2-0.4.0-alpha.0.103.jar",
+          "ids": [
+            "c2me_threading_lighting"
+          ],
+          "versao": "0.4.0-alpha.0.103+26.1.2",
+          "deps": [
+            {
+              "de": "c2me_threading_lighting",
+              "modId": "minecraft",
+              "tipo": "required",
+              "lado": "BOTH",
+              "versao": "*"
+            },
+            {
+              "de": "c2me_threading_lighting",
+              "modId": "c2me_base",
+              "tipo": "required",
+              "lado": "BOTH",
+              "versao": "*"
+            }
+          ]
+        },
+        {
+          "arquivo": "c2me-neoforge-rewrites-chunkio-mc26.1.2-0.4.0-alpha.0.103.jar",
+          "ids": [
+            "c2me_rewrites_chunkio"
+          ],
+          "versao": "0.4.0-alpha.0.103+26.1.2",
+          "deps": [
+            {
+              "de": "c2me_rewrites_chunkio",
+              "modId": "minecraft",
+              "tipo": "required",
+              "lado": "BOTH",
+              "versao": "*"
+            },
+            {
+              "de": "c2me_rewrites_chunkio",
+              "modId": "c2me_base",
+              "tipo": "required",
+              "lado": "BOTH",
+              "versao": "*"
+            }
+          ]
+        },
+        {
+          "arquivo": "exp4j-0.4.8.jar",
+          "ids": [],
+          "versao": "",
+          "deps": []
+        },
+        {
+          "arquivo": "c2me-neoforge-opts-worldgen-vanilla-mc26.1.2-0.4.0-alpha.0.103.jar",
+          "ids": [
+            "c2me_opts_worldgen_vanilla"
+          ],
+          "versao": "0.4.0-alpha.0.103+26.1.2",
+          "deps": [
+            {
+              "de": "c2me_opts_worldgen_vanilla",
+              "modId": "minecraft",
+              "tipo": "required",
+              "lado": "BOTH",
+              "versao": "*"
+            },
+            {
+              "de": "c2me_opts_worldgen_vanilla",
+              "modId": "c2me_base",
+              "tipo": "required",
+              "lado": "BOTH",
+              "versao": "*"
+            },
+            {
+              "de": "c2me_opts_worldgen_vanilla",
+              "modId": "c2me_opts_worldgen_general",
+              "tipo": "required",
+              "lado": "BOTH",
+              "versao": "*"
+            }
+          ]
+        },
+        {
+          "arquivo": "jctools-core-4.0.5.jar",
+          "ids": [],
+          "versao": "",
+          "deps": []
+        },
+        {
+          "arquivo": "c2me-neoforge-base-mc26.1.2-0.4.0-alpha.0.103-all.jar",
+          "ids": [
+            "c2me_base"
+          ],
+          "versao": "0.4.0-alpha.0.103+26.1.2",
+          "deps": [
+            {
+              "de": "c2me_base",
+              "modId": "minecraft",
+              "tipo": "required",
+              "lado": "BOTH",
+              "versao": "*"
+            }
+          ]
+        },
+        {
+          "arquivo": "c2me-neoforge-server-utils-mc26.1.2-0.4.0-alpha.0.103.jar",
+          "ids": [
+            "c2me_server_utils"
+          ],
+          "versao": "0.4.0-alpha.0.103+26.1.2",
+          "deps": [
+            {
+              "de": "c2me_server_utils",
+              "modId": "minecraft",
+              "tipo": "required",
+              "lado": "BOTH",
+              "versao": "*"
+            },
+            {
+              "de": "c2me_server_utils",
+              "modId": "c2me_base",
+              "tipo": "required",
+              "lado": "BOTH",
+              "versao": "*"
+            }
+          ]
+        },
+        {
+          "arquivo": "c2me-neoforge-opts-dfc-mc26.1.2-0.4.0-alpha.0.103.jar",
+          "ids": [
+            "c2me_opts_dfc"
+          ],
+          "versao": "0.4.0-alpha.0.103+26.1.2",
+          "deps": [
+            {
+              "de": "c2me_opts_dfc",
+              "modId": "minecraft",
+              "tipo": "required",
+              "lado": "BOTH",
+              "versao": "*"
+            },
+            {
+              "de": "c2me_opts_dfc",
+              "modId": "c2me_base",
+              "tipo": "required",
+              "lado": "BOTH",
+              "versao": "*"
+            }
+          ]
+        },
+        {
+          "arquivo": "c2me-neoforge-opts-allocs-mc26.1.2-0.4.0-alpha.0.103.jar",
+          "ids": [
+            "c2me_opts_allocs"
+          ],
+          "versao": "0.4.0-alpha.0.103+26.1.2",
+          "deps": [
+            {
+              "de": "c2me_opts_allocs",
+              "modId": "minecraft",
+              "tipo": "required",
+              "lado": "BOTH",
+              "versao": "*"
+            },
+            {
+              "de": "c2me_opts_allocs",
+              "modId": "c2me_base",
+              "tipo": "required",
+              "lado": "BOTH",
+              "versao": "*"
+            }
+          ]
+        },
+        {
+          "arquivo": "c2me-neoforge-fixes-worldgen-threading-issues-mc26.1.2-0.4.0-alpha.0.103.jar",
+          "ids": [
+            "c2me_fixes_worldgen_threading_issues"
+          ],
+          "versao": "0.4.0-alpha.0.103+26.1.2",
+          "deps": [
+            {
+              "de": "c2me_fixes_worldgen_threading_issues",
+              "modId": "minecraft",
+              "tipo": "required",
+              "lado": "BOTH",
+              "versao": "*"
+            },
+            {
+              "de": "c2me_fixes_worldgen_threading_issues",
+              "modId": "c2me_base",
+              "tipo": "required",
+              "lado": "BOTH",
+              "versao": "*"
+            },
+            {
+              "de": "c2me_fixes_worldgen_threading_issues",
+              "modId": "c2me_fixes_general_threading_issues",
+              "tipo": "required",
+              "lado": "BOTH",
+              "versao": "*"
+            }
+          ]
+        },
+        {
+          "arquivo": "caffeine-3.2.1.jar",
+          "ids": [],
+          "versao": "",
+          "deps": []
+        },
+        {
+          "arquivo": "c2me-neoforge-opts-natives-math-mc26.1.2-0.4.0-alpha.0.103.jar",
+          "ids": [
+            "c2me_opts_natives_math"
+          ],
+          "versao": "0.4.0-alpha.0.103+26.1.2",
+          "deps": [
+            {
+              "de": "c2me_opts_natives_math",
+              "modId": "minecraft",
+              "tipo": "required",
+              "lado": "BOTH",
+              "versao": "*"
+            },
+            {
+              "de": "c2me_opts_natives_math",
+              "modId": "c2me_base",
+              "tipo": "required",
+              "lado": "BOTH",
+              "versao": "*"
+            }
+          ]
+        },
+        {
+          "arquivo": "rxjava-3.1.12.jar",
+          "ids": [],
+          "versao": "",
+          "deps": []
+        },
+        {
+          "arquivo": "c2me-neoforge-fixes-chunkio-threading-issues-mc26.1.2-0.4.0-alpha.0.103.jar",
+          "ids": [
+            "c2me_fixes_chunkio_threading_issues"
+          ],
+          "versao": "0.4.0-alpha.0.103+26.1.2",
+          "deps": [
+            {
+              "de": "c2me_fixes_chunkio_threading_issues",
+              "modId": "minecraft",
+              "tipo": "required",
+              "lado": "BOTH",
+              "versao": "*"
+            },
+            {
+              "de": "c2me_fixes_chunkio_threading_issues",
+              "modId": "c2me_base",
+              "tipo": "required",
+              "lado": "BOTH",
+              "versao": "*"
+            }
+          ]
+        },
+        {
+          "arquivo": "c2me-neoforge-rewrites-chunk-serializer-mc26.1.2-0.4.0-alpha.0.103.jar",
+          "ids": [
+            "c2me_rewrites_chunk_serializer"
+          ],
+          "versao": "0.4.0-alpha.0.103+26.1.2",
+          "deps": [
+            {
+              "de": "c2me_rewrites_chunk_serializer",
+              "modId": "minecraft",
+              "tipo": "required",
+              "lado": "BOTH",
+              "versao": "*"
+            },
+            {
+              "de": "c2me_rewrites_chunk_serializer",
+              "modId": "c2me_base",
+              "tipo": "required",
+              "lado": "BOTH",
+              "versao": "*"
+            }
+          ]
+        },
+        {
+          "arquivo": "c2me-neoforge-notickvd-mc26.1.2-0.4.0-alpha.0.103.jar",
+          "ids": [
+            "c2me_notickvd"
+          ],
+          "versao": "0.4.0-alpha.0.103+26.1.2",
+          "deps": [
+            {
+              "de": "c2me_notickvd",
+              "modId": "minecraft",
+              "tipo": "required",
+              "lado": "BOTH",
+              "versao": "*"
+            },
+            {
+              "de": "c2me_notickvd",
+              "modId": "c2me_base",
+              "tipo": "required",
+              "lado": "BOTH",
+              "versao": "*"
+            }
+          ]
+        },
+        {
+          "arquivo": "c2me-neoforge-client-uncapvd-mc26.1.2-0.4.0-alpha.0.103.jar",
+          "ids": [
+            "c2me_client_uncapvd"
+          ],
+          "versao": "0.4.0-alpha.0.103+26.1.2",
+          "deps": [
+            {
+              "de": "c2me_client_uncapvd",
+              "modId": "minecraft",
+              "tipo": "required",
+              "lado": "CLIENT",
+              "versao": "*"
+            },
+            {
+              "de": "c2me_client_uncapvd",
+              "modId": "c2me_base",
+              "tipo": "required",
+              "lado": "CLIENT",
+              "versao": "*"
+            }
+          ]
+        },
+        {
+          "arquivo": "c2me-neoforge-rewrites-chunk-system-mc26.1.2-0.4.0-alpha.0.103.jar",
+          "ids": [
+            "c2me_rewrites_chunk_system"
+          ],
+          "versao": "0.4.0-alpha.0.103+26.1.2",
+          "deps": [
+            {
+              "de": "c2me_rewrites_chunk_system",
+              "modId": "minecraft",
+              "tipo": "required",
+              "lado": "BOTH",
+              "versao": "*"
+            },
+            {
+              "de": "c2me_rewrites_chunk_system",
+              "modId": "c2me_base",
+              "tipo": "required",
+              "lado": "BOTH",
+              "versao": "*"
+            }
+          ]
+        }
+      ],
+      "primeira_vez": "2026-11-30T23:25:36-03:00",
       "projeto_modrinth": "c2me-neoforge"
     },
     {
@@ -6660,7 +7216,8 @@
       "primeira_vez": "2026-11-29T20:15:04-03:00",
       "modpacks": [
         "INICIAL",
-        "Principal"
+        "Principal",
+        "VANILLA"
       ],
       "projeto_modrinth": "zfastnoise"
     }
