@@ -1,7 +1,46 @@
 {
   "descricao": "Cadastro permanente de todos os mods que ja passaram pelo servidor PJ.",
-  "total": 209,
+  "total": 211,
   "mods": [
+    {
+      "nome": "[Neoforge]ctov-26-1-4.0.1.jar",
+      "ids": [
+        "ctov"
+      ],
+      "versao": "4.0.1",
+      "nome_exibicao": "ChoiceTheorem's Overhauled Village",
+      "sha256": "a2df4d3a3a013e9e142390c9c43985ffd1b65d363784fec50c05ff4c078248bb",
+      "tamanho": 7241415,
+      "classificacao": "servidor",
+      "motivo_classificacao": "Modrinth: nao suportado no cliente",
+      "url": "https://cdn.modrinth.com/data/fgmhI8kH/versions/dgey9qZs/%5BNeoforge%5Dctov-26-1-4.0.1.jar",
+      "origem_url": "modrinth",
+      "deps": [
+        {
+          "de": "ctov",
+          "modId": "lithostitched",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[1.5,)"
+        },
+        {
+          "de": "ctov",
+          "modId": "neoforge",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[21.0.0,)"
+        },
+        {
+          "de": "ctov",
+          "modId": "minecraft",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[1.21,)"
+        }
+      ],
+      "primeira_vez": "2026-12-01T19:44:39-03:00",
+      "projeto_modrinth": "ct-overhaul-village"
+    },
     {
       "nome": "accelerated-decay-neoforge-26.1.2.4.jar",
       "ids": [
@@ -273,6 +312,9 @@
         }
       ],
       "primeira_vez": "2026-12-01T19:19:22-03:00",
+      "modpacks": [
+        "VANILLA"
+      ],
       "projeto_modrinth": "alexs-caves-continued"
     },
     {
@@ -735,6 +777,9 @@
         }
       ],
       "primeira_vez": "2026-12-01T19:19:22-03:00",
+      "modpacks": [
+        "VANILLA"
+      ],
       "projeto_modrinth": "architectury-api"
     },
     {
@@ -2751,6 +2796,9 @@
         }
       ],
       "primeira_vez": "2026-12-01T19:19:22-03:00",
+      "modpacks": [
+        "VANILLA"
+      ],
       "projeto_modrinth": "codxlib"
     },
     {
@@ -3955,7 +4003,8 @@
       "primeira_vez": "2026-11-29T20:15:01-03:00",
       "modpacks": [
         "INICIAL",
-        "Principal"
+        "Principal",
+        "VANILLA"
       ],
       "projeto_modrinth": "endrem"
     },
@@ -7029,6 +7078,55 @@
       "projeto_modrinth": "lithium"
     },
     {
+      "nome": "lithostitched-1.8.1-neoforge-26.1.jar",
+      "ids": [
+        "lithostitched"
+      ],
+      "versao": "1.8.1",
+      "nome_exibicao": "Lithostitched",
+      "sha256": "bbe669da8671b2da36d3b89fbc113d28c7d92f3fe5b6709d0e6875e5f867d05d",
+      "tamanho": 1069275,
+      "classificacao": "servidor",
+      "motivo_classificacao": "Modrinth: nao suportado no cliente",
+      "url": "https://cdn.modrinth.com/data/XaDC71GB/versions/pLlJIqyp/lithostitched-1.8.1-neoforge-26.1.jar",
+      "origem_url": "modrinth",
+      "deps": [
+        {
+          "de": "lithostitched",
+          "modId": "minecraft",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1, 26.2)"
+        }
+      ],
+      "embutidos": [
+        {
+          "arquivo": "apollib-1.2.0-neoforge-26.1.jar",
+          "ids": [
+            "apollib"
+          ],
+          "versao": "1.2.0",
+          "deps": [
+            {
+              "de": "apollib",
+              "modId": "minecraft",
+              "tipo": "required",
+              "lado": "BOTH",
+              "versao": "[26.1, 26.2)"
+            }
+          ]
+        },
+        {
+          "arquivo": "json5-java-3.0.0.jar",
+          "ids": [],
+          "versao": "",
+          "deps": []
+        }
+      ],
+      "primeira_vez": "2026-12-01T19:44:39-03:00",
+      "projeto_modrinth": "lithostitched"
+    },
+    {
       "nome": "littlejoys-neoforge-26.1.2-26.1.2.5.jar",
       "ids": [
         "littlejoys"
@@ -7487,7 +7585,8 @@
       "primeira_vez": "2026-11-29T20:15:01-03:00",
       "modpacks": [
         "INICIAL",
-        "Principal"
+        "Principal",
+        "VANILLA"
       ],
       "projeto_modrinth": "midnightlib"
     },
@@ -8417,6 +8516,9 @@
         }
       ],
       "primeira_vez": "2026-12-01T19:19:22-03:00",
+      "modpacks": [
+        "VANILLA"
+      ],
       "projeto_modrinth": "paragliders"
     },
     {
@@ -10381,6 +10483,9 @@
         }
       ],
       "primeira_vez": "2026-12-01T19:19:22-03:00",
+      "modpacks": [
+        "VANILLA"
+      ],
       "projeto_modrinth": "sparsestructures"
     },
     {
@@ -10640,6 +10745,9 @@
       "url": "https://cdn.modrinth.com/data/NsYxnUJm/versions/9nZyT3Y3/stellarity-lite-3.0.5.12.jar",
       "origem_url": "modrinth",
       "primeira_vez": "2026-12-01T19:19:22-03:00",
+      "modpacks": [
+        "VANILLA"
+      ],
       "projeto_modrinth": "stellarity-lite"
     },
     {
@@ -10930,6 +11038,9 @@
         }
       ],
       "primeira_vez": "2026-12-01T19:19:22-03:00",
+      "modpacks": [
+        "VANILLA"
+      ],
       "projeto_modrinth": "countereds-terrain-slabs"
     },
     {
