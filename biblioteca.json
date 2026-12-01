@@ -2458,6 +2458,9 @@
         }
       ],
       "primeira_vez": "2026-12-01T13:40:26-03:00",
+      "modpacks": [
+        "VANILLA"
+      ],
       "projeto_modrinth": "connected-glass"
     },
     {
