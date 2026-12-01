@@ -2194,6 +2194,9 @@
         }
       ],
       "primeira_vez": "2026-11-30T23:40:21-03:00",
+      "modpacks": [
+        "VANILLA"
+      ],
       "projeto_modrinth": "cerulean-fork"
     },
     {
@@ -3110,7 +3113,8 @@
       "primeira_vez": "2026-11-29T20:14:59-03:00",
       "modpacks": [
         "INICIAL",
-        "Principal"
+        "Principal",
+        "VANILLA"
       ],
       "projeto_modrinth": "fastworkbench"
     },
@@ -3946,6 +3950,9 @@
         }
       ],
       "primeira_vez": "2026-11-30T23:40:21-03:00",
+      "modpacks": [
+        "VANILLA"
+      ],
       "projeto_modrinth": "jasione"
     },
     {
