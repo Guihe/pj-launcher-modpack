@@ -77,6 +77,15 @@
       ]
     },
     {
+      "nome": "crazy-chambers-v1.3.0-mc26.3.jar",
+      "tamanho": 1544566,
+      "sha256": "a3ec9e1861ad02057480297117f7f188646c8fbca76c83733ed4374b28688927",
+      "url": "https://raw.githubusercontent.com/Guihe/pj-launcher-modpack/main/mods/crazy-chambers-v1.3.0-mc26.3.jar",
+      "ids": [
+        "crazy_chambers"
+      ]
+    },
+    {
       "nome": "curios-neoforge-15.0.0+26.1.2.jar",
       "tamanho": 441630,
       "sha256": "ea1e92cd9dbfb93d2d363e2aced406a1749a4ed3e47bf06cce463903a99fd267",
@@ -212,6 +221,15 @@
       ]
     },
     {
+      "nome": "mastercutter-1.6.2-mc26.1.jar",
+      "tamanho": 407239,
+      "sha256": "4c40eacd3b6467e99cca6ebd369ab4ed067af5920a4779f43a40e8654420e3b4",
+      "url": "https://cdn.modrinth.com/data/DuUMFIfX/versions/BRj3SJWL/mastercutter-1.6.2-mc26.1.jar",
+      "ids": [
+        "mr_mastercutter"
+      ]
+    },
+    {
       "nome": "modernfix-neoforge-5.27.27+mc26.1.2.jar",
       "tamanho": 529390,
       "sha256": "d6e9c95e173089029c54d4985d4bd89c11260b60707a1e5cff92ec22eb078329",
@@ -227,6 +245,15 @@
       "url": "https://cdn.modrinth.com/data/51shyZVL/versions/r6dLgc9r/moreculling-neoforge-26.1.2-1.7.4.jar",
       "ids": [
         "moreculling"
+      ]
+    },
+    {
+      "nome": "NotEnoughTrials-1.21.11-v6.0.jar",
+      "tamanho": 5068087,
+      "sha256": "edd3ae321454694eb9d9a857a6f3e6c729ede53b3b5292b5757d1d9217b21b75",
+      "url": "https://raw.githubusercontent.com/Guihe/pj-launcher-modpack/main/mods/NotEnoughTrials-1.21.11-v6.0.jar",
+      "ids": [
+        "notenoughtrials"
       ]
     },
     {
@@ -362,6 +389,15 @@
       "url": "https://raw.githubusercontent.com/Guihe/pj-launcher-modpack/main/mods/supermartijn642corelib-1.1.26b-neoforge-mc26.1.jar",
       "ids": [
         "supermartijn642corelib"
+      ]
+    },
+    {
+      "nome": "too-many-trials-1.0.0.jar",
+      "tamanho": 632871,
+      "sha256": "be71ad114963694fc7f167950e45738d7ae8f2f90570b4c66f6e90b8525525af",
+      "url": "https://cdn.modrinth.com/data/zDZHzg5L/versions/ycy0Ps9s/too-many-trials-1.0.0.jar",
+      "ids": [
+        "mr_too_manytrials"
       ]
     }
   ]
