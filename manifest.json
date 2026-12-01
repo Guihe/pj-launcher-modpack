@@ -113,6 +113,15 @@
       ]
     },
     {
+      "nome": "FastWorkbench-26.1.2-10.0.0.jar",
+      "tamanho": 27679,
+      "sha256": "aebf738cd92ff4fb466e312dd607d18a24b748ccd177dfd05a7dfca2c48a7a3a",
+      "url": "https://cdn.modrinth.com/data/5NYPwQRn/versions/5a0ClntQ/FastWorkbench-26.1.2-10.0.0.jar",
+      "ids": [
+        "fastbench"
+      ]
+    },
+    {
       "nome": "ferritecore-9.0.0-neoforge.jar",
       "tamanho": 71947,
       "sha256": "a3292dadb1caf7ad220d3a4b68abff2ad58592ddd372160f9cf66c57d159b539",
@@ -155,6 +164,15 @@
       "url": "https://cdn.modrinth.com/data/p8RJPJIC/versions/J3fjVoMO/Ixeris-4.6.11%2B26.1.2-neoforge.jar",
       "ids": [
         "ixeris_dummy"
+      ]
+    },
+    {
+      "nome": "jasione-1.0.9+26.1.2-neoforge.jar",
+      "tamanho": 743262,
+      "sha256": "d29c3ca0d7a9c753fa57259b2f61199657185e4509edb889fef402955ed5d65e",
+      "url": "https://cdn.modrinth.com/data/qlDkBPij/versions/qUkhI2Ba/jasione-1.0.9%2B26.1.2-neoforge.jar",
+      "ids": [
+        "jasione"
       ]
     },
     {
