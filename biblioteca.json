@@ -265,7 +265,8 @@
       "primeira_vez": "2026-11-29T20:15:00-03:00",
       "modpacks": [
         "INICIAL",
-        "Principal"
+        "Principal",
+        "VANILLA"
       ],
       "projeto_modrinth": "ancient-remnants"
     },
@@ -873,7 +874,8 @@
       "primeira_vez": "2026-11-29T20:15:00-03:00",
       "modpacks": [
         "INICIAL",
-        "Principal"
+        "Principal",
+        "VANILLA"
       ],
       "projeto_modrinth": "balm"
     },
@@ -2495,6 +2497,9 @@
         }
       ],
       "primeira_vez": "2026-12-01T13:26:22-03:00",
+      "modpacks": [
+        "VANILLA"
+      ],
       "projeto_modrinth": "connector"
     },
     {
@@ -2694,6 +2699,9 @@
         }
       ],
       "primeira_vez": "2026-12-01T13:26:22-03:00",
+      "modpacks": [
+        "VANILLA"
+      ],
       "projeto_modrinth": "connector-extras"
     },
     {
@@ -3130,6 +3138,9 @@
         }
       ],
       "primeira_vez": "2026-12-01T13:26:22-03:00",
+      "modpacks": [
+        "VANILLA"
+      ],
       "projeto_modrinth": "emotecraft-borrow-their-emote"
     },
     {
@@ -3192,6 +3203,9 @@
         }
       ],
       "primeira_vez": "2026-12-01T13:26:22-03:00",
+      "modpacks": [
+        "VANILLA"
+      ],
       "projeto_modrinth": "emotecraft"
     },
     {
@@ -3224,6 +3238,9 @@
         }
       ],
       "primeira_vez": "2026-12-01T13:26:22-03:00",
+      "modpacks": [
+        "VANILLA"
+      ],
       "projeto_modrinth": "enchanted-fishing-line"
     },
     {
@@ -3622,6 +3639,9 @@
       "url": "https://cdn.modrinth.com/data/Jx0c12oz/versions/Qtpg0o8Z/fishing-frontier-3.0.1.jar",
       "origem_url": "modrinth",
       "primeira_vez": "2026-12-01T13:26:22-03:00",
+      "modpacks": [
+        "VANILLA"
+      ],
       "projeto_modrinth": "fishing-frontier"
     },
     {
@@ -5063,6 +5083,9 @@
         }
       ],
       "primeira_vez": "2026-12-01T13:26:22-03:00",
+      "modpacks": [
+        "VANILLA"
+      ],
       "projeto_modrinth": "forgified-fabric-api"
     },
     {
@@ -5155,7 +5178,8 @@
       "primeira_vez": "2026-11-29T20:15:01-03:00",
       "modpacks": [
         "INICIAL",
-        "Principal"
+        "Principal",
+        "VANILLA"
       ],
       "projeto_modrinth": "fragmentum"
     },
@@ -5523,6 +5547,9 @@
         }
       ],
       "primeira_vez": "2026-12-01T13:26:22-03:00",
+      "modpacks": [
+        "VANILLA"
+      ],
       "projeto_modrinth": "i113ws-camera-lib"
     },
     {
@@ -5634,6 +5661,9 @@
         }
       ],
       "primeira_vez": "2026-12-01T13:26:22-03:00",
+      "modpacks": [
+        "VANILLA"
+      ],
       "projeto_modrinth": "immersive-gateways"
     },
     {
@@ -6061,6 +6091,9 @@
         }
       ],
       "primeira_vez": "2026-12-01T13:26:22-03:00",
+      "modpacks": [
+        "VANILLA"
+      ],
       "projeto_modrinth": "launchpad"
     },
     {
@@ -6181,6 +6214,9 @@
         }
       ],
       "primeira_vez": "2026-12-01T13:26:22-03:00",
+      "modpacks": [
+        "VANILLA"
+      ],
       "projeto_modrinth": "little-joys"
     },
     {
@@ -6233,7 +6269,8 @@
       "primeira_vez": "2026-11-29T20:15:01-03:00",
       "modpacks": [
         "INICIAL",
-        "Principal"
+        "Principal",
+        "VANILLA"
       ],
       "projeto_modrinth": "lootr"
     },
@@ -6267,6 +6304,9 @@
         }
       ],
       "primeira_vez": "2026-12-01T13:26:22-03:00",
+      "modpacks": [
+        "VANILLA"
+      ],
       "projeto_modrinth": "loot-sentinel"
     },
     {
@@ -6467,6 +6507,9 @@
       "url": "https://cdn.modrinth.com/data/5y2R1ofr/versions/FoXF7dXg/mine-treasure-1.6.3.jar",
       "origem_url": "modrinth",
       "primeira_vez": "2026-12-01T13:26:22-03:00",
+      "modpacks": [
+        "VANILLA"
+      ],
       "projeto_modrinth": "mine-treasure"
     },
     {
@@ -6933,6 +6976,9 @@
         }
       ],
       "primeira_vez": "2026-12-01T13:26:22-03:00",
+      "modpacks": [
+        "VANILLA"
+      ],
       "projeto_modrinth": "mossylib"
     },
     {
@@ -6963,6 +7009,9 @@
         }
       ],
       "primeira_vez": "2026-12-01T13:26:22-03:00",
+      "modpacks": [
+        "VANILLA"
+      ],
       "projeto_modrinth": "naturally-trimmed"
     },
     {
@@ -7437,6 +7486,9 @@
         }
       ],
       "primeira_vez": "2026-12-01T13:26:22-03:00",
+      "modpacks": [
+        "VANILLA"
+      ],
       "projeto_modrinth": "player-animation-library"
     },
     {
@@ -7697,6 +7749,9 @@
         }
       ],
       "primeira_vez": "2026-12-01T13:26:22-03:00",
+      "modpacks": [
+        "VANILLA"
+      ],
       "projeto_modrinth": "punchy-fpa"
     },
     {
@@ -7731,7 +7786,8 @@
       "primeira_vez": "2026-11-29T20:15:02-03:00",
       "modpacks": [
         "INICIAL",
-        "Principal"
+        "Principal",
+        "VANILLA"
       ],
       "projeto_modrinth": "puzzles-lib"
     },
@@ -8077,6 +8133,9 @@
         }
       ],
       "primeira_vez": "2026-12-01T13:26:22-03:00",
+      "modpacks": [
+        "VANILLA"
+      ],
       "projeto_modrinth": "resourceful-lib"
     },
     {
@@ -8314,6 +8373,9 @@
         }
       ],
       "primeira_vez": "2026-12-01T13:26:22-03:00",
+      "modpacks": [
+        "VANILLA"
+      ],
       "projeto_modrinth": "rts-building-build-from-above"
     },
     {
@@ -8520,7 +8582,8 @@
       "primeira_vez": "2026-11-29T20:15:03-03:00",
       "modpacks": [
         "INICIAL",
-        "Principal"
+        "Principal",
+        "VANILLA"
       ],
       "projeto_modrinth": "shogi"
     },
@@ -9396,6 +9459,9 @@
         }
       ],
       "primeira_vez": "2026-12-01T13:26:22-03:00",
+      "modpacks": [
+        "VANILLA"
+      ],
       "projeto_modrinth": "it-takes-a-pillage-continuation"
     },
     {
@@ -9573,6 +9639,9 @@
         }
       ],
       "primeira_vez": "2026-12-01T13:26:22-03:00",
+      "modpacks": [
+        "VANILLA"
+      ],
       "projeto_modrinth": "universal-enchants"
     },
     {
@@ -9705,6 +9774,9 @@
         }
       ],
       "primeira_vez": "2026-12-01T13:26:22-03:00",
+      "modpacks": [
+        "VANILLA"
+      ],
       "projeto_modrinth": "waystones"
     },
     {
@@ -9837,7 +9909,8 @@
       "primeira_vez": "2026-11-29T20:15:04-03:00",
       "modpacks": [
         "INICIAL",
-        "Principal"
+        "Principal",
+        "VANILLA"
       ],
       "projeto_modrinth": "yacl"
     },
