@@ -1,6 +1,6 @@
 {
   "descricao": "Cadastro permanente de todos os mods que ja passaram pelo servidor PJ.",
-  "total": 195,
+  "total": 202,
   "mods": [
     {
       "nome": "accelerated-decay-neoforge-26.1.2.4.jar",
@@ -82,6 +82,116 @@
         "Principal"
       ],
       "projeto_modrinth": "achievements-optimizer"
+    },
+    {
+      "nome": "ae2omnicells-26.1.2-neoforge-1.1.7.jar",
+      "ids": [
+        "ae2omnicells"
+      ],
+      "versao": "1.1.7",
+      "nome_exibicao": "AE Omni Cells",
+      "sha256": "502e3d60c9010c7402277d8d101838ba5edbec0e169eb601e8e6ce4d5ee123f1",
+      "tamanho": 908364,
+      "classificacao": "ambos",
+      "motivo_classificacao": "Modrinth: cliente required, servidor required",
+      "url": "https://cdn.modrinth.com/data/RYE1pYyr/versions/wv0rLPsF/ae2omnicells-26.1.2-neoforge-1.1.7.jar",
+      "origem_url": "modrinth",
+      "deps": [
+        {
+          "de": "ae2omnicells",
+          "modId": "neoforge",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1.2.0-beta,)"
+        },
+        {
+          "de": "ae2omnicells",
+          "modId": "minecraft",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1.2,)"
+        },
+        {
+          "de": "ae2omnicells",
+          "modId": "ae2",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1.6-alpha,)"
+        }
+      ],
+      "primeira_vez": "2026-12-01T18:55:21-03:00",
+      "projeto_modrinth": "ae2-omni-cells"
+    },
+    {
+      "nome": "ae2wtlib-26.1.3-beta.jar",
+      "ids": [
+        "ae2wtlib"
+      ],
+      "versao": "26.1.3-beta",
+      "nome_exibicao": "AE2WTLib",
+      "sha256": "a7e56cbe79045996d7eb2d783fe97285a0cc1cae4d4088f0c5eb2b23f1551a18",
+      "tamanho": 247476,
+      "classificacao": "ambos",
+      "motivo_classificacao": "Modrinth: cliente required, servidor required",
+      "url": "https://cdn.modrinth.com/data/pNabrMMw/versions/cFIgbO20/ae2wtlib-26.1.3-beta.jar",
+      "origem_url": "modrinth",
+      "deps": [
+        {
+          "de": "ae2wtlib",
+          "modId": "ae2wtlib_api",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1.3-beta]"
+        },
+        {
+          "de": "ae2wtlib",
+          "modId": "ae2",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1.10-beta,27.0.0)"
+        },
+        {
+          "de": "ae2wtlib",
+          "modId": "curios",
+          "tipo": "optional",
+          "lado": "BOTH",
+          "versao": "*"
+        }
+      ],
+      "embutidos": [
+        {
+          "arquivo": "de.mari_023.ae2wtlib_api-26.1.3-beta.jar",
+          "ids": [
+            "ae2wtlib_api"
+          ],
+          "versao": "26.1.3-beta",
+          "deps": [
+            {
+              "de": "ae2wtlib_api",
+              "modId": "neoforge",
+              "tipo": "required",
+              "lado": "BOTH",
+              "versao": "*"
+            },
+            {
+              "de": "ae2wtlib_api",
+              "modId": "minecraft",
+              "tipo": "required",
+              "lado": "BOTH",
+              "versao": "*"
+            },
+            {
+              "de": "ae2wtlib_api",
+              "modId": "ae2",
+              "tipo": "required",
+              "lado": "BOTH",
+              "versao": "[26.1.10-beta,27.0.0)"
+            }
+          ]
+        }
+      ],
+      "primeira_vez": "2026-12-01T18:55:21-03:00",
+      "projeto_modrinth": "applied-energistics-2-wireless-terminals"
     },
     {
       "nome": "AI-Improvements-26.1.1-0.5.4.jar",
@@ -372,6 +482,73 @@
         "Principal"
       ],
       "projeto_modrinth": "appleskin"
+    },
+    {
+      "nome": "appliedenergistics2-26.1.14-beta.jar",
+      "ids": [
+        "ae2"
+      ],
+      "versao": "26.1.14-beta",
+      "nome_exibicao": "Applied Energistics 2",
+      "sha256": "d9033d4c7b8d2db09b991cd9979ad5e31f80c7ed374df6054d181fb8f445b8f1",
+      "tamanho": 8400599,
+      "classificacao": "ambos",
+      "motivo_classificacao": "Modrinth: cliente required, servidor required",
+      "url": "https://cdn.modrinth.com/data/XxWD5pD3/versions/mpyl4AMr/appliedenergistics2-26.1.14-beta.jar",
+      "origem_url": "modrinth",
+      "deps": [
+        {
+          "de": "ae2",
+          "modId": "neoforge",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1.2.21-beta,)"
+        },
+        {
+          "de": "ae2",
+          "modId": "minecraft",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1.2]"
+        },
+        {
+          "de": "ae2",
+          "modId": "guideme",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1.17-beta,)"
+        },
+        {
+          "de": "ae2",
+          "modId": "emi",
+          "tipo": "optional",
+          "lado": "BOTH",
+          "versao": ""
+        },
+        {
+          "de": "ae2",
+          "modId": "jei",
+          "tipo": "optional",
+          "lado": "BOTH",
+          "versao": "[29.5.0.26,)"
+        },
+        {
+          "de": "ae2",
+          "modId": "jade",
+          "tipo": "optional",
+          "lado": "BOTH",
+          "versao": "[26.0.0,)"
+        },
+        {
+          "de": "ae2",
+          "modId": "vanillafix",
+          "tipo": "discouraged",
+          "lado": "BOTH",
+          "versao": ""
+        }
+      ],
+      "primeira_vez": "2026-12-01T18:55:21-03:00",
+      "projeto_modrinth": "ae2"
     },
     {
       "nome": "archers-neoforge-3.1.3.002+26.1.2.jar",
@@ -2314,6 +2491,52 @@
         "INICIAL",
         "Principal"
       ]
+    },
+    {
+      "nome": "chunkloaders-1.2.9-neoforge-mc26.1.jar",
+      "ids": [
+        "chunkloaders"
+      ],
+      "versao": "1.2.9",
+      "nome_exibicao": "Chunk Loaders",
+      "sha256": "2c0563c7ca33abd9aa6f48469bc60f6ddef82080f377f486dfacb7c0ce034c3a",
+      "tamanho": 156041,
+      "classificacao": "ambos",
+      "motivo_classificacao": "Modrinth: cliente required, servidor required",
+      "url": "https://cdn.modrinth.com/data/t1VgucWo/versions/Iy64Jptk/chunkloaders-1.2.9-neoforge-mc26.1.jar",
+      "origem_url": "modrinth",
+      "deps": [
+        {
+          "de": "chunkloaders",
+          "modId": "neoforge",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "*"
+        },
+        {
+          "de": "chunkloaders",
+          "modId": "minecraft",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1,26.2)"
+        },
+        {
+          "de": "chunkloaders",
+          "modId": "supermartijn642corelib",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[1.1.17,1.2.0)"
+        },
+        {
+          "de": "chunkloaders",
+          "modId": "supermartijn642configlib",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[1.1.6,)"
+        }
+      ],
+      "primeira_vez": "2026-12-01T18:55:21-03:00",
+      "projeto_modrinth": "chunk-loaders"
     },
     {
       "nome": "Chunky-NeoForge-1.5.66.jar",
@@ -6824,7 +7047,10 @@
           "versao": "[15.0.0,)"
         }
       ],
-      "primeira_vez": "2026-12-01T18:53:45-03:00"
+      "primeira_vez": "2026-12-01T18:53:45-03:00",
+      "modpacks": [
+        "VANILLA"
+      ]
     },
     {
       "nome": "lootr-neoforge-26.1.2-1.23.38.123.jar",
@@ -7064,6 +7290,52 @@
         "VANILLA"
       ],
       "projeto_modrinth": "medieval-buildings-nether-edition"
+    },
+    {
+      "nome": "merequester-neoforge-26.1.2-1.5.2.jar",
+      "ids": [
+        "merequester"
+      ],
+      "versao": "26.1.2-1.5.2",
+      "nome_exibicao": "ME Requester",
+      "sha256": "88b4c977cf9785fe1be619c4e35baa8cd855ed2402258fad984b780700677a00",
+      "tamanho": 187542,
+      "classificacao": "ambos",
+      "motivo_classificacao": "Modrinth: cliente required, servidor required",
+      "url": "https://cdn.modrinth.com/data/E6BFl96N/versions/JOuKE4W4/merequester-neoforge-26.1.2-1.5.2.jar",
+      "origem_url": "modrinth",
+      "deps": [
+        {
+          "de": "merequester",
+          "modId": "neoforge",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1.2.81,)"
+        },
+        {
+          "de": "merequester",
+          "modId": "minecraft",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1.2,)"
+        },
+        {
+          "de": "merequester",
+          "modId": "ae2",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1.10-beta,)"
+        },
+        {
+          "de": "merequester",
+          "modId": "ae2wtlib",
+          "tipo": "optional",
+          "lado": "BOTH",
+          "versao": "[26.1.1-beta,)"
+        }
+      ],
+      "primeira_vez": "2026-12-01T18:55:21-03:00",
+      "projeto_modrinth": "merequester"
     },
     {
       "nome": "midnightlib-neoforge-1.10.0+26.1.jar",
@@ -8002,6 +8274,66 @@
         "Principal"
       ],
       "projeto_modrinth": "paladins-and-priests"
+    },
+    {
+      "nome": "pipez-neoforge-1.2.31+26.1.2.jar",
+      "ids": [
+        "pipez"
+      ],
+      "versao": "1.2.31+26.1.2",
+      "nome_exibicao": "Pipez",
+      "sha256": "f477c14c7fc5f7080aa3dee11899fc9fc52c3b00a28eaffb81023371df42324e",
+      "tamanho": 455657,
+      "classificacao": "ambos",
+      "motivo_classificacao": "Modrinth: cliente required, servidor required",
+      "url": "https://cdn.modrinth.com/data/iRmWy6ga/versions/1hVEeHBs/pipez-neoforge-1.2.31%2B26.1.2.jar",
+      "origem_url": "modrinth",
+      "deps": [
+        {
+          "de": "pipez",
+          "modId": "neoforge",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1.2.43-beta,)"
+        },
+        {
+          "de": "pipez",
+          "modId": "minecraft",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1.2,26.2)"
+        },
+        {
+          "de": "pipez",
+          "modId": "mekanism",
+          "tipo": "optional",
+          "lado": "BOTH",
+          "versao": "[1.21.1-10.7.3.59,)"
+        },
+        {
+          "de": "pipez",
+          "modId": "jei",
+          "tipo": "optional",
+          "lado": "BOTH",
+          "versao": "*"
+        },
+        {
+          "de": "pipez",
+          "modId": "theoneprobe",
+          "tipo": "optional",
+          "lado": "BOTH",
+          "versao": "*"
+        },
+        {
+          "de": "pipez",
+          "modId": "jade",
+          "tipo": "optional",
+          "lado": "BOTH",
+          "versao": "*"
+        }
+      ],
+      "primeira_vez": "2026-12-01T18:55:21-03:00",
+      "projeto_modrinth": "pipez"
     },
     {
       "nome": "pjassistir-1.0.0.jar",
@@ -10452,6 +10784,22 @@
         "INICIAL",
         "Principal"
       ],
+      "projeto_modrinth": "true-ending"
+    },
+    {
+      "nome": "tru.e-ending-1.1.4d.jar",
+      "ids": [
+        "mr_limesplatus_ending"
+      ],
+      "versao": "1-v1.1.4d",
+      "nome_exibicao": "True Ending: Ender Dragon Overhaul",
+      "sha256": "b1c02ad08d55bec6eb197a43325429b36799058ffc2d1ad389955b990fffd03e",
+      "tamanho": 5564356,
+      "classificacao": "ambos",
+      "motivo_classificacao": "Modrinth: cliente optional, servidor required",
+      "url": "https://cdn.modrinth.com/data/MCnBYP0b/versions/A6RPFMyf/tru.e-ending-1.1.4d.jar",
+      "origem_url": "modrinth",
+      "primeira_vez": "2026-12-01T18:55:21-03:00",
       "projeto_modrinth": "true-ending"
     },
     {
