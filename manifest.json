@@ -572,6 +572,15 @@
       ]
     },
     {
+      "nome": "oritech_pb_processing-1.0.0-neoforge-26.1.2.jar",
+      "tamanho": 281961,
+      "sha256": "467bfffe7a3cfde98bebcd16dd9fea6600c116006e2c725ef955d3a60f49495e",
+      "url": "https://edge.forgecdn.net/files/9958/738/oritech_pb_processing-1.0.0-neoforge-26.1.2.jar",
+      "ids": [
+        "oritech_pb_processing"
+      ]
+    },
+    {
       "nome": "packetfixer-neoforge-3.3.4-26.1.jar",
       "tamanho": 29133,
       "sha256": "20b292a42573995efb6b1842114476dd934c3b8edfe478a0af3327a21419c69a",
