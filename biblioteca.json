@@ -1,6 +1,6 @@
 {
   "descricao": "Cadastro permanente de todos os mods que ja passaram pelo servidor PJ.",
-  "total": 211,
+  "total": 212,
   "mods": [
     {
       "nome": "[Neoforge]ctov-26-1-4.0.1.jar",
@@ -8404,6 +8404,51 @@
         "VANILLA"
       ],
       "projeto_modrinth": "oritech"
+    },
+    {
+      "nome": "oritech_pb_processing-1.0.0-neoforge-26.1.2.jar",
+      "ids": [
+        "oritech_pb_processing"
+      ],
+      "versao": "1.0.0+neoforge-26.1.2",
+      "nome_exibicao": "Oritech: Productive Bees Processing",
+      "sha256": "467bfffe7a3cfde98bebcd16dd9fea6600c116006e2c725ef955d3a60f49495e",
+      "tamanho": 281961,
+      "classificacao": "ambos",
+      "motivo_classificacao": "na duvida, vai para o cliente (mais seguro do que faltar)",
+      "url": "https://edge.forgecdn.net/files/9958/738/oritech_pb_processing-1.0.0-neoforge-26.1.2.jar",
+      "origem_url": "curseforge",
+      "deps": [
+        {
+          "de": "oritech_pb_processing",
+          "modId": "neoforge",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1.2,26.2)"
+        },
+        {
+          "de": "oritech_pb_processing",
+          "modId": "minecraft",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1.2,26.2)"
+        },
+        {
+          "de": "oritech_pb_processing",
+          "modId": "oritech",
+          "tipo": "optional",
+          "lado": "BOTH",
+          "versao": "[0,)"
+        },
+        {
+          "de": "oritech_pb_processing",
+          "modId": "productivebees",
+          "tipo": "optional",
+          "lado": "BOTH",
+          "versao": "[26.1.2,)"
+        }
+      ],
+      "primeira_vez": "2026-12-02T22:09:20-03:00"
     },
     {
       "nome": "packetfixer-neoforge-3.3.4-26.1.jar",
