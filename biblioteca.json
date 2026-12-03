@@ -8448,7 +8448,10 @@
           "versao": "[26.1.2,)"
         }
       ],
-      "primeira_vez": "2026-12-02T22:09:20-03:00"
+      "primeira_vez": "2026-12-02T22:09:20-03:00",
+      "modpacks": [
+        "VANILLA"
+      ]
     },
     {
       "nome": "packetfixer-neoforge-3.3.4-26.1.jar",
