@@ -39,6 +39,9 @@
         }
       ],
       "primeira_vez": "2026-12-01T19:44:39-03:00",
+      "modpacks": [
+        "VANILLA"
+      ],
       "projeto_modrinth": "ct-overhaul-village"
     },
     {
@@ -7124,6 +7127,9 @@
         }
       ],
       "primeira_vez": "2026-12-01T19:44:39-03:00",
+      "modpacks": [
+        "VANILLA"
+      ],
       "projeto_modrinth": "lithostitched"
     },
     {
