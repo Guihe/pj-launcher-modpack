@@ -1,6 +1,6 @@
 {
   "descricao": "Cadastro permanente de todos os mods que ja passaram pelo servidor PJ.",
-  "total": 212,
+  "total": 216,
   "mods": [
     {
       "nome": "[Neoforge]ctov-26-1-4.0.1.jar",
@@ -126,6 +126,52 @@
       "projeto_modrinth": "achievements-optimizer"
     },
     {
+      "nome": "ae2importexportcard-26.1.2-2.3.1.jar",
+      "ids": [
+        "ae2importexportcard"
+      ],
+      "versao": "26.1.2-2.3.1",
+      "nome_exibicao": "AE2 Import Export Card",
+      "sha256": "4edabdd02315bdc7bae73bf9ac122642e52ac0fc3f8c759642d5c2768a18d6a1",
+      "tamanho": 480657,
+      "classificacao": "ambos",
+      "motivo_classificacao": "Modrinth: cliente required, servidor required",
+      "url": "https://cdn.modrinth.com/data/qelfSMnn/versions/PzoCyPgs/ae2importexportcard-26.1.2-2.3.1.jar",
+      "origem_url": "modrinth",
+      "deps": [
+        {
+          "de": "ae2importexportcard",
+          "modId": "ae2",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1.6-alpha,)"
+        },
+        {
+          "de": "ae2importexportcard",
+          "modId": "neoforge",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1.2.10-beta,)"
+        },
+        {
+          "de": "ae2importexportcard",
+          "modId": "minecraft",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1.2,)"
+        },
+        {
+          "de": "ae2importexportcard",
+          "modId": "curios",
+          "tipo": "optional",
+          "lado": "BOTH",
+          "versao": "[15.0.0,16)"
+        }
+      ],
+      "primeira_vez": "2026-12-03T12:51:59-03:00",
+      "projeto_modrinth": "ae2-import-export-card"
+    },
+    {
       "nome": "ae2omnicells-26.1.2-neoforge-1.1.7.jar",
       "ids": [
         "ae2omnicells"
@@ -240,6 +286,45 @@
         "VANILLA"
       ],
       "projeto_modrinth": "applied-energistics-2-wireless-terminals"
+    },
+    {
+      "nome": "aeinfinitybooster-neoforge-2.1.2+mc26.1.2.jar",
+      "ids": [
+        "aeinfinitybooster"
+      ],
+      "versao": "2.1.2",
+      "nome_exibicao": "AEInfinityBooster",
+      "sha256": "3dcff809222b233967f5ff965bf480a40d51c889720629d7c44a4615bff2be91",
+      "tamanho": 43405,
+      "classificacao": "ambos",
+      "motivo_classificacao": "Modrinth: cliente required, servidor required",
+      "url": "https://cdn.modrinth.com/data/VQhDBNs8/versions/16RcW9TO/aeinfinitybooster-neoforge-2.1.2%2Bmc26.1.2.jar",
+      "origem_url": "modrinth",
+      "deps": [
+        {
+          "de": "aeinfinitybooster",
+          "modId": "neoforge",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1.2,)"
+        },
+        {
+          "de": "aeinfinitybooster",
+          "modId": "minecraft",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1.2]"
+        },
+        {
+          "de": "aeinfinitybooster",
+          "modId": "ae2",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1.9-alpha,)"
+        }
+      ],
+      "primeira_vez": "2026-12-03T12:51:59-03:00",
+      "projeto_modrinth": "aeinfinitybooster"
     },
     {
       "nome": "AI-Improvements-26.1.1-0.5.4.jar",
@@ -6230,6 +6315,44 @@
       "projeto_modrinth": "the-graveyard-fabric"
     },
     {
+      "nome": "growthacceleratortiers-2.0.0+26.1.2.jar",
+      "ids": [
+        "growthacceleratortiers"
+      ],
+      "versao": "2.0.0",
+      "nome_exibicao": "Growth Accelerator Tiers",
+      "sha256": "3cc8dfbc7e6e37c5c627513fd7ec699f0e0860f26543dff0d4ad06a0ef4f61a6",
+      "tamanho": 150923,
+      "classificacao": "ambos",
+      "motivo_classificacao": "adiciona texturas/modelos/idiomas (blocos, itens ou entidades)",
+      "url": "https://edge.forgecdn.net/files/8846/882/growthacceleratortiers-2.0.0%2b26.1.2.jar",
+      "origem_url": "curseforge",
+      "deps": [
+        {
+          "de": "growthacceleratortiers",
+          "modId": "neoforge",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1.2.107,)"
+        },
+        {
+          "de": "growthacceleratortiers",
+          "modId": "minecraft",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1.2]"
+        },
+        {
+          "de": "growthacceleratortiers",
+          "modId": "ae2",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1.11-beta,)"
+        }
+      ],
+      "primeira_vez": "2026-12-03T12:51:59-03:00"
+    },
+    {
       "nome": "guideme-26.1.17-beta.jar",
       "ids": [
         "guideme"
@@ -9453,6 +9576,59 @@
         "VANILLA"
       ],
       "projeto_modrinth": "rechiseled"
+    },
+    {
+      "nome": "rechiseledae-1.0.1-neoforge-mc26.1.jar",
+      "ids": [
+        "rechiseledae"
+      ],
+      "versao": "1.0.1",
+      "nome_exibicao": "Rechiseled: Applied Energistics 2",
+      "sha256": "1f8747363726a7c01680d4fab7d39cec059e7001681424150d31d3105112af0d",
+      "tamanho": 923465,
+      "classificacao": "ambos",
+      "motivo_classificacao": "Modrinth: cliente unknown, servidor unknown",
+      "url": "https://cdn.modrinth.com/data/1Tpwnc5h/versions/ybi2wdmx/rechiseledae-1.0.1-neoforge-mc26.1.jar",
+      "origem_url": "modrinth",
+      "deps": [
+        {
+          "de": "rechiseledae",
+          "modId": "neoforge",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "*"
+        },
+        {
+          "de": "rechiseledae",
+          "modId": "minecraft",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1,26.2)"
+        },
+        {
+          "de": "rechiseledae",
+          "modId": "supermartijn642corelib",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": ">=1.1.20 <1.2.0"
+        },
+        {
+          "de": "rechiseledae",
+          "modId": "rechiseled",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": ">=1.2.0"
+        },
+        {
+          "de": "rechiseledae",
+          "modId": "ae2",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "*"
+        }
+      ],
+      "primeira_vez": "2026-12-03T12:51:59-03:00",
+      "projeto_modrinth": "rechiseled-applied-energistics-2"
     },
     {
       "nome": "refurbished_furniture-neoforge-26.1.2-1.0.23.jar",
