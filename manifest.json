@@ -5,6 +5,15 @@
   "modpack": "VANILLA",
   "mods": [
     {
+      "nome": "ae2importexportcard-26.1.2-2.3.1.jar",
+      "tamanho": 480657,
+      "sha256": "4edabdd02315bdc7bae73bf9ac122642e52ac0fc3f8c759642d5c2768a18d6a1",
+      "url": "https://cdn.modrinth.com/data/qelfSMnn/versions/PzoCyPgs/ae2importexportcard-26.1.2-2.3.1.jar",
+      "ids": [
+        "ae2importexportcard"
+      ]
+    },
+    {
       "nome": "ae2omnicells-26.1.2-neoforge-1.1.7.jar",
       "tamanho": 908364,
       "sha256": "502e3d60c9010c7402277d8d101838ba5edbec0e169eb601e8e6ce4d5ee123f1",
@@ -20,6 +29,15 @@
       "url": "https://cdn.modrinth.com/data/pNabrMMw/versions/cFIgbO20/ae2wtlib-26.1.3-beta.jar",
       "ids": [
         "ae2wtlib"
+      ]
+    },
+    {
+      "nome": "aeinfinitybooster-neoforge-2.1.2+mc26.1.2.jar",
+      "tamanho": 43405,
+      "sha256": "3dcff809222b233967f5ff965bf480a40d51c889720629d7c44a4615bff2be91",
+      "url": "https://cdn.modrinth.com/data/VQhDBNs8/versions/16RcW9TO/aeinfinitybooster-neoforge-2.1.2%2Bmc26.1.2.jar",
+      "ids": [
+        "aeinfinitybooster"
       ]
     },
     {
@@ -356,6 +374,15 @@
       ]
     },
     {
+      "nome": "growthacceleratortiers-2.0.0+26.1.2.jar",
+      "tamanho": 150923,
+      "sha256": "3cc8dfbc7e6e37c5c627513fd7ec699f0e0860f26543dff0d4ad06a0ef4f61a6",
+      "url": "https://edge.forgecdn.net/files/8846/882/growthacceleratortiers-2.0.0%2b26.1.2.jar",
+      "ids": [
+        "growthacceleratortiers"
+      ]
+    },
+    {
       "nome": "guideme-26.1.17-beta.jar",
       "tamanho": 5213112,
       "sha256": "613a11017cb843e424d5021161d21adff955de26dde508c126933c7a5d53ced0",
@@ -686,6 +713,15 @@
       "url": "https://raw.githubusercontent.com/Guihe/pj-launcher-modpack/main/mods/rechiseled-1.2.6-neoforge-mc26.1.jar",
       "ids": [
         "rechiseled"
+      ]
+    },
+    {
+      "nome": "rechiseledae-1.0.1-neoforge-mc26.1.jar",
+      "tamanho": 923465,
+      "sha256": "1f8747363726a7c01680d4fab7d39cec059e7001681424150d31d3105112af0d",
+      "url": "https://cdn.modrinth.com/data/1Tpwnc5h/versions/ybi2wdmx/rechiseledae-1.0.1-neoforge-mc26.1.jar",
+      "ids": [
+        "rechiseledae"
       ]
     },
     {
