@@ -6557,7 +6557,10 @@
           "versao": "[9.5.1,)"
         }
       ],
-      "primeira_vez": "2026-12-04T14:32:20-03:00"
+      "primeira_vez": "2026-12-04T14:32:20-03:00",
+      "modpacks": [
+        "VANILLA"
+      ]
     },
     {
       "nome": "i113w_camera_lib-2612-0.0.1-alpha1.jar",
