@@ -169,6 +169,9 @@
         }
       ],
       "primeira_vez": "2026-12-03T12:51:59-03:00",
+      "modpacks": [
+        "VANILLA"
+      ],
       "projeto_modrinth": "ae2-import-export-card"
     },
     {
@@ -324,6 +327,9 @@
         }
       ],
       "primeira_vez": "2026-12-03T12:51:59-03:00",
+      "modpacks": [
+        "VANILLA"
+      ],
       "projeto_modrinth": "aeinfinitybooster"
     },
     {
@@ -6350,7 +6356,10 @@
           "versao": "[26.1.11-beta,)"
         }
       ],
-      "primeira_vez": "2026-12-03T12:51:59-03:00"
+      "primeira_vez": "2026-12-03T12:51:59-03:00",
+      "modpacks": [
+        "VANILLA"
+      ]
     },
     {
       "nome": "guideme-26.1.17-beta.jar",
@@ -9628,6 +9637,9 @@
         }
       ],
       "primeira_vez": "2026-12-03T12:51:59-03:00",
+      "modpacks": [
+        "VANILLA"
+      ],
       "projeto_modrinth": "rechiseled-applied-energistics-2"
     },
     {
