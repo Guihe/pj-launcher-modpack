@@ -1,6 +1,6 @@
 {
   "descricao": "Cadastro permanente de todos os mods que ja passaram pelo servidor PJ.",
-  "total": 216,
+  "total": 220,
   "mods": [
     {
       "nome": "[Neoforge]ctov-26-1-4.0.1.jar",
@@ -3830,6 +3830,38 @@
       "projeto_modrinth": "dawn-of-time"
     },
     {
+      "nome": "deimos-26.1.2-neoforge-2.8.jar",
+      "ids": [
+        "deimos"
+      ],
+      "versao": "2.8",
+      "nome_exibicao": "Deimos",
+      "sha256": "fe22d28ec7bf2b6efafc1fc5f2cd03050491713dc83bf608f416f93957715cd1",
+      "tamanho": 48959,
+      "classificacao": "ambos",
+      "motivo_classificacao": "Modrinth: cliente optional, servidor optional",
+      "url": "https://cdn.modrinth.com/data/WQaxNzFg/versions/hD3nK4Ky/deimos-26.1.2-neoforge-2.8.jar",
+      "origem_url": "modrinth",
+      "deps": [
+        {
+          "de": "deimos",
+          "modId": "neoforge",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[4,)"
+        },
+        {
+          "de": "deimos",
+          "modId": "minecraft",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1, 27)"
+        }
+      ],
+      "primeira_vez": "2026-12-04T14:29:40-03:00",
+      "projeto_modrinth": "deimos"
+    },
+    {
       "nome": "disconnect-packet-fix-neoforge-2.1.1.jar",
       "ids": [
         "disconnect_packet_fix"
@@ -3915,6 +3947,73 @@
         "VANILLA"
       ],
       "projeto_modrinth": "dynamic-fps"
+    },
+    {
+      "nome": "dynamiclantern-2.0.0-mc26.1.2-neoforge.jar",
+      "ids": [
+        "dynamiclantern"
+      ],
+      "versao": "2.0.0-mc26.1.2",
+      "nome_exibicao": "Dynamic Lantern",
+      "sha256": "7f1e9ccd7d04709cc6e414261bc0999332cc8e3a5444a3cb79513528a8dae2f7",
+      "tamanho": 947087,
+      "classificacao": "ambos",
+      "motivo_classificacao": "adiciona texturas/modelos/idiomas (blocos, itens ou entidades)",
+      "url": "https://edge.forgecdn.net/files/8923/147/dynamiclantern-2.0.0-mc26.1.2-neoforge.jar",
+      "origem_url": "curseforge",
+      "deps": [
+        {
+          "de": "dynamiclantern",
+          "modId": "minecraft",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1.2,26.2)"
+        },
+        {
+          "de": "dynamiclantern",
+          "modId": "neoforge",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1.2.109,)"
+        },
+        {
+          "de": "dynamiclantern",
+          "modId": "architectury",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[20.0.4,)"
+        },
+        {
+          "de": "dynamiclantern",
+          "modId": "curios",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[15.0.0,)"
+        }
+      ],
+      "embutidos": [
+        {
+          "arquivo": "core-3.6.7.jar",
+          "ids": [],
+          "versao": "",
+          "deps": []
+        },
+        {
+          "arquivo": "toml-3.6.7.jar",
+          "ids": [],
+          "versao": "",
+          "deps": []
+        },
+        {
+          "arquivo": "mixinextras-neoforge-0.5.5.jar",
+          "ids": [
+            "mixinextras.neoforge"
+          ],
+          "versao": "",
+          "deps": []
+        }
+      ],
+      "primeira_vez": "2026-12-04T14:29:40-03:00"
     },
     {
       "nome": "emotecraft-borrow-their-emote-1.0.2+26.1+neoforge.jar",
@@ -7087,6 +7186,45 @@
       "projeto_modrinth": "krypton-fnp"
     },
     {
+      "nome": "laserbridges-26.1.2-neoforge-6.3.jar",
+      "ids": [
+        "laserbridges"
+      ],
+      "versao": "6.3",
+      "nome_exibicao": "Laser Bridges",
+      "sha256": "ae58ee8e5e8df5f1d3f41ed464ce789aa43c937e2e0268335006cec5cd52fb4f",
+      "tamanho": 212233,
+      "classificacao": "ambos",
+      "motivo_classificacao": "Modrinth: cliente required, servidor required",
+      "url": "https://cdn.modrinth.com/data/wz31BboV/versions/hYxFyk2Z/laserbridges-26.1.2-neoforge-6.3.jar",
+      "origem_url": "modrinth",
+      "deps": [
+        {
+          "de": "laserbridges",
+          "modId": "neoforge",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[4,)"
+        },
+        {
+          "de": "laserbridges",
+          "modId": "minecraft",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1, 27)"
+        },
+        {
+          "de": "laserbridges",
+          "modId": "deimos",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "1"
+        }
+      ],
+      "primeira_vez": "2026-12-04T14:29:40-03:00",
+      "projeto_modrinth": "laser-bridges-and-doors"
+    },
+    {
       "nome": "launchpad-1.10.2+26.1.2-full.jar",
       "ids": [
         "launchpad"
@@ -7532,6 +7670,38 @@
         "VANILLA"
       ],
       "projeto_modrinth": "mastercutter"
+    },
+    {
+      "nome": "mechtrowel-1.3.1.jar",
+      "ids": [
+        "mechtrowel"
+      ],
+      "versao": "1.3.1",
+      "nome_exibicao": "Mech Trowel",
+      "sha256": "611c5a374ac2bcafa6ab7c9eb59b1e36e66938d0261b414bf1f4978c9ea9628b",
+      "tamanho": 365439,
+      "classificacao": "ambos",
+      "motivo_classificacao": "Modrinth: cliente required, servidor required",
+      "url": "https://cdn.modrinth.com/data/nqFNRALS/versions/k6ZwrazI/mechtrowel-1.3.1.jar",
+      "origem_url": "modrinth",
+      "deps": [
+        {
+          "de": "mechtrowel",
+          "modId": "neoforge",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1.0,)"
+        },
+        {
+          "de": "mechtrowel",
+          "modId": "minecraft",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1.0, 27)"
+        }
+      ],
+      "primeira_vez": "2026-12-04T14:29:40-03:00",
+      "projeto_modrinth": "mech-trowel"
     },
     {
       "nome": "medieval_buildings-neoforge-26.1.2-1.2.0.jar",
