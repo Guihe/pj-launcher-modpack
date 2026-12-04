@@ -392,6 +392,15 @@
       ]
     },
     {
+      "nome": "hellims_elytra_slot-26.1.2-neoforge-0.1.0.jar",
+      "tamanho": 18194,
+      "sha256": "10c0c4c046252ebca6c1c45ccfada74bc16de22c996ef322975628d8552340d8",
+      "url": "https://github.com/Guihe/pj-launcher-modpack/releases/download/biblioteca/hellims_elytra_slot-26.1.2-neoforge-0.1.0.jar",
+      "ids": [
+        "hellims_elytra_slot"
+      ]
+    },
+    {
       "nome": "ImmediatelyFast-NeoForge-1.15.3+26.1.jar",
       "tamanho": 312276,
       "sha256": "0d95ed9cb59f134e49cf123d90f3f96b28407e91fe31f515109ccf6cd7797344",
