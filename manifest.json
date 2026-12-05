@@ -905,6 +905,15 @@
       ]
     },
     {
+      "nome": "visceral-pj.jar",
+      "tamanho": 160319,
+      "sha256": "7591fd40581422fb29a9c0835b1347013fabfd6473e4cd096aaa35a978560ae6",
+      "url": "https://github.com/Guihe/pj-launcher-modpack/releases/download/biblioteca/visceral-pj.jar",
+      "ids": [
+        "visceral_combat"
+      ]
+    },
+    {
       "nome": "Visible Traders-2.4.0-universal.jar",
       "tamanho": 57426,
       "sha256": "f276224a82aaa4310febbe6dfe31747585073c2bef9eb3796e2874a25bdc9c6b",
