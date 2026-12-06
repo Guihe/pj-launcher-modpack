@@ -1,6 +1,6 @@
 {
   "descricao": "Cadastro permanente de todos os mods que ja passaram pelo servidor PJ.",
-  "total": 222,
+  "total": 223,
   "mods": [
     {
       "nome": "[Neoforge]ctov-26-1-4.0.1.jar",
@@ -1302,6 +1302,72 @@
         "VANILLA"
       ],
       "projeto_modrinth": "balm"
+    },
+    {
+      "nome": "better-mob-combat-pj.jar",
+      "ids": [
+        "better_mob_combat_reimagined"
+      ],
+      "versao": "1.1.23+26.1.2-pj",
+      "nome_exibicao": "Better Mob Combat: Reimagined",
+      "sha256": "4d654096c2e18500a20e1c63ead6f20451cc129453cc5c9668a3c0af3b6edc44",
+      "tamanho": 86351,
+      "classificacao": "ambos",
+      "motivo_classificacao": "na duvida, vai para o cliente (mais seguro do que faltar)",
+      "url": "https://github.com/Guihe/pj-launcher-modpack/releases/download/biblioteca/better-mob-combat-pj.jar",
+      "origem_url": "github-release",
+      "deps": [
+        {
+          "de": "better_mob_combat_reimagined",
+          "modId": "neoforge",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1,)"
+        },
+        {
+          "de": "better_mob_combat_reimagined",
+          "modId": "minecraft",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1.2]"
+        },
+        {
+          "de": "better_mob_combat_reimagined",
+          "modId": "bettercombat",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[3.2,4)"
+        },
+        {
+          "de": "better_mob_combat_reimagined",
+          "modId": "player_animation_library",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[1.2,)"
+        },
+        {
+          "de": "better_mob_combat_reimagined",
+          "modId": "cloth_config",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1,)"
+        },
+        {
+          "de": "better_mob_combat_reimagined",
+          "modId": "entity_texture_features",
+          "tipo": "optional",
+          "lado": "CLIENT",
+          "versao": "[7.1,)"
+        },
+        {
+          "de": "better_mob_combat_reimagined",
+          "modId": "entity_model_features",
+          "tipo": "optional",
+          "lado": "CLIENT",
+          "versao": "[3.0.6,)"
+        }
+      ],
+      "primeira_vez": "2026-12-06T16:08:41-03:00"
     },
     {
       "nome": "better_lib-neoforge-26.1-2.1.3.jar",
@@ -11843,7 +11909,10 @@
           "versao": "[26.1,)"
         }
       ],
-      "primeira_vez": "2026-12-05T20:07:57-03:00"
+      "primeira_vez": "2026-12-05T20:07:57-03:00",
+      "modpacks": [
+        "VANILLA"
+      ]
     },
     {
       "nome": "Visible Traders-2.4.0-universal.jar",
