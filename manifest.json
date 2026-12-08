@@ -766,6 +766,15 @@
       ]
     },
     {
+      "nome": "pjhud-1.0.0+26.1.2.jar",
+      "tamanho": 145107,
+      "sha256": "5f3e0956b2fc50d48aada2d22f7cd0fc248fd1f889839974a203127518079c6f",
+      "url": "https://github.com/Guihe/pj-launcher-modpack/releases/download/biblioteca/pjhud-1.0.0%2B26.1.2.jar",
+      "ids": [
+        "pjhud"
+      ]
+    },
+    {
       "nome": "PlacablePlants-Expanded-NeoForge-26.1.x-v1.2.0.jar",
       "tamanho": 117721,
       "sha256": "4afda4535bc22b5b3830c3eea799cc4311083769d4f2f9351f90864fde350f32",
