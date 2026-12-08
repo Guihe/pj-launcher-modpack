@@ -811,15 +811,6 @@
       ]
     },
     {
-      "nome": "polymorph_plus-neoforge-1.5.1+26.1.2.jar",
-      "tamanho": 320817,
-      "sha256": "5f03f6dcb331be26472d9a0bf4e8917f03c79613225d7336f0252bfe42663d9b",
-      "url": "https://cdn.modrinth.com/data/3uT4J18I/versions/6FFBbkwf/polymorph_plus-neoforge-1.5.1%2B26.1.2.jar",
-      "ids": [
-        "polymorph_plus"
-      ]
-    },
-    {
       "nome": "productivebees-26.1.2-15.6.0.jar",
       "tamanho": 5911138,
       "sha256": "0e44d4250f964550bae17f49971cdbb3ada01f7b92e68e34ffad8dd06d76b20f",
