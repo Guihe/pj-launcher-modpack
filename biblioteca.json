@@ -7345,8 +7345,8 @@
       "nome_exibicao": "Konkrete",
       "sha256": "f06e5919536b38e209af0455ba765e2f9dbbfd9b2e23ff83e62b3c8da07dd0ea",
       "tamanho": 612182,
-      "classificacao": "ambos",
-      "motivo_classificacao": "Modrinth: cliente optional, servidor optional",
+      "classificacao": "cliente",
+      "motivo_classificacao": "definido manualmente",
       "url": "https://cdn.modrinth.com/data/J81TRJWm/versions/S3KyS0Na/konkrete_neoforge_1.10.1_MC_26.1.1.jar",
       "origem_url": "modrinth",
       "deps": [
