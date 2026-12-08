@@ -185,6 +185,15 @@
       ]
     },
     {
+      "nome": "collective-26.1.2-8.88.jar",
+      "tamanho": 1663670,
+      "sha256": "fa89467a6ac887215b90b4023f57b02e33fefc37a4ae0fcf32b397ad8d66f61d",
+      "url": "https://cdn.modrinth.com/data/e0M1UDsY/versions/tr2A8pin/collective-26.1.2-8.88.jar",
+      "ids": [
+        "collective"
+      ]
+    },
+    {
       "nome": "connectedglass-1.1.14-neoforge-mc26.1.jar",
       "tamanho": 829553,
       "sha256": "aabeee7f40a7118f25a343480534c2614665d1cdc09890054e6d1eb785965b1c",
@@ -410,6 +419,15 @@
       ]
     },
     {
+      "nome": "icys-better-horses-2.0.0-26.1.2-neo.jar",
+      "tamanho": 2916116,
+      "sha256": "8a6e96aeffe6b428b0d2d39c29286a844544d7b510ea283aeb4d7d5eab774860",
+      "url": "https://cdn.modrinth.com/data/XlUm5I57/versions/MwAFSUSV/icys-better-horses-2.0.0-26.1.2-neo.jar",
+      "ids": [
+        "icys_better_horses"
+      ]
+    },
+    {
       "nome": "ImmediatelyFast-NeoForge-1.15.3+26.1.jar",
       "tamanho": 312276,
       "sha256": "0d95ed9cb59f134e49cf123d90f3f96b28407e91fe31f515109ccf6cd7797344",
@@ -587,6 +605,15 @@
       "url": "https://cdn.modrinth.com/data/nmDcB62a/versions/J49h1v4I/modernfix-neoforge-5.27.27%2Bmc26.1.2.jar",
       "ids": [
         "modernfix"
+      ]
+    },
+    {
+      "nome": "modonomicon-26.1.2-neoforge-2.25.0.jar",
+      "tamanho": 3558788,
+      "sha256": "50f9694f8cea844bc694729419a0b825a8a2391084262c970581742a08c22214",
+      "url": "https://cdn.modrinth.com/data/692GClaE/versions/C8kmbFXL/modonomicon-26.1.2-neoforge-2.25.0.jar",
+      "ids": [
+        "modonomicon"
       ]
     },
     {
