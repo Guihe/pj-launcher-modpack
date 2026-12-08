@@ -1,6 +1,6 @@
 {
   "descricao": "Cadastro permanente de todos os mods que ja passaram pelo servidor PJ.",
-  "total": 235,
+  "total": 236,
   "mods": [
     {
       "nome": "[Neoforge]ctov-26-1-4.0.1.jar",
@@ -9535,6 +9535,42 @@
         "INICIAL",
         "VANILLA"
       ]
+    },
+    {
+      "nome": "pjcavalosfix-1.0.0+26.1.2.jar",
+      "ids": [
+        "pjcavalosfix"
+      ],
+      "versao": "1.0.0+26.1.2",
+      "nome_exibicao": "PJ Cavalos Fix",
+      "sha256": "915f0e5060a1dea2d7419176b158fe347100536772e22fa2eba1aa591dec6ec4",
+      "tamanho": 3817,
+      "classificacao": "servidor",
+      "motivo_classificacao": "displayTest=IGNORE_ALL_VERSION e sem conteudo visual",
+      "deps": [
+        {
+          "de": "pjcavalosfix",
+          "modId": "neoforge",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1,)"
+        },
+        {
+          "de": "pjcavalosfix",
+          "modId": "minecraft",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1.2]"
+        },
+        {
+          "de": "pjcavalosfix",
+          "modId": "icys_better_horses",
+          "tipo": "optional",
+          "lado": "BOTH",
+          "versao": "[2,)"
+        }
+      ],
+      "primeira_vez": "2026-12-08T19:21:21-03:00"
     },
     {
       "nome": "pjefeitos-1.0.0.jar",
