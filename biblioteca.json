@@ -1,6 +1,6 @@
 {
   "descricao": "Cadastro permanente de todos os mods que ja passaram pelo servidor PJ.",
-  "total": 228,
+  "total": 231,
   "mods": [
     {
       "nome": "[Neoforge]ctov-26-1-4.0.1.jar",
@@ -3016,6 +3016,9 @@
         }
       ],
       "primeira_vez": "2026-12-07T23:14:43-03:00",
+      "modpacks": [
+        "VANILLA"
+      ],
       "projeto_modrinth": "collective"
     },
     {
@@ -4447,6 +4450,114 @@
         "Principal"
       ],
       "projeto_modrinth": "eternal-nether"
+    },
+    {
+      "nome": "fancymenu_neoforge_3.9.14_MC_26.1.2.jar",
+      "ids": [
+        "fancymenu"
+      ],
+      "versao": "3.9.14",
+      "nome_exibicao": "FancyMenu",
+      "sha256": "0571122e424767db8794b45fcf0c30f73012ca9d950f3a9c2d9315c5981f9d0a",
+      "tamanho": 26019235,
+      "classificacao": "ambos",
+      "motivo_classificacao": "Modrinth: cliente required, servidor optional",
+      "url": "https://cdn.modrinth.com/data/Wq5SjeWM/versions/gkIEo6K2/fancymenu_neoforge_3.9.14_MC_26.1.2.jar",
+      "origem_url": "modrinth",
+      "deps": [
+        {
+          "de": "fancymenu",
+          "modId": "konkrete",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[1.10.1,)"
+        },
+        {
+          "de": "fancymenu",
+          "modId": "melody",
+          "tipo": "required",
+          "lado": "CLIENT",
+          "versao": "[1.0.16,)"
+        },
+        {
+          "de": "fancymenu",
+          "modId": "findme",
+          "tipo": "optional",
+          "lado": "BOTH",
+          "versao": "[1.0.0,)"
+        },
+        {
+          "de": "fancymenu",
+          "modId": "rinku",
+          "tipo": "optional",
+          "lado": "CLIENT",
+          "versao": "[3.0.4,)"
+        },
+        {
+          "de": "fancymenu",
+          "modId": "drippyloadingscreen",
+          "tipo": "optional",
+          "lado": "BOTH",
+          "versao": "[3.0.0,)"
+        },
+        {
+          "de": "fancymenu",
+          "modId": "fancy_entity_renderer",
+          "tipo": "optional",
+          "lado": "CLIENT",
+          "versao": "[0.5.4,)"
+        },
+        {
+          "de": "fancymenu",
+          "modId": "watermedia",
+          "tipo": "optional",
+          "lado": "CLIENT",
+          "versao": "[3.0.0.22,)"
+        },
+        {
+          "de": "fancymenu",
+          "modId": "wm_binaries",
+          "tipo": "optional",
+          "lado": "CLIENT",
+          "versao": "[3.0.0.5,)"
+        },
+        {
+          "de": "fancymenu",
+          "modId": "neoforge",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1.2.78,)"
+        },
+        {
+          "de": "fancymenu",
+          "modId": "minecraft",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1.2,)"
+        }
+      ],
+      "embutidos": [
+        {
+          "arquivo": "japng-0.5.3.jar",
+          "ids": [],
+          "versao": "",
+          "deps": []
+        },
+        {
+          "arquivo": "animated-gif-lib-for-java-animated-gif-lib-1.7.jar",
+          "ids": [],
+          "versao": "",
+          "deps": []
+        },
+        {
+          "arquivo": "exp4j-0.4.8.jar",
+          "ids": [],
+          "versao": "",
+          "deps": []
+        }
+      ],
+      "primeira_vez": "2026-12-07T23:56:34-03:00",
+      "projeto_modrinth": "fancymenu"
     },
     {
       "nome": "fast-ip-ping-v1.0.12-mc26.1.2.jar",
@@ -6742,6 +6853,9 @@
         }
       ],
       "primeira_vez": "2026-12-07T23:14:43-03:00",
+      "modpacks": [
+        "VANILLA"
+      ],
       "projeto_modrinth": "icys-better-horses"
     },
     {
@@ -7218,6 +7332,38 @@
         "Principal"
       ],
       "projeto_modrinth": "katters-structures"
+    },
+    {
+      "nome": "konkrete_neoforge_1.10.1_MC_26.1.1.jar",
+      "ids": [
+        "konkrete"
+      ],
+      "versao": "1.10.1",
+      "nome_exibicao": "Konkrete",
+      "sha256": "f06e5919536b38e209af0455ba765e2f9dbbfd9b2e23ff83e62b3c8da07dd0ea",
+      "tamanho": 612182,
+      "classificacao": "ambos",
+      "motivo_classificacao": "Modrinth: cliente optional, servidor optional",
+      "url": "https://cdn.modrinth.com/data/J81TRJWm/versions/S3KyS0Na/konkrete_neoforge_1.10.1_MC_26.1.1.jar",
+      "origem_url": "modrinth",
+      "deps": [
+        {
+          "de": "konkrete",
+          "modId": "neoforge",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1.1.1-beta,)"
+        },
+        {
+          "de": "konkrete",
+          "modId": "minecraft",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1.1,)"
+        }
+      ],
+      "primeira_vez": "2026-12-07T23:56:34-03:00",
+      "projeto_modrinth": "konkrete"
     },
     {
       "nome": "KotlinLangForge-2.20.1-k2.4.21-3.1+neoforge.jar",
@@ -8013,6 +8159,38 @@
       "projeto_modrinth": "medieval-buildings-nether-edition"
     },
     {
+      "nome": "melody_neoforge_1.0.16_MC_26.1.1.jar",
+      "ids": [
+        "melody"
+      ],
+      "versao": "1.0.16",
+      "nome_exibicao": "Melody",
+      "sha256": "51d408e5e41b81e342a0267ed18297acbc6b3c9abd0df385c83f4655fb0b8c8c",
+      "tamanho": 47054,
+      "classificacao": "ambos",
+      "motivo_classificacao": "Modrinth: cliente unknown, servidor unknown",
+      "url": "https://cdn.modrinth.com/data/CVT4pFB2/versions/lKAVENRI/melody_neoforge_1.0.16_MC_26.1.1.jar",
+      "origem_url": "modrinth",
+      "deps": [
+        {
+          "de": "melody",
+          "modId": "neoforge",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1.1.1-beta,)"
+        },
+        {
+          "de": "melody",
+          "modId": "minecraft",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1.1,)"
+        }
+      ],
+      "primeira_vez": "2026-12-07T23:56:34-03:00",
+      "projeto_modrinth": "melody"
+    },
+    {
       "nome": "merequester-neoforge-26.1.2-1.5.2.jar",
       "ids": [
         "merequester"
@@ -8260,6 +8438,9 @@
         }
       ],
       "primeira_vez": "2026-12-07T23:14:43-03:00",
+      "modpacks": [
+        "VANILLA"
+      ],
       "projeto_modrinth": "modonomicon"
     },
     {
@@ -9971,6 +10152,9 @@
         }
       ],
       "primeira_vez": "2026-12-07T23:14:43-03:00",
+      "modpacks": [
+        "VANILLA"
+      ],
       "projeto_modrinth": "quick-paths"
     },
     {
