@@ -8173,8 +8173,8 @@
       "nome_exibicao": "Melody",
       "sha256": "51d408e5e41b81e342a0267ed18297acbc6b3c9abd0df385c83f4655fb0b8c8c",
       "tamanho": 47054,
-      "classificacao": "ambos",
-      "motivo_classificacao": "Modrinth: cliente unknown, servidor unknown",
+      "classificacao": "cliente",
+      "motivo_classificacao": "definido manualmente",
       "url": "https://cdn.modrinth.com/data/CVT4pFB2/versions/lKAVENRI/melody_neoforge_1.0.16_MC_26.1.1.jar",
       "origem_url": "modrinth",
       "deps": [
