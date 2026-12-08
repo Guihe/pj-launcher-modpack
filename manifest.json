@@ -802,6 +802,15 @@
       ]
     },
     {
+      "nome": "pjwaystones-1.0.0+26.1.2.jar",
+      "tamanho": 105985,
+      "sha256": "e0cc6f9c4920da59087db4bd4113bcd5daab5162dd95f953d43cfd514fa4eb92",
+      "url": "https://github.com/Guihe/pj-launcher-modpack/releases/download/biblioteca/pjwaystones-1.0.0%2B26.1.2.jar",
+      "ids": [
+        "pjwaystones"
+      ]
+    },
+    {
       "nome": "PlacablePlants-Expanded-NeoForge-26.1.x-v1.2.0.jar",
       "tamanho": 117721,
       "sha256": "4afda4535bc22b5b3830c3eea799cc4311083769d4f2f9351f90864fde350f32",
