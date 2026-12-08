@@ -262,6 +262,15 @@
       ]
     },
     {
+      "nome": "CreativeCore_NEOFORGE_v2.14.16_mc26.1.2.jar",
+      "tamanho": 1345477,
+      "sha256": "db2596754d9b1ae49997d57030dafe0cad47b07e00a1314ff3522c553c14b5bc",
+      "url": "https://raw.githubusercontent.com/Guihe/pj-launcher-modpack/main/mods/CreativeCore_NEOFORGE_v2.14.16_mc26.1.2.jar",
+      "ids": [
+        "creativecore"
+      ]
+    },
+    {
       "nome": "curios-neoforge-15.0.0+26.1.2.jar",
       "tamanho": 441630,
       "sha256": "ea1e92cd9dbfb93d2d363e2aced406a1749a4ed3e47bf06cce463903a99fd267",
@@ -781,6 +790,15 @@
       "url": "https://cdn.modrinth.com/data/ha1mEyJS/versions/edC6tpuF/PlayerAnimationLibMerged-1.2.10%2Bmc.26.1.jar",
       "ids": [
         "player_animation_library"
+      ]
+    },
+    {
+      "nome": "PlayerRevive_NEOFORGE_v2.1.2_mc26.1.2.jar",
+      "tamanho": 5305936,
+      "sha256": "08d530466939f1017fa5ae96fe9c520e12c68eceb76cffdef863131c9b3ac731",
+      "url": "https://raw.githubusercontent.com/Guihe/pj-launcher-modpack/main/mods/PlayerRevive_NEOFORGE_v2.1.2_mc26.1.2.jar",
+      "ids": [
+        "playerrevive"
       ]
     },
     {
