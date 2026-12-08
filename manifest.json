@@ -307,6 +307,15 @@
       ]
     },
     {
+      "nome": "dynamic-torches-5.5.jar",
+      "tamanho": 50885,
+      "sha256": "caeac2a22267ff8d327dc3ec88c01d81cc1473debc2a156ccfa7b9f7e1199fe9",
+      "url": "https://cdn.modrinth.com/data/AK1n0IqM/versions/ctHEjCTK/dynamic-torches-5.5.jar",
+      "ids": [
+        "mr_dynamic_torches"
+      ]
+    },
+    {
       "nome": "dynamiclantern-2.0.0-mc26.1.2-neoforge.jar",
       "tamanho": 947087,
       "sha256": "7f1e9ccd7d04709cc6e414261bc0999332cc8e3a5444a3cb79513528a8dae2f7",
