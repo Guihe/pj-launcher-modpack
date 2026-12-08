@@ -995,5 +995,19 @@
         "yungsapi"
       ]
     }
+  ],
+  "resourcepacks": [
+    {
+      "nome": "PJ-Dark.zip",
+      "url": "https://raw.githubusercontent.com/Guihe/pj-launcher-modpack/main/resourcepacks/PJ-Dark.zip",
+      "sha256": "87eb9c12b62fa5d5dac7d01509db21d161bb1b29ae74f2b186725e746d550d9a",
+      "tamanho": 935923
+    },
+    {
+      "nome": "PJ-White.zip",
+      "url": "https://raw.githubusercontent.com/Guihe/pj-launcher-modpack/main/resourcepacks/PJ-White.zip",
+      "sha256": "93642bff3d15a90166555c7e190a6b78c23b5877c2317b4140365497e3fe08d4",
+      "tamanho": 951134
+    }
   ]
 }
