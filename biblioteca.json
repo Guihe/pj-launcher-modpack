@@ -9105,7 +9105,10 @@
           "versao": "[3.2,4)"
         }
       ],
-      "primeira_vez": "2026-12-07T21:39:01-03:00"
+      "primeira_vez": "2026-12-07T21:39:01-03:00",
+      "modpacks": [
+        "VANILLA"
+      ]
     },
     {
       "nome": "pjassistir-1.0.0.jar",
