@@ -4460,8 +4460,8 @@
       "nome_exibicao": "FancyMenu",
       "sha256": "0571122e424767db8794b45fcf0c30f73012ca9d950f3a9c2d9315c5981f9d0a",
       "tamanho": 26019235,
-      "classificacao": "ambos",
-      "motivo_classificacao": "Modrinth: cliente required, servidor optional",
+      "classificacao": "cliente",
+      "motivo_classificacao": "definido manualmente",
       "url": "https://cdn.modrinth.com/data/Wq5SjeWM/versions/gkIEo6K2/fancymenu_neoforge_3.9.14_MC_26.1.2.jar",
       "origem_url": "modrinth",
       "deps": [
@@ -4557,6 +4557,9 @@
         }
       ],
       "primeira_vez": "2026-12-07T23:56:34-03:00",
+      "modpacks": [
+        "VANILLA"
+      ],
       "projeto_modrinth": "fancymenu"
     },
     {
@@ -7363,6 +7366,9 @@
         }
       ],
       "primeira_vez": "2026-12-07T23:56:34-03:00",
+      "modpacks": [
+        "VANILLA"
+      ],
       "projeto_modrinth": "konkrete"
     },
     {
@@ -8188,6 +8194,9 @@
         }
       ],
       "primeira_vez": "2026-12-07T23:56:34-03:00",
+      "modpacks": [
+        "VANILLA"
+      ],
       "projeto_modrinth": "melody"
     },
     {
