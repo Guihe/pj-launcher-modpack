@@ -1,6 +1,6 @@
 {
   "descricao": "Cadastro permanente de todos os mods que ja passaram pelo servidor PJ.",
-  "total": 234,
+  "total": 235,
   "mods": [
     {
       "nome": "[Neoforge]ctov-26-1-4.0.1.jar",
@@ -9662,6 +9662,51 @@
       "modpacks": [
         "VANILLA"
       ]
+    },
+    {
+      "nome": "pjhud-1.0.2+26.1.2.jar",
+      "ids": [
+        "pjhud"
+      ],
+      "versao": "1.0.2+26.1.2",
+      "nome_exibicao": "PJ HUD",
+      "sha256": "1dec64cc754c4b792c93d12ff6756092b382a246a79cd170659a103ce144c76e",
+      "tamanho": 145188,
+      "classificacao": "ambos",
+      "motivo_classificacao": "adiciona texturas/modelos/idiomas (blocos, itens ou entidades)",
+      "url": "https://github.com/Guihe/pj-launcher-modpack/releases/download/biblioteca/pjhud-1.0.2%2B26.1.2.jar",
+      "origem_url": "github-release",
+      "deps": [
+        {
+          "de": "pjhud",
+          "modId": "neoforge",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1,)"
+        },
+        {
+          "de": "pjhud",
+          "modId": "minecraft",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1.2]"
+        },
+        {
+          "de": "pjhud",
+          "modId": "playerrevive",
+          "tipo": "optional",
+          "lado": "BOTH",
+          "versao": "[2,)"
+        },
+        {
+          "de": "pjhud",
+          "modId": "waystones",
+          "tipo": "optional",
+          "lado": "BOTH",
+          "versao": "[26,)"
+        }
+      ],
+      "primeira_vez": "2026-12-08T17:25:30-03:00"
     },
     {
       "nome": "PlacablePlants-Expanded-NeoForge-26.1.x-v1.1.0.jar",
