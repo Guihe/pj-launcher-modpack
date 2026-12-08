@@ -280,6 +280,15 @@
       ]
     },
     {
+      "nome": "dawnoftimebuilder-neoforge-26.1.2-0.10.0.jar",
+      "tamanho": 3583078,
+      "sha256": "1340ce896c70efc761a5cd097c96f262b882583f363d2f739259b8cbd462b2f6",
+      "url": "https://raw.githubusercontent.com/Guihe/pj-launcher-modpack/main/mods/dawnoftimebuilder-neoforge-26.1.2-0.10.0.jar",
+      "ids": [
+        "dawnoftimebuilder"
+      ]
+    },
+    {
       "nome": "deimos-26.1.2-neoforge-2.8.jar",
       "tamanho": 48959,
       "sha256": "fe22d28ec7bf2b6efafc1fc5f2cd03050491713dc83bf608f416f93957715cd1",
@@ -394,6 +403,15 @@
       "url": "https://raw.githubusercontent.com/Guihe/pj-launcher-modpack/main/mods/fragmentum-neoforge-26.1-4.1.0.jar",
       "ids": [
         "fragmentum"
+      ]
+    },
+    {
+      "nome": "framework-neoforge-26.1.2-0.13.23.jar",
+      "tamanho": 514297,
+      "sha256": "5c5a51df7236e456fe5e62c757839e3e13a34c8ba96c306139114f1a4b7a8b71",
+      "url": "https://raw.githubusercontent.com/Guihe/pj-launcher-modpack/main/mods/framework-neoforge-26.1.2-0.13.23.jar",
+      "ids": [
+        "framework"
       ]
     },
     {
@@ -853,6 +871,15 @@
       "url": "https://cdn.modrinth.com/data/1Tpwnc5h/versions/ybi2wdmx/rechiseledae-1.0.1-neoforge-mc26.1.jar",
       "ids": [
         "rechiseledae"
+      ]
+    },
+    {
+      "nome": "refurbished_furniture-neoforge-26.1.2-1.0.23.jar",
+      "tamanho": 7308119,
+      "sha256": "99a37904af456655e05737b64e38211a36167c4d907c4d2d05fa9a877a5c6abf",
+      "url": "https://raw.githubusercontent.com/Guihe/pj-launcher-modpack/main/mods/refurbished_furniture-neoforge-26.1.2-1.0.23.jar",
+      "ids": [
+        "refurbished_furniture"
       ]
     },
     {
