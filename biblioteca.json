@@ -1,6 +1,6 @@
 {
   "descricao": "Cadastro permanente de todos os mods que ja passaram pelo servidor PJ.",
-  "total": 224,
+  "total": 228,
   "mods": [
     {
       "nome": "[Neoforge]ctov-26-1-4.0.1.jar",
@@ -2991,6 +2991,31 @@
         "INICIAL",
         "Principal"
       ],
+      "projeto_modrinth": "collective"
+    },
+    {
+      "nome": "collective-26.1.2-8.88.jar",
+      "ids": [
+        "collective"
+      ],
+      "versao": "8.88",
+      "nome_exibicao": "Collective",
+      "sha256": "fa89467a6ac887215b90b4023f57b02e33fefc37a4ae0fcf32b397ad8d66f61d",
+      "tamanho": 1663670,
+      "classificacao": "ambos",
+      "motivo_classificacao": "Modrinth: cliente optional, servidor optional",
+      "url": "https://cdn.modrinth.com/data/e0M1UDsY/versions/tr2A8pin/collective-26.1.2-8.88.jar",
+      "origem_url": "modrinth",
+      "deps": [
+        {
+          "de": "collective",
+          "modId": "minecraft",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1.2]"
+        }
+      ],
+      "primeira_vez": "2026-12-07T23:14:43-03:00",
       "projeto_modrinth": "collective"
     },
     {
@@ -6667,6 +6692,59 @@
       "projeto_modrinth": "i113ws-camera-lib"
     },
     {
+      "nome": "icys-better-horses-2.0.0-26.1.2-neo.jar",
+      "ids": [
+        "icys_better_horses"
+      ],
+      "versao": "2.0.0",
+      "nome_exibicao": "Icy's Better Horses",
+      "sha256": "8a6e96aeffe6b428b0d2d39c29286a844544d7b510ea283aeb4d7d5eab774860",
+      "tamanho": 2916116,
+      "classificacao": "ambos",
+      "motivo_classificacao": "Modrinth: cliente required, servidor required",
+      "url": "https://cdn.modrinth.com/data/XlUm5I57/versions/MwAFSUSV/icys-better-horses-2.0.0-26.1.2-neo.jar",
+      "origem_url": "modrinth",
+      "deps": [
+        {
+          "de": "icys_better_horses",
+          "modId": "neoforge",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1.2.71,)"
+        },
+        {
+          "de": "icys_better_horses",
+          "modId": "minecraft",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1.2]"
+        },
+        {
+          "de": "icys_better_horses",
+          "modId": "geckolib",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[5.5.1,)"
+        },
+        {
+          "de": "icys_better_horses",
+          "modId": "modonomicon",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[2.2.0,)"
+        },
+        {
+          "de": "icys_better_horses",
+          "modId": "cloth_config",
+          "tipo": "optional",
+          "lado": "CLIENT",
+          "versao": "[26.1.154,)"
+        }
+      ],
+      "primeira_vez": "2026-12-07T23:14:43-03:00",
+      "projeto_modrinth": "icys-better-horses"
+    },
+    {
       "nome": "ImmediatelyFast-NeoForge-1.15.3+26.1.jar",
       "ids": [
         "immediatelyfast"
@@ -8117,6 +8195,72 @@
         "VANILLA"
       ],
       "projeto_modrinth": "modernfix"
+    },
+    {
+      "nome": "modonomicon-26.1.2-neoforge-2.25.0.jar",
+      "ids": [
+        "modonomicon"
+      ],
+      "versao": "2.25.0",
+      "nome_exibicao": "Modonomicon",
+      "sha256": "50f9694f8cea844bc694729419a0b825a8a2391084262c970581742a08c22214",
+      "tamanho": 3558788,
+      "classificacao": "ambos",
+      "motivo_classificacao": "Modrinth: cliente required, servidor required",
+      "url": "https://cdn.modrinth.com/data/692GClaE/versions/C8kmbFXL/modonomicon-26.1.2-neoforge-2.25.0.jar",
+      "origem_url": "modrinth",
+      "deps": [
+        {
+          "de": "modonomicon",
+          "modId": "neoforge",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1.2.109,)"
+        },
+        {
+          "de": "modonomicon",
+          "modId": "jei",
+          "tipo": "optional",
+          "lado": "BOTH",
+          "versao": "[29.40.0.101,)"
+        },
+        {
+          "de": "modonomicon",
+          "modId": "roughlyenoughitems",
+          "tipo": "optional",
+          "lado": "CLIENT",
+          "versao": "[26.1.819,)"
+        },
+        {
+          "de": "modonomicon",
+          "modId": "patchouli",
+          "tipo": "optional",
+          "lado": "BOTH",
+          "versao": "[TODO,)"
+        }
+      ],
+      "embutidos": [
+        {
+          "arquivo": "commonmark-0.33.0.jar",
+          "ids": [],
+          "versao": "",
+          "deps": []
+        },
+        {
+          "arquivo": "commonmark-ext-gfm-strikethrough-0.33.0.jar",
+          "ids": [],
+          "versao": "",
+          "deps": []
+        },
+        {
+          "arquivo": "commonmark-ext-ins-0.33.0.jar",
+          "ids": [],
+          "versao": "",
+          "deps": []
+        }
+      ],
+      "primeira_vez": "2026-12-07T23:14:43-03:00",
+      "projeto_modrinth": "modonomicon"
     },
     {
       "nome": "ModularBees-26.1.2-1.0-neoforge.jar",
@@ -9796,6 +9940,38 @@
         "VANILLA"
       ],
       "projeto_modrinth": "quick-pack"
+    },
+    {
+      "nome": "quickpaths-26.1.2-4.0.jar",
+      "ids": [
+        "quickpaths"
+      ],
+      "versao": "4.0",
+      "nome_exibicao": "Quick Paths",
+      "sha256": "f658ae79de46cc0ed9060ce51311edb544633b196055381a2d962e28140a3e58",
+      "tamanho": 43114,
+      "classificacao": "servidor",
+      "motivo_classificacao": "Modrinth: nao suportado no cliente",
+      "url": "https://cdn.modrinth.com/data/IPbFTPzw/versions/iXEY0SSa/quickpaths-26.1.2-4.0.jar",
+      "origem_url": "modrinth",
+      "deps": [
+        {
+          "de": "quickpaths",
+          "modId": "collective",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[8.67,)"
+        },
+        {
+          "de": "quickpaths",
+          "modId": "minecraft",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1.2]"
+        }
+      ],
+      "primeira_vez": "2026-12-07T23:14:43-03:00",
+      "projeto_modrinth": "quick-paths"
     },
     {
       "nome": "railoptimization-2.0+mc26.1.2-neoforge.jar",
