@@ -766,6 +766,15 @@
       ]
     },
     {
+      "nome": "pj-chipped.jar",
+      "tamanho": 13946137,
+      "sha256": "df16b70f86a1a13069f193093d25f38f2aebc55424d3167e8d2a4599131ce096",
+      "url": "https://raw.githubusercontent.com/Guihe/pj-launcher-modpack/main/mods/Chipped-5.0.0.jar",
+      "ids": [
+        "chipped"
+      ]
+    },
+    {
       "nome": "pj_parry-0.1.0+26.1.2.jar",
       "tamanho": 110208,
       "sha256": "d804d4575529cbb7ed96508e37b9b61dda655805c5e198546d631f5b21392791",
