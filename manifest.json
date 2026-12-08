@@ -3,6 +3,20 @@
   "minecraft": "26.1.2",
   "modloader": "neoforge",
   "modpack": "VANILLA",
+  "resourcepacks": [
+    {
+      "nome": "PJ-Dark.zip",
+      "url": "https://raw.githubusercontent.com/Guihe/pj-launcher-modpack/main/resourcepacks/PJ-Dark.zip",
+      "sha256": "87eb9c12b62fa5d5dac7d01509db21d161bb1b29ae74f2b186725e746d550d9a",
+      "tamanho": 935923
+    },
+    {
+      "nome": "PJ-White.zip",
+      "url": "https://raw.githubusercontent.com/Guihe/pj-launcher-modpack/main/resourcepacks/PJ-White.zip",
+      "sha256": "93642bff3d15a90166555c7e190a6b78c23b5877c2317b4140365497e3fe08d4",
+      "tamanho": 951134
+    }
+  ],
   "mods": [
     {
       "nome": "ae2importexportcard-26.1.2-2.3.1.jar",
@@ -311,6 +325,15 @@
       ]
     },
     {
+      "nome": "fancymenu_neoforge_3.9.14_MC_26.1.2.jar",
+      "tamanho": 26019235,
+      "sha256": "0571122e424767db8794b45fcf0c30f73012ca9d950f3a9c2d9315c5981f9d0a",
+      "url": "https://cdn.modrinth.com/data/Wq5SjeWM/versions/gkIEo6K2/fancymenu_neoforge_3.9.14_MC_26.1.2.jar",
+      "ids": [
+        "fancymenu"
+      ]
+    },
+    {
       "nome": "FastFurnace-26.1.2-10.0.0.jar",
       "tamanho": 4547,
       "sha256": "c3fa81c5725a9ea7d33f5e925e1d458df5f8cb21c4301cab0e1d551cd0fc95bc",
@@ -482,6 +505,15 @@
       ]
     },
     {
+      "nome": "konkrete_neoforge_1.10.1_MC_26.1.1.jar",
+      "tamanho": 612182,
+      "sha256": "f06e5919536b38e209af0455ba765e2f9dbbfd9b2e23ff83e62b3c8da07dd0ea",
+      "url": "https://cdn.modrinth.com/data/J81TRJWm/versions/S3KyS0Na/konkrete_neoforge_1.10.1_MC_26.1.1.jar",
+      "ids": [
+        "konkrete"
+      ]
+    },
+    {
       "nome": "KotlinLangForge-2.20.1-k2.4.21-3.1+neoforge.jar",
       "tamanho": 8244223,
       "sha256": "c2508af8f730274d3bcaa29738da47f8a05a6e4378be57cc71ac37518fac408a",
@@ -569,6 +601,15 @@
       "url": "https://raw.githubusercontent.com/Guihe/pj-launcher-modpack/main/mods/medieval_nether-neoforge-26.1.2-1.2.1.jar",
       "ids": [
         "medieval_nether"
+      ]
+    },
+    {
+      "nome": "melody_neoforge_1.0.16_MC_26.1.1.jar",
+      "tamanho": 47054,
+      "sha256": "51d408e5e41b81e342a0267ed18297acbc6b3c9abd0df385c83f4655fb0b8c8c",
+      "url": "https://cdn.modrinth.com/data/CVT4pFB2/versions/lKAVENRI/melody_neoforge_1.0.16_MC_26.1.1.jar",
+      "ids": [
+        "melody"
       ]
     },
     {
@@ -994,20 +1035,6 @@
       "ids": [
         "yungsapi"
       ]
-    }
-  ],
-  "resourcepacks": [
-    {
-      "nome": "PJ-Dark.zip",
-      "url": "https://raw.githubusercontent.com/Guihe/pj-launcher-modpack/main/resourcepacks/PJ-Dark.zip",
-      "sha256": "87eb9c12b62fa5d5dac7d01509db21d161bb1b29ae74f2b186725e746d550d9a",
-      "tamanho": 935923
-    },
-    {
-      "nome": "PJ-White.zip",
-      "url": "https://raw.githubusercontent.com/Guihe/pj-launcher-modpack/main/resourcepacks/PJ-White.zip",
-      "sha256": "93642bff3d15a90166555c7e190a6b78c23b5877c2317b4140365497e3fe08d4",
-      "tamanho": 951134
     }
   ]
 }
