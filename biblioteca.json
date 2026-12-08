@@ -1,6 +1,6 @@
 {
   "descricao": "Cadastro permanente de todos os mods que ja passaram pelo servidor PJ.",
-  "total": 233,
+  "total": 234,
   "mods": [
     {
       "nome": "[Neoforge]ctov-26-1-4.0.1.jar",
@@ -4064,6 +4064,9 @@
       "url": "https://cdn.modrinth.com/data/AK1n0IqM/versions/ctHEjCTK/dynamic-torches-5.5.jar",
       "origem_url": "modrinth",
       "primeira_vez": "2026-12-08T15:48:01-03:00",
+      "modpacks": [
+        "VANILLA"
+      ],
       "projeto_modrinth": "dynamic-torches"
     },
     {
@@ -9611,6 +9614,51 @@
       "modpacks": [
         "VANILLA"
       ]
+    },
+    {
+      "nome": "pjhud-1.0.1+26.1.2.jar",
+      "ids": [
+        "pjhud"
+      ],
+      "versao": "1.0.1+26.1.2",
+      "nome_exibicao": "PJ HUD",
+      "sha256": "df965a8bc303f109f0c6ab45d2d4694dc9baeb81a9fbfb85a2da1de0101a9240",
+      "tamanho": 145308,
+      "classificacao": "ambos",
+      "motivo_classificacao": "adiciona texturas/modelos/idiomas (blocos, itens ou entidades)",
+      "url": "https://github.com/Guihe/pj-launcher-modpack/releases/download/biblioteca/pjhud-1.0.1%2B26.1.2.jar",
+      "origem_url": "github-release",
+      "deps": [
+        {
+          "de": "pjhud",
+          "modId": "neoforge",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1,)"
+        },
+        {
+          "de": "pjhud",
+          "modId": "minecraft",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1.2]"
+        },
+        {
+          "de": "pjhud",
+          "modId": "playerrevive",
+          "tipo": "optional",
+          "lado": "BOTH",
+          "versao": "[2,)"
+        },
+        {
+          "de": "pjhud",
+          "modId": "waystones",
+          "tipo": "optional",
+          "lado": "BOTH",
+          "versao": "[26,)"
+        }
+      ],
+      "primeira_vez": "2026-12-08T16:57:54-03:00"
     },
     {
       "nome": "PlacablePlants-Expanded-NeoForge-26.1.x-v1.1.0.jar",
