@@ -6,15 +6,15 @@
   "resourcepacks": [
     {
       "nome": "PJ-Dark.zip",
-      "url": "https://raw.githubusercontent.com/Guihe/pj-launcher-modpack/main/resourcepacks/PJ-Dark.zip?v=5f83a086c2",
-      "sha256": "fef83b77a5b55168d4b22df591fd0b0a57fab4f214fb48b7f6a0f40a870a614c",
-      "tamanho": 974863
+      "url": "https://raw.githubusercontent.com/Guihe/pj-launcher-modpack/main/resourcepacks/PJ-Dark.zip?v=ffadda7b2b",
+      "sha256": "c8dd063eca6659cd0e17902163c3bed54b2aa5c999b20c0c5ffe0493636aac92",
+      "tamanho": 1026541
     },
     {
       "nome": "PJ-White.zip",
-      "url": "https://raw.githubusercontent.com/Guihe/pj-launcher-modpack/main/resourcepacks/PJ-White.zip?v=82d96c02a8",
-      "sha256": "8671567ddfa82747a93fb74c46712bdca684687f8e0fda5d6452fcba3e358023",
-      "tamanho": 979727
+      "url": "https://raw.githubusercontent.com/Guihe/pj-launcher-modpack/main/resourcepacks/PJ-White.zip?v=358068c846",
+      "sha256": "202da24afe106ac249def6ef1b47052c0d3e5c37ed5065e6f9bb530b2e25af51",
+      "tamanho": 1032230
     }
   ],
   "mods": [
