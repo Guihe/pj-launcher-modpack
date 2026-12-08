@@ -379,15 +379,6 @@
       ]
     },
     {
-      "nome": "FastWorkbench-26.1.2-10.0.0.jar",
-      "tamanho": 27679,
-      "sha256": "aebf738cd92ff4fb466e312dd607d18a24b748ccd177dfd05a7dfca2c48a7a3a",
-      "url": "https://cdn.modrinth.com/data/5NYPwQRn/versions/5a0ClntQ/FastWorkbench-26.1.2-10.0.0.jar",
-      "ids": [
-        "fastbench"
-      ]
-    },
-    {
       "nome": "ferritecore-9.0.0-neoforge.jar",
       "tamanho": 71947,
       "sha256": "a3292dadb1caf7ad220d3a4b68abff2ad58592ddd372160f9cf66c57d159b539",
@@ -793,10 +784,10 @@
       ]
     },
     {
-      "nome": "pjhud-1.0.1+26.1.2.jar",
-      "tamanho": 145308,
-      "sha256": "df965a8bc303f109f0c6ab45d2d4694dc9baeb81a9fbfb85a2da1de0101a9240",
-      "url": "https://github.com/Guihe/pj-launcher-modpack/releases/download/biblioteca/pjhud-1.0.1%2B26.1.2.jar",
+      "nome": "pjhud-1.0.2+26.1.2.jar",
+      "tamanho": 145188,
+      "sha256": "1dec64cc754c4b792c93d12ff6756092b382a246a79cd170659a103ce144c76e",
+      "url": "https://github.com/Guihe/pj-launcher-modpack/releases/download/biblioteca/pjhud-1.0.2%2B26.1.2.jar",
       "ids": [
         "pjhud"
       ]
