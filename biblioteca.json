@@ -9658,7 +9658,10 @@
           "versao": "[26,)"
         }
       ],
-      "primeira_vez": "2026-12-08T16:57:54-03:00"
+      "primeira_vez": "2026-12-08T16:57:54-03:00",
+      "modpacks": [
+        "VANILLA"
+      ]
     },
     {
       "nome": "PlacablePlants-Expanded-NeoForge-26.1.x-v1.1.0.jar",
