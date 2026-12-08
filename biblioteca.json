@@ -2725,62 +2725,6 @@
       "projeto_modrinth": "cerulean-fork"
     },
     {
-      "nome": "Chipped-5.0.0.jar",
-      "ids": [
-        "chipped"
-      ],
-      "versao": "5.0.0",
-      "nome_exibicao": "Chipped: Legacy",
-      "sha256": "df16b70f86a1a13069f193093d25f38f2aebc55424d3167e8d2a4599131ce096",
-      "tamanho": 13946137,
-      "classificacao": "ambos",
-      "motivo_classificacao": "adiciona texturas/modelos/idiomas (blocos, itens ou entidades)",
-      "url": "https://raw.githubusercontent.com/Guihe/pj-launcher-modpack/main/mods/Chipped-5.0.0.jar",
-      "origem_url": "manifesto anterior",
-      "deps": [
-        {
-          "de": "chipped",
-          "modId": "neoforge",
-          "tipo": "required",
-          "lado": "BOTH",
-          "versao": "[21,)"
-        },
-        {
-          "de": "chipped",
-          "modId": "minecraft",
-          "tipo": "required",
-          "lado": "BOTH",
-          "versao": "[1.21,)"
-        },
-        {
-          "de": "chipped",
-          "modId": "resourcefullib",
-          "tipo": "required",
-          "lado": "BOTH",
-          "versao": "[3.0.0,)"
-        },
-        {
-          "de": "chipped",
-          "modId": "athena",
-          "tipo": "required",
-          "lado": "CLIENT",
-          "versao": "[4.0.0,)"
-        },
-        {
-          "de": "chipped",
-          "modId": "jei",
-          "tipo": "optional",
-          "lado": "CLIENT",
-          "versao": "[19.19.3,)"
-        }
-      ],
-      "primeira_vez": "2026-11-29T20:14:58-03:00",
-      "modpacks": [
-        "INICIAL",
-        "Principal"
-      ]
-    },
-    {
       "nome": "chunkloaders-1.2.9-neoforge-mc26.1.jar",
       "ids": [
         "chunkloaders"
@@ -9419,6 +9363,62 @@
       "projeto_modrinth": "pipez"
     },
     {
+      "nome": "pj-chipped.jar",
+      "ids": [
+        "chipped"
+      ],
+      "versao": "5.0.0",
+      "nome_exibicao": "Chipped: Legacy",
+      "sha256": "df16b70f86a1a13069f193093d25f38f2aebc55424d3167e8d2a4599131ce096",
+      "tamanho": 13946137,
+      "classificacao": "ambos",
+      "motivo_classificacao": "adiciona texturas/modelos/idiomas (blocos, itens ou entidades)",
+      "url": "https://raw.githubusercontent.com/Guihe/pj-launcher-modpack/main/mods/Chipped-5.0.0.jar",
+      "origem_url": "manifesto anterior",
+      "deps": [
+        {
+          "de": "chipped",
+          "modId": "neoforge",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[21,)"
+        },
+        {
+          "de": "chipped",
+          "modId": "minecraft",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[1.21,)"
+        },
+        {
+          "de": "chipped",
+          "modId": "resourcefullib",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[3.0.0,)"
+        },
+        {
+          "de": "chipped",
+          "modId": "athena",
+          "tipo": "required",
+          "lado": "CLIENT",
+          "versao": "[4.0.0,)"
+        },
+        {
+          "de": "chipped",
+          "modId": "jei",
+          "tipo": "optional",
+          "lado": "CLIENT",
+          "versao": "[19.19.3,)"
+        }
+      ],
+      "primeira_vez": "2026-11-29T20:14:58-03:00",
+      "modpacks": [
+        "INICIAL",
+        "Principal"
+      ]
+    },
+    {
       "nome": "pj_parry-0.1.0+26.1.2.jar",
       "ids": [
         "pj_parry"
@@ -9706,7 +9706,10 @@
           "versao": "[26,)"
         }
       ],
-      "primeira_vez": "2026-12-08T17:25:30-03:00"
+      "primeira_vez": "2026-12-08T17:25:30-03:00",
+      "modpacks": [
+        "VANILLA"
+      ]
     },
     {
       "nome": "PlacablePlants-Expanded-NeoForge-26.1.x-v1.1.0.jar",
