@@ -1,6 +1,6 @@
 {
   "descricao": "Cadastro permanente de todos os mods que ja passaram pelo servidor PJ.",
-  "total": 232,
+  "total": 233,
   "mods": [
     {
       "nome": "[Neoforge]ctov-26-1-4.0.1.jar",
@@ -3923,7 +3923,8 @@
       "primeira_vez": "2026-11-29T20:15:00-03:00",
       "modpacks": [
         "INICIAL",
-        "Principal"
+        "Principal",
+        "VANILLA"
       ],
       "projeto_modrinth": "dawn-of-time"
     },
@@ -4048,6 +4049,22 @@
         "VANILLA"
       ],
       "projeto_modrinth": "dynamic-fps"
+    },
+    {
+      "nome": "dynamic-torches-5.5.jar",
+      "ids": [
+        "mr_dynamic_torches"
+      ],
+      "versao": "5.5",
+      "nome_exibicao": "Dynamic Lights",
+      "sha256": "caeac2a22267ff8d327dc3ec88c01d81cc1473debc2a156ccfa7b9f7e1199fe9",
+      "tamanho": 50885,
+      "classificacao": "ambos",
+      "motivo_classificacao": "Modrinth: cliente optional, servidor required",
+      "url": "https://cdn.modrinth.com/data/AK1n0IqM/versions/ctHEjCTK/dynamic-torches-5.5.jar",
+      "origem_url": "modrinth",
+      "primeira_vez": "2026-12-08T15:48:01-03:00",
+      "projeto_modrinth": "dynamic-torches"
     },
     {
       "nome": "dynamiclantern-2.0.0-mc26.1.2-neoforge.jar",
@@ -6352,7 +6369,8 @@
       "primeira_vez": "2026-11-29T20:15:01-03:00",
       "modpacks": [
         "INICIAL",
-        "Principal"
+        "Principal",
+        "VANILLA"
       ]
     },
     {
@@ -10447,7 +10465,8 @@
       "primeira_vez": "2026-11-29T20:15:02-03:00",
       "modpacks": [
         "INICIAL",
-        "Principal"
+        "Principal",
+        "VANILLA"
       ]
     },
     {
