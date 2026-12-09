@@ -1072,6 +1072,15 @@
       ]
     },
     {
+      "nome": "whispers_of_ether-1.1.0+26.1.2-neoforge-teste.jar",
+      "tamanho": 419085,
+      "sha256": "2042aae1644778c3da4a20055cd08736b1cc539fa061b46f88a0e62541eeffcb",
+      "url": "https://github.com/Guihe/pj-launcher-modpack/releases/download/biblioteca/whispers_of_ether-1.1.0%2B26.1.2-neoforge-teste.jar",
+      "ids": [
+        "whispers_of_ether"
+      ]
+    },
+    {
       "nome": "wthit-26.1-neo-19.0.1.jar",
       "tamanho": 896960,
       "sha256": "a6bb933692af6d672ebf532c5b3af6b98364e3bd8e7dc188b280f6d2b9b3a095",
