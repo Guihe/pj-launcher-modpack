@@ -4421,6 +4421,9 @@
         }
       ],
       "primeira_vez": "2026-12-10T08:17:21-03:00",
+      "modpacks": [
+        "VANILLA"
+      ],
       "projeto_modrinth": "entity-model-features"
     },
     {
@@ -4446,6 +4449,9 @@
         }
       ],
       "primeira_vez": "2026-12-10T08:17:21-03:00",
+      "modpacks": [
+        "VANILLA"
+      ],
       "projeto_modrinth": "entitytexturefeatures"
     },
     {
@@ -4575,6 +4581,9 @@
         }
       ],
       "primeira_vez": "2026-12-10T08:17:21-03:00",
+      "modpacks": [
+        "VANILLA"
+      ],
       "projeto_modrinth": "entity-player-compat"
     },
     {
@@ -9874,8 +9883,10 @@
       "nome_exibicao": "PJ Emote Fix",
       "sha256": "9cbdafd39626f265fc77b832b51f6904e838a4b5b941b0683216ad47aed3a770",
       "tamanho": 4742,
-      "classificacao": "servidor",
-      "motivo_classificacao": "displayTest=IGNORE_ALL_VERSION e sem conteudo visual",
+      "classificacao": "cliente",
+      "motivo_classificacao": "definido manualmente",
+      "url": "https://github.com/Guihe/pj-launcher-modpack/releases/download/biblioteca/pjemotefix-1.1.0%2B26.1.2.jar",
+      "origem_url": "github-release",
       "deps": [
         {
           "de": "pjemotefix",
@@ -9892,7 +9903,10 @@
           "versao": "[2,)"
         }
       ],
-      "primeira_vez": "2026-12-10T08:17:21-03:00"
+      "primeira_vez": "2026-12-10T08:17:21-03:00",
+      "modpacks": [
+        "VANILLA"
+      ]
     },
     {
       "nome": "pjhud-1.0.0+26.1.2.jar",
