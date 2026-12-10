@@ -1,6 +1,6 @@
 {
   "descricao": "Cadastro permanente de todos os mods que ja passaram pelo servidor PJ.",
-  "total": 242,
+  "total": 244,
   "mods": [
     {
       "nome": "[Neoforge]ctov-26-1-4.0.1.jar",
@@ -9752,6 +9752,37 @@
       ]
     },
     {
+      "nome": "pjkibe-1.1.0+26.1.2.jar",
+      "ids": [
+        "pj_kibe"
+      ],
+      "versao": "1.1.0+26.1.2",
+      "nome_exibicao": "PJ Kibe",
+      "sha256": "380e9caddedd8eb677ea3b925d69dd57efbcab95456e67073612cc134a053bc3",
+      "tamanho": 364530,
+      "classificacao": "ambos",
+      "motivo_classificacao": "adiciona texturas/modelos/idiomas (blocos, itens ou entidades)",
+      "url": "https://github.com/Guihe/pj-launcher-modpack/releases/download/biblioteca/pjkibe-1.1.0%2B26.1.2.jar",
+      "origem_url": "github-release",
+      "deps": [
+        {
+          "de": "pj_kibe",
+          "modId": "neoforge",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1,)"
+        },
+        {
+          "de": "pj_kibe",
+          "modId": "minecraft",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1.2]"
+        }
+      ],
+      "primeira_vez": "2026-12-10T05:36:21-03:00"
+    },
+    {
       "nome": "pjrunas-1.0.0+26.1.2.jar",
       "ids": [
         "pjrunas"
@@ -9882,7 +9913,41 @@
           "versao": "[26.1.2]"
         }
       ],
-      "primeira_vez": "2026-12-09T23:29:27-03:00"
+      "primeira_vez": "2026-12-09T23:29:27-03:00",
+      "modpacks": [
+        "VANILLA"
+      ]
+    },
+    {
+      "nome": "pjrunas-1.1.0+26.1.2.jar",
+      "ids": [
+        "pjrunas"
+      ],
+      "versao": "1.1.0+26.1.2",
+      "nome_exibicao": "PJ Runas",
+      "sha256": "bcb696751a5f98488ee93f89cab5260993abd516515e591f24934b08aedc592d",
+      "tamanho": 239632,
+      "classificacao": "ambos",
+      "motivo_classificacao": "adiciona texturas/modelos/idiomas (blocos, itens ou entidades)",
+      "url": "https://github.com/Guihe/pj-launcher-modpack/releases/download/biblioteca/pjrunas-1.1.0%2B26.1.2.jar",
+      "origem_url": "github-release",
+      "deps": [
+        {
+          "de": "pjrunas",
+          "modId": "neoforge",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1,)"
+        },
+        {
+          "de": "pjrunas",
+          "modId": "minecraft",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1.2]"
+        }
+      ],
+      "primeira_vez": "2026-12-10T05:36:21-03:00"
     },
     {
       "nome": "pjwaystones-1.0.0+26.1.2.jar",
