@@ -568,15 +568,6 @@
       ]
     },
     {
-      "nome": "littlejoys-neoforge-26.1.2-26.1.2.5.jar",
-      "tamanho": 1182950,
-      "sha256": "0e0509e737335026716b329eae09283147fb855d7995d822108d0f132a9ded3e",
-      "url": "https://cdn.modrinth.com/data/v0j2ftEp/versions/gyEMtcYr/littlejoys-neoforge-26.1.2-26.1.2.5.jar",
-      "ids": [
-        "littlejoys"
-      ]
-    },
-    {
       "nome": "logisticsnetworks-26.1.2-1.14.0.jar",
       "tamanho": 2447927,
       "sha256": "4b0b3855aed6c555250d2bc15f27460af45fa1b94b36a4a5b4736d4b77f393bd",
@@ -655,15 +646,6 @@
       "url": "https://raw.githubusercontent.com/Guihe/pj-launcher-modpack/main/mods/midnightlib-neoforge-1.10.0%2B26.1.jar",
       "ids": [
         "midnightlib"
-      ]
-    },
-    {
-      "nome": "mine-treasure-1.6.3.jar",
-      "tamanho": 10994380,
-      "sha256": "bb2ff11b0c528c87234f5c2c83dfe0589fe7edf95654d3f4aba99bf2c12d196e",
-      "url": "https://cdn.modrinth.com/data/5y2R1ofr/versions/FoXF7dXg/mine-treasure-1.6.3.jar",
-      "ids": [
-        "mr_mine_treasure"
       ]
     },
     {
@@ -925,15 +907,6 @@
       "url": "https://cdn.modrinth.com/data/G1hIVOrD/versions/2wWp7MFY/ResourcefulLib-neoforge-4.0.2.jar",
       "ids": [
         "resourcefullib"
-      ]
-    },
-    {
-      "nome": "rtsbuilding-neoforge-26.1.2-0.0.1.jar",
-      "tamanho": 3384951,
-      "sha256": "b2bf5015298eb4798847a67876a46de342f0f910b3c103c2f088d4cf406376d5",
-      "url": "https://cdn.modrinth.com/data/5PkY7RJI/versions/Ao1znvNN/rtsbuilding-neoforge-26.1.2-0.0.1.jar",
-      "ids": [
-        "rtsbuilding"
       ]
     },
     {
