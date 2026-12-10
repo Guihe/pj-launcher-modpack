@@ -1,6 +1,6 @@
 {
   "descricao": "Cadastro permanente de todos os mods que ja passaram pelo servidor PJ.",
-  "total": 250,
+  "total": 251,
   "mods": [
     {
       "nome": "[Neoforge]ctov-26-1-4.0.1.jar",
@@ -3447,7 +3447,10 @@
           "versao": "[26.1,)"
         }
       ],
-      "primeira_vez": "2026-12-10T07:58:24-03:00"
+      "primeira_vez": "2026-12-10T07:58:24-03:00",
+      "modpacks": [
+        "VANILLA"
+      ]
     },
     {
       "nome": "crashexploitfixer-neoforge-2.0.0+26.1.2.jar",
@@ -10065,6 +10068,21 @@
       "modpacks": [
         "VANILLA"
       ]
+    },
+    {
+      "nome": "pjtestelote-1.0.0.jar",
+      "ids": [
+        "pjtestelote"
+      ],
+      "versao": "1.0.0",
+      "nome_exibicao": "PJ Teste de Lote (apagar)",
+      "sha256": "890e906aa5ef29ac891e6ed871bc624ff12d2b272bb23b880a973fd86e2868b9",
+      "tamanho": 20412,
+      "classificacao": "ambos",
+      "motivo_classificacao": "na duvida, vai para o cliente (mais seguro do que faltar)",
+      "url": "https://github.com/Guihe/pj-launcher-modpack/releases/download/biblioteca/pjtestelote-1.0.0.jar",
+      "origem_url": "github-release",
+      "primeira_vez": "2026-12-10T08:01:26-03:00"
     },
     {
       "nome": "pjwaystones-1.0.0+26.1.2.jar",
