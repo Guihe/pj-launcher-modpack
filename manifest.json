@@ -382,12 +382,39 @@
       ]
     },
     {
+      "nome": "entity_model_features-3.3.15-26.1-neoforge.jar",
+      "tamanho": 679157,
+      "sha256": "1dbe8ac09ed7b7ecc7c7ccf7835a0297a7787a14c6dcca6cf9ba5525ac6595e4",
+      "url": "https://cdn.modrinth.com/data/4I1XuqiY/versions/vAE2VPqW/entity_model_features-3.3.15-26.1-neoforge.jar",
+      "ids": [
+        "entity_model_features"
+      ]
+    },
+    {
+      "nome": "entity_texture_features-7.2.8-26.1-neoforge.jar",
+      "tamanho": 812992,
+      "sha256": "d4a5f37fc78aad6235f16c4c14c53b51cbdc3744e976e48d92727a5cbddb8063",
+      "url": "https://cdn.modrinth.com/data/BVzZfTc1/versions/rK43MoWF/entity_texture_features-7.2.8-26.1-neoforge.jar",
+      "ids": [
+        "entity_texture_features"
+      ]
+    },
+    {
       "nome": "entityculling-neoforge-1.12.2-mc26.1.2.jar",
       "tamanho": 1511066,
       "sha256": "d57c760d0d08ba46463daa1e3bde1b6679f801590075901c3ebbe0cfe880a951",
       "url": "https://cdn.modrinth.com/data/NNAgCjsB/versions/n1wzlXRV/entityculling-neoforge-1.12.2-mc26.1.2.jar",
       "ids": [
         "entityculling"
+      ]
+    },
+    {
+      "nome": "EPC-2.2.3-26.1.2-neoforge.jar",
+      "tamanho": 84317,
+      "sha256": "23ad734a2c5b311f02c53b44b7385785b82d1f48bfa8dd858aeed60535ef24be",
+      "url": "https://cdn.modrinth.com/data/G65BPCre/versions/CIXHVRFX/EPC-2.2.3-26.1.2-neoforge.jar",
+      "ids": [
+        "entity_player_compat"
       ]
     },
     {
@@ -829,15 +856,6 @@
       "url": "https://github.com/Guihe/pj-launcher-modpack/releases/download/biblioteca/pjassistir-1.0.1.jar",
       "ids": [
         "pjassistir"
-      ]
-    },
-    {
-      "nome": "pjemotefix-1.0.0+26.1.2.jar",
-      "tamanho": 2953,
-      "sha256": "ccf5b8b83001f7b0f85945a18f3c1fe15db672ee26e69b26f57d034c63d02376",
-      "url": "https://github.com/Guihe/pj-launcher-modpack/releases/download/biblioteca/pjemotefix-1.0.0%2B26.1.2.jar",
-      "ids": [
-        "pjemotefix"
       ]
     },
     {
