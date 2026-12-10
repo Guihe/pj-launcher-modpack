@@ -9780,7 +9780,10 @@
           "versao": "[26.1.2]"
         }
       ],
-      "primeira_vez": "2026-12-10T05:36:21-03:00"
+      "primeira_vez": "2026-12-10T05:36:21-03:00",
+      "modpacks": [
+        "VANILLA"
+      ]
     },
     {
       "nome": "pjrunas-1.0.0+26.1.2.jar",
@@ -9947,7 +9950,10 @@
           "versao": "[26.1.2]"
         }
       ],
-      "primeira_vez": "2026-12-10T05:36:21-03:00"
+      "primeira_vez": "2026-12-10T05:36:21-03:00",
+      "modpacks": [
+        "VANILLA"
+      ]
     },
     {
       "nome": "pjwaystones-1.0.0+26.1.2.jar",
