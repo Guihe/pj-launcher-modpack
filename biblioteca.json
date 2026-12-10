@@ -1,6 +1,6 @@
 {
   "descricao": "Cadastro permanente de todos os mods que ja passaram pelo servidor PJ.",
-  "total": 244,
+  "total": 249,
   "mods": [
     {
       "nome": "[Neoforge]ctov-26-1-4.0.1.jar",
@@ -1519,6 +1519,22 @@
         "VANILLA"
       ],
       "projeto_modrinth": "better-combat"
+    },
+    {
+      "nome": "BeyondEnchant-1.8.0.jar",
+      "ids": [
+        "mr_beyondenchant"
+      ],
+      "versao": "1.8.0",
+      "nome_exibicao": "Beyond Enchant",
+      "sha256": "bc8c1db308d80a07c8f10bca06d9bdd02db06dcbc61d44bfc9f158a948e85d08",
+      "tamanho": 127929,
+      "classificacao": "ambos",
+      "motivo_classificacao": "Modrinth: cliente optional, servidor required",
+      "url": "https://cdn.modrinth.com/data/t2pMCVgG/versions/XxkVqGbT/BeyondEnchant-1.8.0.jar",
+      "origem_url": "modrinth",
+      "primeira_vez": "2026-12-10T06:42:43-03:00",
+      "projeto_modrinth": "beyondenchant"
     },
     {
       "nome": "blooming-biosphere-v1.1.14.jar",
@@ -4082,6 +4098,51 @@
       "modpacks": [
         "VANILLA"
       ]
+    },
+    {
+      "nome": "effortlessbuildingexpanded-neoforge-26.1.2-7.1.0.jar",
+      "ids": [
+        "effortlessbuildingexpanded"
+      ],
+      "versao": "7.1.0",
+      "nome_exibicao": "Effortless Building Expanded",
+      "sha256": "a28f3f446a77934617eed49b9c2267a2b35b65dfa859c651e98f2edfdeba3286",
+      "tamanho": 1205730,
+      "classificacao": "ambos",
+      "motivo_classificacao": "adiciona texturas/modelos/idiomas (blocos, itens ou entidades)",
+      "url": "https://edge.forgecdn.net/files/10111/856/effortlessbuildingexpanded-neoforge-26.1.2-7.1.0.jar",
+      "origem_url": "curseforge",
+      "deps": [
+        {
+          "de": "effortlessbuildingexpanded",
+          "modId": "neoforge",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1.2.109,)"
+        },
+        {
+          "de": "effortlessbuildingexpanded",
+          "modId": "minecraft",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1.2]"
+        },
+        {
+          "de": "effortlessbuildingexpanded",
+          "modId": "sophisticatedbackpacks",
+          "tipo": "optional",
+          "lado": "BOTH",
+          "versao": "[3.26.2,)"
+        },
+        {
+          "de": "effortlessbuildingexpanded",
+          "modId": "sophisticatedcore",
+          "tipo": "optional",
+          "lado": "BOTH",
+          "versao": "[1.5.0,)"
+        }
+      ],
+      "primeira_vez": "2026-12-10T06:42:43-03:00"
     },
     {
       "nome": "emotecraft-borrow-their-emote-1.0.2+26.1+neoforge.jar",
@@ -8981,6 +9042,22 @@
       "projeto_modrinth": "naturally-trimmed"
     },
     {
+      "nome": "NeoEnchant-1.2.0.jar",
+      "ids": [
+        "mr_nneoenchant_addonsstructure"
+      ],
+      "versao": "1.2.0",
+      "nome_exibicao": "NE+ Addons - Structure",
+      "sha256": "09b64c867befabe361ce2d5d96d49727953b651cb7a04275d3912ea6bbc9a1f8",
+      "tamanho": 25489,
+      "classificacao": "ambos",
+      "motivo_classificacao": "Modrinth: cliente optional, servidor required",
+      "url": "https://cdn.modrinth.com/data/bHyNNNwZ/versions/s8sRlCLt/NeoEnchant-1.2.0.jar",
+      "origem_url": "modrinth",
+      "primeira_vez": "2026-12-10T06:42:43-03:00",
+      "projeto_modrinth": "nneoenchant-addons-structure"
+    },
+    {
       "nome": "NeoEnchant-5.15.1.jar",
       "ids": [
         "mr_neoenchant"
@@ -11559,6 +11636,59 @@
       "projeto_modrinth": "sodium"
     },
     {
+      "nome": "sophisticated_emerald_upgrade-1.0.8.jar",
+      "ids": [
+        "sophisticated_emerald_upgrade"
+      ],
+      "versao": "1.0.8",
+      "nome_exibicao": "Sophisticated Emerald Upgrade",
+      "sha256": "028855648473b0e17867fb160eb2244fb1ed8dece68521cbfb6f214ece725473",
+      "tamanho": 115689,
+      "classificacao": "ambos",
+      "motivo_classificacao": "Modrinth: cliente required, servidor required",
+      "url": "https://cdn.modrinth.com/data/qkIuMMRF/versions/QG0YDami/sophisticated_emerald_upgrade-1.0.8.jar",
+      "origem_url": "modrinth",
+      "deps": [
+        {
+          "de": "sophisticated_emerald_upgrade",
+          "modId": "neoforge",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26,)"
+        },
+        {
+          "de": "sophisticated_emerald_upgrade",
+          "modId": "minecraft",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1.1,26.3)"
+        },
+        {
+          "de": "sophisticated_emerald_upgrade",
+          "modId": "sophisticatedcore",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "1.2.7.857"
+        },
+        {
+          "de": "sophisticated_emerald_upgrade",
+          "modId": "sophisticatedbackpacks",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "3.23.3.1191"
+        },
+        {
+          "de": "sophisticated_emerald_upgrade",
+          "modId": "sophisticatedstorage",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "1.3.5.1060"
+        }
+      ],
+      "primeira_vez": "2026-12-10T06:42:43-03:00",
+      "projeto_modrinth": "sophisticated-backpackstorage-emerald-upgrade"
+    },
+    {
       "nome": "sophisticatedbackpacks-26.1.2-3.26.20.2250.jar",
       "ids": [
         "sophisticatedbackpacks"
@@ -12153,6 +12283,38 @@
         "VANILLA"
       ],
       "projeto_modrinth": "stellarity-lite"
+    },
+    {
+      "nome": "structural_beyond-1.1.1-universal.jar",
+      "ids": [
+        "structural_beyond"
+      ],
+      "versao": "1.1.1",
+      "nome_exibicao": "Structural Beyond",
+      "sha256": "882919885499cac9625c136ef56f9b70e423338afb0d579be6356d2af2a299a4",
+      "tamanho": 645879,
+      "classificacao": "ambos",
+      "motivo_classificacao": "Modrinth: cliente required, servidor required",
+      "url": "https://cdn.modrinth.com/data/6Yica65F/versions/haVQQRRB/structural_beyond-1.1.1-universal.jar",
+      "origem_url": "modrinth",
+      "deps": [
+        {
+          "de": "structural_beyond",
+          "modId": "neoforge",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[20.4,)"
+        },
+        {
+          "de": "structural_beyond",
+          "modId": "minecraft",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[1.20.4,)"
+        }
+      ],
+      "primeira_vez": "2026-12-10T06:42:43-03:00",
+      "projeto_modrinth": "structural-beyond"
     },
     {
       "nome": "structure_layout_optimizer-1.1.4+26.1-neoforge.jar",
