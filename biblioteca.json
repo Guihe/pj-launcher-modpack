@@ -1,6 +1,6 @@
 {
   "descricao": "Cadastro permanente de todos os mods que ja passaram pelo servidor PJ.",
-  "total": 252,
+  "total": 256,
   "mods": [
     {
       "nome": "[Neoforge]ctov-26-1-4.0.1.jar",
@@ -4385,6 +4385,70 @@
       "projeto_modrinth": "entity-cleaner"
     },
     {
+      "nome": "entity_model_features-3.3.15-26.1-neoforge.jar",
+      "ids": [
+        "entity_model_features"
+      ],
+      "versao": "3.3.15",
+      "nome_exibicao": "Entity Model Features",
+      "sha256": "1dbe8ac09ed7b7ecc7c7ccf7835a0297a7787a14c6dcca6cf9ba5525ac6595e4",
+      "tamanho": 679157,
+      "classificacao": "cliente",
+      "motivo_classificacao": "Modrinth: so cliente",
+      "url": "https://cdn.modrinth.com/data/4I1XuqiY/versions/vAE2VPqW/entity_model_features-3.3.15-26.1-neoforge.jar",
+      "origem_url": "modrinth",
+      "deps": [
+        {
+          "de": "entity_model_features",
+          "modId": "neoforge",
+          "tipo": "required",
+          "lado": "CLIENT",
+          "versao": "[1,)"
+        },
+        {
+          "de": "entity_model_features",
+          "modId": "minecraft",
+          "tipo": "required",
+          "lado": "CLIENT",
+          "versao": "[1,)"
+        },
+        {
+          "de": "entity_model_features",
+          "modId": "entity_texture_features",
+          "tipo": "required",
+          "lado": "CLIENT",
+          "versao": "[7.2.0,)"
+        }
+      ],
+      "primeira_vez": "2026-12-10T08:17:21-03:00",
+      "projeto_modrinth": "entity-model-features"
+    },
+    {
+      "nome": "entity_texture_features-7.2.8-26.1-neoforge.jar",
+      "ids": [
+        "entity_texture_features"
+      ],
+      "versao": "7.2.8",
+      "nome_exibicao": "Entity Texture Features",
+      "sha256": "d4a5f37fc78aad6235f16c4c14c53b51cbdc3744e976e48d92727a5cbddb8063",
+      "tamanho": 812992,
+      "classificacao": "cliente",
+      "motivo_classificacao": "Modrinth: so cliente",
+      "url": "https://cdn.modrinth.com/data/BVzZfTc1/versions/rK43MoWF/entity_texture_features-7.2.8-26.1-neoforge.jar",
+      "origem_url": "modrinth",
+      "deps": [
+        {
+          "de": "entity_texture_features",
+          "modId": "minecraft",
+          "tipo": "required",
+          "lado": "CLIENT",
+          "versao": "[1,)"
+        }
+      ],
+      "primeira_vez": "2026-12-10T08:17:21-03:00",
+      "projeto_modrinth": "entitytexturefeatures"
+    },
+    {
       "nome": "entityculling-neoforge-1.12.2-mc26.1.2.jar",
       "ids": [
         "entityculling"
@@ -4466,6 +4530,52 @@
         "VANILLA"
       ],
       "projeto_modrinth": "entityculling"
+    },
+    {
+      "nome": "EPC-2.2.3-26.1.2-neoforge.jar",
+      "ids": [
+        "entity_player_compat"
+      ],
+      "versao": "2.2.3",
+      "nome_exibicao": "Entity Player Compat",
+      "sha256": "23ad734a2c5b311f02c53b44b7385785b82d1f48bfa8dd858aeed60535ef24be",
+      "tamanho": 84317,
+      "classificacao": "cliente",
+      "motivo_classificacao": "Modrinth: so cliente",
+      "url": "https://cdn.modrinth.com/data/G65BPCre/versions/CIXHVRFX/EPC-2.2.3-26.1.2-neoforge.jar",
+      "origem_url": "modrinth",
+      "deps": [
+        {
+          "de": "entity_player_compat",
+          "modId": "neoforge",
+          "tipo": "required",
+          "lado": "CLIENT",
+          "versao": "[26.1,)"
+        },
+        {
+          "de": "entity_player_compat",
+          "modId": "minecraft",
+          "tipo": "required",
+          "lado": "CLIENT",
+          "versao": "[26.1,26.2)"
+        },
+        {
+          "de": "entity_player_compat",
+          "modId": "player_animation_library",
+          "tipo": "required",
+          "lado": "CLIENT",
+          "versao": "[1.2,)"
+        },
+        {
+          "de": "entity_player_compat",
+          "modId": "entity_model_features",
+          "tipo": "required",
+          "lado": "CLIENT",
+          "versao": "[3.2,)"
+        }
+      ],
+      "primeira_vez": "2026-12-10T08:17:21-03:00",
+      "projeto_modrinth": "entity-player-compat"
     },
     {
       "nome": "EternalNether-v26.1.4-mc26.1.x-NeoForge.jar",
@@ -9754,6 +9864,35 @@
       "modpacks": [
         "VANILLA"
       ]
+    },
+    {
+      "nome": "pjemotefix-1.1.0+26.1.2.jar",
+      "ids": [
+        "pjemotefix"
+      ],
+      "versao": "1.1.0+26.1.2",
+      "nome_exibicao": "PJ Emote Fix",
+      "sha256": "9cbdafd39626f265fc77b832b51f6904e838a4b5b941b0683216ad47aed3a770",
+      "tamanho": 4742,
+      "classificacao": "servidor",
+      "motivo_classificacao": "displayTest=IGNORE_ALL_VERSION e sem conteudo visual",
+      "deps": [
+        {
+          "de": "pjemotefix",
+          "modId": "neoforge",
+          "tipo": "required",
+          "lado": "CLIENT",
+          "versao": "[26.1,)"
+        },
+        {
+          "de": "pjemotefix",
+          "modId": "entity_player_compat",
+          "tipo": "optional",
+          "lado": "CLIENT",
+          "versao": "[2,)"
+        }
+      ],
+      "primeira_vez": "2026-12-10T08:17:21-03:00"
     },
     {
       "nome": "pjhud-1.0.0+26.1.2.jar",
