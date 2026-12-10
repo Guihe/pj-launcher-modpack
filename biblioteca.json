@@ -10082,7 +10082,10 @@
       "motivo_classificacao": "na duvida, vai para o cliente (mais seguro do que faltar)",
       "url": "https://github.com/Guihe/pj-launcher-modpack/releases/download/biblioteca/pjtestelote-1.0.0.jar",
       "origem_url": "github-release",
-      "primeira_vez": "2026-12-10T08:01:26-03:00"
+      "primeira_vez": "2026-12-10T08:01:26-03:00",
+      "modpacks": [
+        "VANILLA"
+      ]
     },
     {
       "nome": "pjwaystones-1.0.0+26.1.2.jar",
