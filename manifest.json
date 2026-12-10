@@ -15,6 +15,18 @@
       "url": "https://raw.githubusercontent.com/Guihe/pj-launcher-modpack/main/resourcepacks/PJ-White.zip?v=52d2415d05",
       "sha256": "b7fa88ce9f6682ee3bab81496a21c8fa5df3c49d5104c1b7ccf1ea7dac76678e",
       "tamanho": 1061712
+    },
+    {
+      "nome": "FreshAnimations_v1.11.2_26.1+.zip",
+      "url": "https://cdn.modrinth.com/data/50dA9Sha/versions/xfE3qfr5/FreshAnimations_v1.11.2_26.1%2B.zip",
+      "sha256": "8df24af99d185e49612b16f8f7a5bfc637997728a8e9746d3349b1a44f901e05",
+      "tamanho": 778725
+    },
+    {
+      "nome": "FA+Player-v1.1.zip",
+      "url": "https://cdn.modrinth.com/data/TAIMVZCL/versions/Wj7NeGjP/FA%2BPlayer-v1.1.zip",
+      "sha256": "9ee3ae5b2fe5cd980e4041429dc66d88243f5f2420e2814e5361c746ad937f33",
+      "tamanho": 110203
     }
   ],
   "mods": [
