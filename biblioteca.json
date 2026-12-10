@@ -1,6 +1,6 @@
 {
   "descricao": "Cadastro permanente de todos os mods que ja passaram pelo servidor PJ.",
-  "total": 240,
+  "total": 241,
   "mods": [
     {
       "nome": "[Neoforge]ctov-26-1-4.0.1.jar",
@@ -9814,7 +9814,41 @@
           "versao": "[26.1.2]"
         }
       ],
-      "primeira_vez": "2026-12-09T22:57:22-03:00"
+      "primeira_vez": "2026-12-09T22:57:22-03:00",
+      "modpacks": [
+        "VANILLA"
+      ]
+    },
+    {
+      "nome": "pjrunas-1.0.0+26.1.2.jar",
+      "ids": [
+        "pjrunas"
+      ],
+      "versao": "1.0.0+26.1.2",
+      "nome_exibicao": "PJ Runas",
+      "sha256": "0c62255203847c64a41f21b03cb2fedd75511a04a3ac070288246b8508a93007",
+      "tamanho": 160180,
+      "classificacao": "ambos",
+      "motivo_classificacao": "adiciona texturas/modelos/idiomas (blocos, itens ou entidades)",
+      "url": "https://github.com/Guihe/pj-launcher-modpack/releases/download/biblioteca/0c62255203-pjrunas-1.0.0%2B26.1.2.jar",
+      "origem_url": "github-release",
+      "deps": [
+        {
+          "de": "pjrunas",
+          "modId": "neoforge",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1,)"
+        },
+        {
+          "de": "pjrunas",
+          "modId": "minecraft",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1.2]"
+        }
+      ],
+      "primeira_vez": "2026-12-09T23:18:48-03:00"
     },
     {
       "nome": "pjwaystones-1.0.0+26.1.2.jar",
