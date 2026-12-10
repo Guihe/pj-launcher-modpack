@@ -163,6 +163,15 @@
       ]
     },
     {
+      "nome": "BeyondEnchant-1.8.0.jar",
+      "tamanho": 127929,
+      "sha256": "bc8c1db308d80a07c8f10bca06d9bdd02db06dcbc61d44bfc9f158a948e85d08",
+      "url": "https://cdn.modrinth.com/data/t2pMCVgG/versions/XxkVqGbT/BeyondEnchant-1.8.0.jar",
+      "ids": [
+        "mr_beyondenchant"
+      ]
+    },
+    {
       "nome": "chunkloaders-1.2.9-neoforge-mc26.1.jar",
       "tamanho": 156041,
       "sha256": "2c0563c7ca33abd9aa6f48469bc60f6ddef82080f377f486dfacb7c0ce034c3a",
@@ -322,6 +331,15 @@
       "url": "https://edge.forgecdn.net/files/8923/147/dynamiclantern-2.0.0-mc26.1.2-neoforge.jar",
       "ids": [
         "dynamiclantern"
+      ]
+    },
+    {
+      "nome": "effortlessbuildingexpanded-neoforge-26.1.2-7.1.0.jar",
+      "tamanho": 1205730,
+      "sha256": "a28f3f446a77934617eed49b9c2267a2b35b65dfa859c651e98f2edfdeba3286",
+      "url": "https://edge.forgecdn.net/files/10111/856/effortlessbuildingexpanded-neoforge-26.1.2-7.1.0.jar",
+      "ids": [
+        "effortlessbuildingexpanded"
       ]
     },
     {
@@ -694,6 +712,24 @@
       ]
     },
     {
+      "nome": "NeoEnchant-1.2.0.jar",
+      "tamanho": 25489,
+      "sha256": "09b64c867befabe361ce2d5d96d49727953b651cb7a04275d3912ea6bbc9a1f8",
+      "url": "https://cdn.modrinth.com/data/bHyNNNwZ/versions/s8sRlCLt/NeoEnchant-1.2.0.jar",
+      "ids": [
+        "mr_nneoenchant_addonsstructure"
+      ]
+    },
+    {
+      "nome": "NeoEnchant-5.15.1.jar",
+      "tamanho": 742690,
+      "sha256": "92e845066c2cb381fefb6d543630688d1ed164a617d42883fdf71d7bc79bc1dd",
+      "url": "https://cdn.modrinth.com/data/BynmO8IO/versions/s9HzePgb/NeoEnchant-5.15.1.jar",
+      "ids": [
+        "mr_neoenchant"
+      ]
+    },
+    {
       "nome": "NotEnoughTrials-1.21.11-v6.0.jar",
       "tamanho": 5068087,
       "sha256": "edd3ae321454694eb9d9a857a6f3e6c729ede53b3b5292b5757d1d9217b21b75",
@@ -937,6 +973,15 @@
       ]
     },
     {
+      "nome": "sophisticated_emerald_upgrade-1.0.8.jar",
+      "tamanho": 115689,
+      "sha256": "028855648473b0e17867fb160eb2244fb1ed8dece68521cbfb6f214ece725473",
+      "url": "https://cdn.modrinth.com/data/qkIuMMRF/versions/QG0YDami/sophisticated_emerald_upgrade-1.0.8.jar",
+      "ids": [
+        "sophisticated_emerald_upgrade"
+      ]
+    },
+    {
       "nome": "sophisticatedbackpacks-26.1.2-3.26.23.2262.jar",
       "tamanho": 1287468,
       "sha256": "d7017db78f6ac05b9ae3f78d13fb679cbe1a236eb71c274469a0c3eb625dcf6d",
@@ -979,6 +1024,15 @@
       "url": "https://cdn.modrinth.com/data/NsYxnUJm/versions/9nZyT3Y3/stellarity-lite-3.0.5.12.jar",
       "ids": [
         "mr_stellarity_lite"
+      ]
+    },
+    {
+      "nome": "structural_beyond-1.1.1-universal.jar",
+      "tamanho": 645879,
+      "sha256": "882919885499cac9625c136ef56f9b70e423338afb0d579be6356d2af2a299a4",
+      "url": "https://cdn.modrinth.com/data/6Yica65F/versions/haVQQRRB/structural_beyond-1.1.1-universal.jar",
+      "ids": [
+        "structural_beyond"
       ]
     },
     {
