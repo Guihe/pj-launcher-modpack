@@ -886,6 +886,15 @@
       ]
     },
     {
+      "nome": "pjpropulsao-1.0.0.jar",
+      "tamanho": 70790,
+      "sha256": "8ae4db5738b442d1ca8e76862a63c6c2529485e0410d4f604a08b679de6f795a",
+      "url": "https://github.com/Guihe/pj-launcher-modpack/releases/download/biblioteca/pjpropulsao-1.0.0.jar",
+      "ids": [
+        "pjpropulsao"
+      ]
+    },
+    {
       "nome": "pjrunas-1.1.0+26.1.2.jar",
       "tamanho": 239632,
       "sha256": "bcb696751a5f98488ee93f89cab5260993abd516515e591f24934b08aedc592d",
