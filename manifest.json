@@ -235,6 +235,15 @@
       ]
     },
     {
+      "nome": "cosmeticarmornext-neoforge-26.1-v8.jar",
+      "tamanho": 190381,
+      "sha256": "fa335c00bb8e5446e109218fce1b845cf3868805e95f514524254c51d9884e0e",
+      "url": "https://edge.forgecdn.net/files/10045/260/cosmeticarmornext-neoforge-26.1-v8.jar",
+      "ids": [
+        "cosmeticarmorreworked"
+      ]
+    },
+    {
       "nome": "crazy-chambers-v1.3.0-mc26.3.jar",
       "tamanho": 1544566,
       "sha256": "a3ec9e1861ad02057480297117f7f188646c8fbca76c83733ed4374b28688927",
