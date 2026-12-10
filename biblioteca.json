@@ -1,6 +1,6 @@
 {
   "descricao": "Cadastro permanente de todos os mods que ja passaram pelo servidor PJ.",
-  "total": 249,
+  "total": 250,
   "mods": [
     {
       "nome": "[Neoforge]ctov-26-1-4.0.1.jar",
@@ -1534,6 +1534,9 @@
       "url": "https://cdn.modrinth.com/data/t2pMCVgG/versions/XxkVqGbT/BeyondEnchant-1.8.0.jar",
       "origem_url": "modrinth",
       "primeira_vez": "2026-12-10T06:42:43-03:00",
+      "modpacks": [
+        "VANILLA"
+      ],
       "projeto_modrinth": "beyondenchant"
     },
     {
@@ -3423,6 +3426,30 @@
       "projeto_modrinth": "corpse-x-curios-api-compat"
     },
     {
+      "nome": "cosmeticarmornext-neoforge-26.1-v8.jar",
+      "ids": [
+        "cosmeticarmorreworked"
+      ],
+      "versao": "26.1-v8",
+      "nome_exibicao": "Cosmetic Armor Next",
+      "sha256": "fa335c00bb8e5446e109218fce1b845cf3868805e95f514524254c51d9884e0e",
+      "tamanho": 190381,
+      "classificacao": "ambos",
+      "motivo_classificacao": "adiciona texturas/modelos/idiomas (blocos, itens ou entidades)",
+      "url": "https://edge.forgecdn.net/files/10045/260/cosmeticarmornext-neoforge-26.1-v8.jar",
+      "origem_url": "curseforge",
+      "deps": [
+        {
+          "de": "cosmeticarmorreworked",
+          "modId": "neoforge",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1,)"
+        }
+      ],
+      "primeira_vez": "2026-12-10T07:58:24-03:00"
+    },
+    {
       "nome": "crashexploitfixer-neoforge-2.0.0+26.1.2.jar",
       "ids": [
         "crashexploitfixer"
@@ -4142,7 +4169,10 @@
           "versao": "[1.5.0,)"
         }
       ],
-      "primeira_vez": "2026-12-10T06:42:43-03:00"
+      "primeira_vez": "2026-12-10T06:42:43-03:00",
+      "modpacks": [
+        "VANILLA"
+      ]
     },
     {
       "nome": "emotecraft-borrow-their-emote-1.0.2+26.1+neoforge.jar",
@@ -9055,6 +9085,9 @@
       "url": "https://cdn.modrinth.com/data/bHyNNNwZ/versions/s8sRlCLt/NeoEnchant-1.2.0.jar",
       "origem_url": "modrinth",
       "primeira_vez": "2026-12-10T06:42:43-03:00",
+      "modpacks": [
+        "VANILLA"
+      ],
       "projeto_modrinth": "nneoenchant-addons-structure"
     },
     {
@@ -9073,7 +9106,8 @@
       "primeira_vez": "2026-11-29T20:14:59-03:00",
       "modpacks": [
         "INICIAL",
-        "Principal"
+        "Principal",
+        "VANILLA"
       ],
       "projeto_modrinth": "neoenchant"
     },
@@ -11686,6 +11720,9 @@
         }
       ],
       "primeira_vez": "2026-12-10T06:42:43-03:00",
+      "modpacks": [
+        "VANILLA"
+      ],
       "projeto_modrinth": "sophisticated-backpackstorage-emerald-upgrade"
     },
     {
@@ -12314,6 +12351,9 @@
         }
       ],
       "primeira_vez": "2026-12-10T06:42:43-03:00",
+      "modpacks": [
+        "VANILLA"
+      ],
       "projeto_modrinth": "structural-beyond"
     },
     {
