@@ -847,6 +847,15 @@
       ]
     },
     {
+      "nome": "pjtestelote-1.0.0.jar",
+      "tamanho": 20412,
+      "sha256": "890e906aa5ef29ac891e6ed871bc624ff12d2b272bb23b880a973fd86e2868b9",
+      "url": "https://github.com/Guihe/pj-launcher-modpack/releases/download/biblioteca/pjtestelote-1.0.0.jar",
+      "ids": [
+        "pjtestelote"
+      ]
+    },
+    {
       "nome": "pjwaystones-1.0.0+26.1.2.jar",
       "tamanho": 105985,
       "sha256": "e0cc6f9c4920da59087db4bd4113bcd5daab5162dd95f953d43cfd514fa4eb92",
