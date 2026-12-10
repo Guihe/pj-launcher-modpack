@@ -802,10 +802,19 @@
       ]
     },
     {
-      "nome": "pjrunas-1.0.0+26.1.2.jar",
-      "tamanho": 160160,
-      "sha256": "93ab454726616c467d2ca3ee3f3ef96aae266a7fbcbe96021f0b97735cf2f5d2",
-      "url": "https://github.com/Guihe/pj-launcher-modpack/releases/download/biblioteca/93ab454726-pjrunas-1.0.0%2B26.1.2.jar",
+      "nome": "pjkibe-1.1.0+26.1.2.jar",
+      "tamanho": 364530,
+      "sha256": "380e9caddedd8eb677ea3b925d69dd57efbcab95456e67073612cc134a053bc3",
+      "url": "https://github.com/Guihe/pj-launcher-modpack/releases/download/biblioteca/pjkibe-1.1.0%2B26.1.2.jar",
+      "ids": [
+        "pj_kibe"
+      ]
+    },
+    {
+      "nome": "pjrunas-1.1.0+26.1.2.jar",
+      "tamanho": 239632,
+      "sha256": "bcb696751a5f98488ee93f89cab5260993abd516515e591f24934b08aedc592d",
+      "url": "https://github.com/Guihe/pj-launcher-modpack/releases/download/biblioteca/pjrunas-1.1.0%2B26.1.2.jar",
       "ids": [
         "pjrunas"
       ]
