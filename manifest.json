@@ -803,9 +803,9 @@
     },
     {
       "nome": "pjrunas-1.0.0+26.1.2.jar",
-      "tamanho": 158013,
-      "sha256": "ab22de63bf3f3e26ccdd72400f62f3b9dcf9373680a60b77538cf20254df8654",
-      "url": "https://github.com/Guihe/pj-launcher-modpack/releases/download/biblioteca/pjrunas-1.0.0%2B26.1.2.jar",
+      "tamanho": 160169,
+      "sha256": "3104e13aa55eeca1a0853988a99f43effc0d1845e7738eeecb767fd1ef0ffb82",
+      "url": "https://github.com/Guihe/pj-launcher-modpack/releases/download/biblioteca/3104e13aa5-pjrunas-1.0.0%2B26.1.2.jar",
       "ids": [
         "pjrunas"
       ]
