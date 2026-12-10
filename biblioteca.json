@@ -1,6 +1,6 @@
 {
   "descricao": "Cadastro permanente de todos os mods que ja passaram pelo servidor PJ.",
-  "total": 251,
+  "total": 252,
   "mods": [
     {
       "nome": "[Neoforge]ctov-26-1-4.0.1.jar",
@@ -9720,6 +9720,35 @@
       "modpacks": [
         "VANILLA"
       ]
+    },
+    {
+      "nome": "pjemotefix-1.0.0+26.1.2.jar",
+      "ids": [
+        "pjemotefix"
+      ],
+      "versao": "1.0.0+26.1.2",
+      "nome_exibicao": "PJ Emote Fix",
+      "sha256": "ccf5b8b83001f7b0f85945a18f3c1fe15db672ee26e69b26f57d034c63d02376",
+      "tamanho": 2953,
+      "classificacao": "servidor",
+      "motivo_classificacao": "displayTest=IGNORE_ALL_VERSION e sem conteudo visual",
+      "deps": [
+        {
+          "de": "pjemotefix",
+          "modId": "neoforge",
+          "tipo": "required",
+          "lado": "CLIENT",
+          "versao": "[26.1,)"
+        },
+        {
+          "de": "pjemotefix",
+          "modId": "entity_player_compat",
+          "tipo": "optional",
+          "lado": "CLIENT",
+          "versao": "[2,)"
+        }
+      ],
+      "primeira_vez": "2026-12-10T08:07:21-03:00"
     },
     {
       "nome": "pjhud-1.0.0+26.1.2.jar",
