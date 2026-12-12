@@ -67,6 +67,15 @@
       ]
     },
     {
+      "nome": "amber-neoforge-11.7.0+26.1.2.jar",
+      "tamanho": 416956,
+      "sha256": "f98eaa57fef687055117ebae50af8ba0cd7e01e5c9cef5474ea248656788e91b",
+      "url": "https://cdn.modrinth.com/data/vjGZJDu5/versions/XUQsFfVW/amber-neoforge-11.7.0%2B26.1.2.jar",
+      "ids": [
+        "amber"
+      ]
+    },
+    {
       "nome": "ancient_remnants-neoforge-26.1-1.3.1.jar",
       "tamanho": 12690874,
       "sha256": "2f169e57597e4c9c701fb59e79f3e7ad38636abc949c9038540506094e7adae2",
@@ -463,6 +472,15 @@
       ]
     },
     {
+      "nome": "ForgeConfigAPIPort-v26.1.5-mc26.1.x-NeoForge.jar",
+      "tamanho": 80987,
+      "sha256": "2dbbd0a4f81ba8764b674af9a3521bc5a5f4f806e756133b3b99efadd031fc0b",
+      "url": "https://cdn.modrinth.com/data/ohNO6lps/versions/gtX4TxQk/ForgeConfigAPIPort-v26.1.5-mc26.1.x-NeoForge.jar",
+      "ids": [
+        "forgeconfigapiport"
+      ]
+    },
+    {
       "nome": "fragmentum-neoforge-26.1-4.1.0.jar",
       "tamanho": 1376047,
       "sha256": "2160866310e4fb0e850b61d5c75de4563b40d365dc40f0598f43acb37443a073",
@@ -622,6 +640,15 @@
       "url": "https://cdn.modrinth.com/data/wz31BboV/versions/hYxFyk2Z/laserbridges-26.1.2-neoforge-6.3.jar",
       "ids": [
         "laserbridges"
+      ]
+    },
+    {
+      "nome": "liteminer-neoforge-3.5.0+26.1.2.jar",
+      "tamanho": 191708,
+      "sha256": "54183ce1181b861efed690adb0d8917b5df1b485b0f40ae97a31af7aaf464caa",
+      "url": "https://cdn.modrinth.com/data/VTnHoofC/versions/ITxoFQXj/liteminer-neoforge-3.5.0%2B26.1.2.jar",
+      "ids": [
+        "liteminer"
       ]
     },
     {
