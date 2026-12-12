@@ -4380,7 +4380,8 @@
       "bloqueado": true,
       "modpacks": [
         "INICIAL",
-        "Principal"
+        "Principal",
+        "VANILLA"
       ],
       "projeto_modrinth": "entity-cleaner"
     },
