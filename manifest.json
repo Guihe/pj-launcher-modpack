@@ -1192,6 +1192,15 @@
       ]
     },
     {
+      "nome": "villagerinabucket-neoforge-26.1.2-1.0.0.jar",
+      "tamanho": 48825,
+      "sha256": "48bb3e11a87de5a110b5615070b36500e7444f4ca1f50e61e81b31a430fcc767",
+      "url": "https://cdn.modrinth.com/data/IAvnm8Mq/versions/cgkChtGy/villagerinabucket-neoforge-26.1.2-1.0.0.jar",
+      "ids": [
+        "villagerinabucket"
+      ]
+    },
+    {
       "nome": "Visible Traders-2.4.0-universal.jar",
       "tamanho": 57426,
       "sha256": "f276224a82aaa4310febbe6dfe31747585073c2bef9eb3796e2874a25bdc9c6b",
