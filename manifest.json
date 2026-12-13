@@ -87,18 +87,15 @@
       "url": "https://raw.githubusercontent.com/Guihe/pj-launcher-modpack/9f5ddd3dacccdca1ebefa63f073602d66f61b7a0/resourcepacks/PJ-Quadros-Era-Perdida.zip?v=39e3e9d6a5",
       "sha256": "39e3e9d6a5c43da43faaa793eea478ce0004d2a285b43b0854d86599c962462e",
       "tamanho": 9932
-    }
-  ],
-  "packs_opcionais": [
+    },
     {
       "nome": "PJ-Waystone-Tech.zip",
       "url": "https://raw.githubusercontent.com/Guihe/pj-launcher-modpack/ff10b819c4844c0a85b54edf01fbb2bf27ffc20c/resourcepacks/PJ-Waystone-Tech.zip?v=084f834b93",
       "sha256": "084f834b93bd719c71d08493b17799f1bf94b750f12e39166df6305bdd4140c7",
-      "tamanho": 47214,
-      "titulo": "PJ Waystone Tech",
-      "descricao": "PJ Waystone Tech — janela com orb de energia"
+      "tamanho": 47214
     }
   ],
+  "packs_opcionais": [],
   "packs_regras": {
     "Excalibur_V26.1_01.zip": {
       "usar": "opcional",
@@ -233,9 +230,9 @@
       "ligar_uma_vez": true
     },
     "PJ-Waystone-Tech.zip": {
-      "usar": "opcional",
-      "ordem": 75,
-      "padrao": false,
+      "usar": "obrigatorio",
+      "ordem": 70,
+      "padrao": true,
       "grupo": "",
       "titulo": "PJ Waystone Tech",
       "descricao": "PJ Waystone Tech — janela com orb de energia",
