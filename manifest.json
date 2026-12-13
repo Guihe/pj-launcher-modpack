@@ -5,16 +5,28 @@
   "modpack": "VANILLA",
   "resourcepacks": [
     {
-      "nome": "PJ-Dark.zip",
-      "url": "https://raw.githubusercontent.com/Guihe/pj-launcher-modpack/main/resourcepacks/PJ-Dark.zip?v=0757f69b66",
-      "sha256": "70ac678f092be298fd0ccded2373efcd9240a6414cbf905cf204a7666613f3b2",
-      "tamanho": 1056023
+      "nome": "PJ-Dark-Menu.zip",
+      "url": "https://raw.githubusercontent.com/Guihe/pj-launcher-modpack/a268005279bd004e7cca6bc0dec62934a71fab7f/resourcepacks/PJ-Dark-Menu.zip?v=4218affec0",
+      "sha256": "4218affec02dbce1990685a2244907e7ec69bc08db786f80cda44b621c77fc79",
+      "tamanho": 2581576
     },
     {
-      "nome": "PJ-White.zip",
-      "url": "https://raw.githubusercontent.com/Guihe/pj-launcher-modpack/main/resourcepacks/PJ-White.zip?v=52d2415d05",
-      "sha256": "b7fa88ce9f6682ee3bab81496a21c8fa5df3c49d5104c1b7ccf1ea7dac76678e",
-      "tamanho": 1061712
+      "nome": "PJ-White-Menu.zip",
+      "url": "https://raw.githubusercontent.com/Guihe/pj-launcher-modpack/be85f974de1aa65085aa7d8fe8d5f8880dbdceb8/resourcepacks/PJ-White-Menu.zip?v=d7430db384",
+      "sha256": "d7430db38424194a583417672cff29856c446eda3a17197cbdcbe7ba2b98c581",
+      "tamanho": 2483003
+    },
+    {
+      "nome": "PJ-Dark-Inventario.zip",
+      "url": "https://raw.githubusercontent.com/Guihe/pj-launcher-modpack/ef72d43f678e6a83fd15e7b4e42c572f7bb5c923/resourcepacks/PJ-Dark-Inventario.zip?v=52ca2731b6",
+      "sha256": "52ca2731b6493e39af1c137d87d5046ebae50d773188cd668b9222d21e2bfd28",
+      "tamanho": 621479
+    },
+    {
+      "nome": "PJ-White-Inventario.zip",
+      "url": "https://raw.githubusercontent.com/Guihe/pj-launcher-modpack/15e09dea7ed0debe62fdd940749c72c826f2c633/resourcepacks/PJ-White-Inventario.zip?v=9321d7503a",
+      "sha256": "9321d7503a7a228ccb6f128bdbe5748732e51a4705d7b221c66b87db692003f1",
+      "tamanho": 640114
     },
     {
       "nome": "FreshAnimations_v1.11.2_26.1+.zip",
@@ -37,22 +49,40 @@
   ],
   "packs_opcionais": [],
   "packs_regras": {
-    "PJ-Dark.zip": {
+    "PJ-Dark-Menu.zip": {
       "usar": "opcional",
-      "ordem": 10,
+      "ordem": 12,
       "padrao": true,
-      "grupo": "visual",
-      "titulo": "PJ Dark",
-      "descricao": "Visual PJ Dark — vidro fosco",
+      "grupo": "menu",
+      "titulo": "PJ Dark · Menu",
+      "descricao": "PJ Dark Menu — telas escuras",
       "do_mod": false
     },
-    "PJ-White.zip": {
+    "PJ-White-Menu.zip": {
       "usar": "opcional",
-      "ordem": 20,
+      "ordem": 14,
       "padrao": false,
-      "grupo": "visual",
-      "titulo": "PJ White",
-      "descricao": "Visual PJ White — vidro claro",
+      "grupo": "menu",
+      "titulo": "PJ White · Menu",
+      "descricao": "PJ White Menu — telas claras",
+      "do_mod": false
+    },
+    "PJ-Dark-Inventario.zip": {
+      "usar": "opcional",
+      "ordem": 22,
+      "padrao": true,
+      "grupo": "inventario",
+      "titulo": "PJ Dark · Inventário",
+      "descricao": "PJ Dark Inventário — vidro fosco",
+      "do_mod": false
+    },
+    "PJ-White-Inventario.zip": {
+      "usar": "opcional",
+      "ordem": 24,
+      "padrao": false,
+      "grupo": "inventario",
+      "titulo": "PJ White · Inventário",
+      "descricao": "PJ White Inventário — vidro claro",
       "do_mod": false
     },
     "FreshAnimations_v1.11.2_26.1+.zip": {
@@ -84,6 +114,8 @@
     }
   },
   "packs_inativas": [
+    "PJ-Dark.zip",
+    "PJ-White.zip",
     "PJ-Grande.zip",
     "PJ-Teste.zip",
     "PJ-Teste2.zip"
