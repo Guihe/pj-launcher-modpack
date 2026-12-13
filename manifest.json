@@ -89,7 +89,16 @@
       "tamanho": 9932
     }
   ],
-  "packs_opcionais": [],
+  "packs_opcionais": [
+    {
+      "nome": "PJ-Waystone-Tech.zip",
+      "url": "https://raw.githubusercontent.com/Guihe/pj-launcher-modpack/ff10b819c4844c0a85b54edf01fbb2bf27ffc20c/resourcepacks/PJ-Waystone-Tech.zip?v=084f834b93",
+      "sha256": "084f834b93bd719c71d08493b17799f1bf94b750f12e39166df6305bdd4140c7",
+      "tamanho": 47214,
+      "titulo": "PJ Waystone Tech",
+      "descricao": "PJ Waystone Tech — janela com orb de energia"
+    }
+  ],
   "packs_regras": {
     "Excalibur_V26.1_01.zip": {
       "usar": "opcional",
@@ -222,6 +231,15 @@
       "descricao": "PJ Era Perdida — quadros das tecnologias",
       "do_mod": false,
       "ligar_uma_vez": true
+    },
+    "PJ-Waystone-Tech.zip": {
+      "usar": "opcional",
+      "ordem": 75,
+      "padrao": false,
+      "grupo": "",
+      "titulo": "PJ Waystone Tech",
+      "descricao": "PJ Waystone Tech — janela com orb de energia",
+      "do_mod": false
     }
   },
   "packs_inativas": [
