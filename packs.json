@@ -329,10 +329,10 @@
       "tamanho": 47214,
       "publicada_em": "2026-12-13T19:17:06-03:00",
       "ativa": true,
-      "download": "opcional",
-      "uso": "opcional",
-      "ordem": 75,
-      "padrao": false,
+      "download": "obrigatorio",
+      "uso": "obrigatorio",
+      "ordem": 70,
+      "padrao": true,
       "origem": "enviada"
     }
   ]
