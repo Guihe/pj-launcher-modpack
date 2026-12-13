@@ -306,6 +306,20 @@
       "padrao": false,
       "origem": "enviada",
       "removida": true
+    },
+    {
+      "nome": "PJ-Quadros-Era-Perdida.zip",
+      "titulo": "PJ Quadros Era Perdida",
+      "descricao": "PJ Era Perdida — quadros das tecnologias",
+      "sha256": "39e3e9d6a5c43da43faaa793eea478ce0004d2a285b43b0854d86599c962462e",
+      "tamanho": 9932,
+      "publicada_em": "2026-12-13T18:38:47-03:00",
+      "ativa": true,
+      "download": "opcional",
+      "uso": "opcional",
+      "ordem": 65,
+      "padrao": false,
+      "origem": "enviada"
     }
   ]
 }
