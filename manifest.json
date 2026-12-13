@@ -942,6 +942,15 @@
       ]
     },
     {
+      "nome": "pjemotefix-1.2.0+26.1.2.jar",
+      "tamanho": 6858,
+      "sha256": "a47b81e9f7fe0e19dee7471e6294e8fb49e825d19f717e1ded9bb95df372d01f",
+      "url": "https://github.com/Guihe/pj-launcher-modpack/releases/download/biblioteca/pjemotefix-1.2.0%2B26.1.2.jar",
+      "ids": [
+        "pjemotefix"
+      ]
+    },
+    {
       "nome": "pjhud-1.0.2+26.1.2.jar",
       "tamanho": 145188,
       "sha256": "1dec64cc754c4b792c93d12ff6756092b382a246a79cd170659a103ce144c76e",
