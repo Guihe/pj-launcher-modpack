@@ -35,7 +35,16 @@
       "tamanho": 13145
     }
   ],
-  "packs_opcionais": [],
+  "packs_opcionais": [
+    {
+      "nome": "PJ-Grande.zip",
+      "url": "https://github.com/Guihe/pj-launcher-modpack/releases/download/biblioteca/pack-225ce99cf90d-PJ-Grande.zip",
+      "sha256": "225ce99cf90d0b958f4d94fd5a71c53bca619045e8c82f21b80a512e08822ce9",
+      "tamanho": 47186219,
+      "titulo": "PJ Grande",
+      "descricao": "PJ teste grande"
+    }
+  ],
   "packs_regras": {
     "PJ-Dark.zip": {
       "usar": "opcional",
@@ -80,6 +89,15 @@
       "grupo": "",
       "titulo": "PJ Animacoes",
       "descricao": "PJ Animações v18 | ninja, crawl, herói e mais\nBase: Fresh Animations (FreshLX)",
+      "do_mod": false
+    },
+    "PJ-Grande.zip": {
+      "usar": "opcional",
+      "ordem": 60,
+      "padrao": false,
+      "grupo": "",
+      "titulo": "PJ Grande",
+      "descricao": "PJ teste grande",
       "do_mod": false
     }
   },
