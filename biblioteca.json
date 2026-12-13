@@ -1,6 +1,6 @@
 {
   "descricao": "Cadastro permanente de todos os mods que ja passaram pelo servidor PJ.",
-  "total": 263,
+  "total": 264,
   "mods": [
     {
       "nome": "[Neoforge]ctov-26-1-4.0.1.jar",
@@ -7260,6 +7260,74 @@
         "Principal"
       ],
       "projeto_modrinth": "immersive-optimization"
+    },
+    {
+      "nome": "iris-neoforge-1.11.4+mc26.1.2.jar",
+      "ids": [
+        "iris"
+      ],
+      "versao": "1.11.4+mc26.1.2",
+      "nome_exibicao": "Iris",
+      "sha256": "32d672a890d3c74f75227abc7e7ef048bbb83a799bf46632f03f0583d4c22be5",
+      "tamanho": 2756643,
+      "classificacao": "cliente",
+      "motivo_classificacao": "so cliente (pasta mods-cliente; o servidor nao carrega)",
+      "url": "https://cdn.modrinth.com/data/YL57xq9U/versions/qE5Y7GrZ/iris-neoforge-1.11.4%2Bmc26.1.2.jar",
+      "origem_url": "modrinth",
+      "deps": [
+        {
+          "de": "iris",
+          "modId": "minecraft",
+          "tipo": "required",
+          "lado": "CLIENT",
+          "versao": "[1.21.3,)"
+        },
+        {
+          "de": "iris",
+          "modId": "neoforge",
+          "tipo": "required",
+          "lado": "CLIENT",
+          "versao": "[21.3.9-beta,)"
+        },
+        {
+          "de": "iris",
+          "modId": "embeddium",
+          "tipo": "incompatible",
+          "lado": "CLIENT",
+          "versao": "[0.0.1,)"
+        },
+        {
+          "de": "iris",
+          "modId": "sodium",
+          "tipo": "required",
+          "lado": "CLIENT",
+          "versao": "[0.6,)"
+        }
+      ],
+      "embutidos": [
+        {
+          "arquivo": "glsl-transformer-3.0.0-pre3.jar",
+          "ids": [],
+          "versao": "",
+          "deps": []
+        },
+        {
+          "arquivo": "jcpp-1.4.14.jar",
+          "ids": [],
+          "versao": "",
+          "deps": []
+        },
+        {
+          "arquivo": "antlr4-runtime-4.13.1.jar",
+          "ids": [],
+          "versao": "",
+          "deps": []
+        }
+      ],
+      "primeira_vez": "2026-12-13T07:09:26-03:00",
+      "projeto_modrinth": "iris",
+      "opcional": true,
+      "so_cliente": true
     },
     {
       "nome": "irons_lib-26.1.2-2.4.0.jar",
