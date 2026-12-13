@@ -957,7 +957,7 @@
       "sha256": "9284f552b722637e6951d7d49723fb96f58c5a93f868d7ac58e9633be5a30209",
       "tamanho": 1233255,
       "classificacao": "ambos",
-      "motivo_classificacao": "Modrinth: cliente required, servidor required",
+      "motivo_classificacao": "escolhido ao aprovar",
       "url": "https://raw.githubusercontent.com/Guihe/pj-launcher-modpack/main/mods/artifacts-neoforge-15.1.3.jar",
       "origem_url": "manifesto anterior",
       "deps": [
@@ -1034,7 +1034,8 @@
         "INICIAL",
         "Principal"
       ],
-      "projeto_modrinth": "artifacts"
+      "projeto_modrinth": "artifacts",
+      "opcional": false
     },
     {
       "nome": "astras-trim-bonuses-1.2.1.jar",
@@ -10450,7 +10451,10 @@
           "versao": "[26.1.2]"
         }
       ],
-      "primeira_vez": "2026-12-13T09:38:59-03:00"
+      "primeira_vez": "2026-12-13T09:38:59-03:00",
+      "modpacks": [
+        "VANILLA"
+      ]
     },
     {
       "nome": "pjpropulsao-1.0.0.jar",
@@ -10719,7 +10723,10 @@
           "versao": "[26.1.2]"
         }
       ],
-      "primeira_vez": "2026-12-13T09:38:59-03:00"
+      "primeira_vez": "2026-12-13T09:38:59-03:00",
+      "modpacks": [
+        "VANILLA"
+      ]
     },
     {
       "nome": "pjtestelote-1.0.0.jar",
