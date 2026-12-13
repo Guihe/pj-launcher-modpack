@@ -42,9 +42,9 @@
     },
     {
       "nome": "PJ-Animacoes.zip",
-      "url": "https://raw.githubusercontent.com/Guihe/pj-launcher-modpack/main/resourcepacks/PJ-Animacoes.zip?v=5bfd3964bc",
-      "sha256": "5bfd3964bc186c1614b6ec22c6644d8fc82087fa14d0810ca5a1b4448045536b",
-      "tamanho": 13145
+      "url": "https://raw.githubusercontent.com/Guihe/pj-launcher-modpack/6cdbe1753534b46a64149618b64546ec54d9d3ab/resourcepacks/PJ-Animacoes.zip?v=f74e0f017b",
+      "sha256": "f74e0f017b14564a3e643c4e021135c91e7c72c93b86d12b54110217ae80c50e",
+      "tamanho": 14067
     }
   ],
   "packs_opcionais": [],
@@ -109,7 +109,7 @@
       "padrao": false,
       "grupo": "",
       "titulo": "PJ Animacoes",
-      "descricao": "PJ Animações v18 | ninja, crawl, herói e mais\nBase: Fresh Animations (FreshLX)",
+      "descricao": "PJ Animações v19 | ninja, crawl, herói e mais\nBase: Fresh Animations (FreshLX)",
       "do_mod": false
     }
   },
