@@ -320,6 +320,20 @@
       "ordem": 65,
       "padrao": true,
       "origem": "enviada"
+    },
+    {
+      "nome": "PJ-Waystone-Tech.zip",
+      "titulo": "PJ Waystone Tech",
+      "descricao": "PJ Waystone Tech — janela com orb de energia",
+      "sha256": "084f834b93bd719c71d08493b17799f1bf94b750f12e39166df6305bdd4140c7",
+      "tamanho": 47214,
+      "publicada_em": "2026-12-13T19:17:06-03:00",
+      "ativa": true,
+      "download": "opcional",
+      "uso": "opcional",
+      "ordem": 75,
+      "padrao": false,
+      "origem": "enviada"
     }
   ]
 }
