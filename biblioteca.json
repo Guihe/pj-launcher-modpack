@@ -7479,7 +7479,7 @@
         "VANILLA"
       ],
       "projeto_modrinth": "iris",
-      "opcional": true,
+      "opcional": false,
       "so_cliente": true
     },
     {
@@ -10942,6 +10942,9 @@
         }
       ],
       "primeira_vez": "2026-12-13T20:15:24-03:00",
+      "modpacks": [
+        "VANILLA"
+      ],
       "opcional": false
     },
     {
