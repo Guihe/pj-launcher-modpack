@@ -86,7 +86,8 @@
       "uso": "opcional",
       "ordem": 60,
       "padrao": false,
-      "origem": "enviada"
+      "origem": "enviada",
+      "removida": true
     }
   ]
 }
