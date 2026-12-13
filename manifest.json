@@ -5,6 +5,18 @@
   "modpack": "VANILLA",
   "resourcepacks": [
     {
+      "nome": "Excalibur_V26.1_01.zip",
+      "url": "https://cdn.modrinth.com/data/hJAzl1Bs/versions/ScfKVGaF/Excalibur_V26.1_01.zip",
+      "sha256": "d7ce84c37db47ccf16f1c43e4cb7309dd01ff1cea29ba48d93a0e345ca8b09cd",
+      "tamanho": 20513069
+    },
+    {
+      "nome": "JICKLUS.zip",
+      "url": "https://cdn.modrinth.com/data/E4PmmlqX/versions/M7WLtQuy/JICKLUS.zip",
+      "sha256": "86aca19b70aa1c4f5a6e52489d9a61e51f1d90878a9044011f50c3979026e5d5",
+      "tamanho": 17497466
+    },
+    {
       "nome": "PJ-Dark-Menu.zip",
       "url": "https://raw.githubusercontent.com/Guihe/pj-launcher-modpack/a268005279bd004e7cca6bc0dec62934a71fab7f/resourcepacks/PJ-Dark-Menu.zip?v=4218affec0",
       "sha256": "4218affec02dbce1990685a2244907e7ec69bc08db786f80cda44b621c77fc79",
@@ -49,6 +61,28 @@
   ],
   "packs_opcionais": [],
   "packs_regras": {
+    "Excalibur_V26.1_01.zip": {
+      "usar": "opcional",
+      "ordem": 5,
+      "padrao": false,
+      "grupo": "",
+      "titulo": "Excalibur",
+      "descricao": "Adventure Awaits \nBy Maffhew for MC 26.1",
+      "do_mod": false,
+      "autor": "Maffhew",
+      "pagina": "https://modrinth.com/resourcepack/excal"
+    },
+    "JICKLUS.zip": {
+      "usar": "opcional",
+      "ordem": 6,
+      "padrao": false,
+      "grupo": "",
+      "titulo": "JICKLUS",
+      "descricao": "A pack by Jack!",
+      "do_mod": false,
+      "autor": "jicklus",
+      "pagina": "https://modrinth.com/resourcepack/jicklus"
+    },
     "PJ-Dark-Menu.zip": {
       "usar": "opcional",
       "ordem": 12,
