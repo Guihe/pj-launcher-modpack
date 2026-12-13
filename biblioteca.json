@@ -4505,6 +4505,9 @@
         }
       ],
       "primeira_vez": "2026-12-13T18:28:35-03:00",
+      "modpacks": [
+        "VANILLA"
+      ],
       "projeto_modrinth": "enderio",
       "opcional": false
     },
