@@ -81,18 +81,15 @@
       "url": "https://raw.githubusercontent.com/Guihe/pj-launcher-modpack/aabfa175c2da0a170bccfe08dab316a9cb1067a3/resourcepacks/PJ-Mapa-Nuvem-Lilas.zip?v=30d5b4132d",
       "sha256": "30d5b4132d169d38b92a1586970e5973ba3f6400bcd433aa337deaf90590b7ea",
       "tamanho": 10094
-    }
-  ],
-  "packs_opcionais": [
+    },
     {
       "nome": "PJ-Quadros-Era-Perdida.zip",
       "url": "https://raw.githubusercontent.com/Guihe/pj-launcher-modpack/9f5ddd3dacccdca1ebefa63f073602d66f61b7a0/resourcepacks/PJ-Quadros-Era-Perdida.zip?v=39e3e9d6a5",
       "sha256": "39e3e9d6a5c43da43faaa793eea478ce0004d2a285b43b0854d86599c962462e",
-      "tamanho": 9932,
-      "titulo": "PJ Quadros Era Perdida",
-      "descricao": "PJ Era Perdida — quadros das tecnologias"
+      "tamanho": 9932
     }
   ],
+  "packs_opcionais": [],
   "packs_regras": {
     "Excalibur_V26.1_01.zip": {
       "usar": "opcional",
@@ -219,11 +216,12 @@
     "PJ-Quadros-Era-Perdida.zip": {
       "usar": "opcional",
       "ordem": 65,
-      "padrao": false,
+      "padrao": true,
       "grupo": "",
       "titulo": "PJ Quadros Era Perdida",
       "descricao": "PJ Era Perdida — quadros das tecnologias",
-      "do_mod": false
+      "do_mod": false,
+      "ligar_uma_vez": true
     }
   },
   "packs_inativas": [
