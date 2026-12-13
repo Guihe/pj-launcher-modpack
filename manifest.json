@@ -1192,15 +1192,6 @@
       ]
     },
     {
-      "nome": "pjreliquias-1.0.0.jar",
-      "tamanho": 41099,
-      "sha256": "72ba65117e40caf6659870c8c98e89ffd93a439f66618ee9a1a785272e7ff1c5",
-      "url": "https://github.com/Guihe/pj-launcher-modpack/releases/download/biblioteca/pjreliquias-1.0.0.jar",
-      "ids": [
-        "pjreliquias"
-      ]
-    },
-    {
       "nome": "pjrunas-1.1.1+26.1.2.jar",
       "tamanho": 240980,
       "sha256": "03b3362338345d4c0957097402032f0b0d2b98083c171d85d0b6342f232c8fb9",
