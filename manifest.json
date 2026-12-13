@@ -252,8 +252,10 @@
   ],
   "liberacao": {
     "exigir": true,
-    "aparelhos": [],
-    "assinatura": "186ea7fbb1640e14c3bd13b68146612ecf8d14b4516e5340d0d22aabde0cd5d9"
+    "aparelhos": [
+      "8d88b6fc0ad087a746ff3345ac2c5c7463007365fdb955997827f38d47b6e923"
+    ],
+    "assinatura": "8044c55cefdff98c0471324709084dbcc5240e24b711518b753740f9fdade6e6"
   },
   "mods": [
     {
