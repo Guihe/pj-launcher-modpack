@@ -1,6 +1,6 @@
 {
   "descricao": "Cadastro permanente de todos os mods que ja passaram pelo servidor PJ.",
-  "total": 278,
+  "total": 280,
   "mods": [
     {
       "nome": "[Neoforge]ctov-26-1-4.0.1.jar",
@@ -10948,6 +10948,36 @@
       "opcional": false
     },
     {
+      "nome": "pjreliquias-1.0.0.jar",
+      "ids": [
+        "pjreliquias"
+      ],
+      "versao": "1.0.0",
+      "nome_exibicao": "PJ Reliquias",
+      "sha256": "4d10b1e9dbf4f48c696d08b9b794e42876de03c124d3212c53aba2d11c7a4b0a",
+      "tamanho": 48650,
+      "classificacao": "servidor",
+      "motivo_classificacao": "mesma escolha da versao anterior",
+      "deps": [
+        {
+          "de": "pjreliquias",
+          "modId": "neoforge",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1.2,26.2)"
+        },
+        {
+          "de": "pjreliquias",
+          "modId": "minecraft",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1.2]"
+        }
+      ],
+      "primeira_vez": "2026-12-13T20:25:02-03:00",
+      "opcional": false
+    },
+    {
       "nome": "pjrunas-1.0.0+26.1.2.jar",
       "ids": [
         "pjrunas"
@@ -11209,6 +11239,44 @@
       "modpacks": [
         "VANILLA"
       ]
+    },
+    {
+      "nome": "pjwaystones-1.0.1+26.1.2.jar",
+      "ids": [
+        "pjwaystones"
+      ],
+      "versao": "1.0.1+26.1.2",
+      "nome_exibicao": "PJ Waystones Tech",
+      "sha256": "6be1283efa8427b18583f04c7cb74070667e1d12d2f2be398967500b1c553d40",
+      "tamanho": 105931,
+      "classificacao": "ambos",
+      "motivo_classificacao": "adiciona texturas/modelos/idiomas (blocos, itens ou entidades)",
+      "url": "https://github.com/Guihe/pj-launcher-modpack/releases/download/biblioteca/pjwaystones-1.0.1%2B26.1.2.jar",
+      "origem_url": "github-release",
+      "deps": [
+        {
+          "de": "pjwaystones",
+          "modId": "neoforge",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1,)"
+        },
+        {
+          "de": "pjwaystones",
+          "modId": "minecraft",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1.2]"
+        },
+        {
+          "de": "pjwaystones",
+          "modId": "waystones",
+          "tipo": "optional",
+          "lado": "BOTH",
+          "versao": "[26,)"
+        }
+      ],
+      "primeira_vez": "2026-12-13T20:25:02-03:00"
     },
     {
       "nome": "PlacablePlants-Expanded-NeoForge-26.1.x-v1.1.0.jar",
