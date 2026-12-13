@@ -35,6 +35,55 @@
       "tamanho": 13145
     }
   ],
+  "packs_opcionais": [],
+  "packs_regras": {
+    "PJ-Dark.zip": {
+      "usar": "opcional",
+      "ordem": 10,
+      "padrao": true,
+      "grupo": "visual",
+      "titulo": "PJ Dark",
+      "descricao": "Visual PJ Dark — vidro fosco",
+      "do_mod": false
+    },
+    "PJ-White.zip": {
+      "usar": "opcional",
+      "ordem": 20,
+      "padrao": false,
+      "grupo": "visual",
+      "titulo": "PJ White",
+      "descricao": "Visual PJ White — vidro claro",
+      "do_mod": false
+    },
+    "FreshAnimations_v1.11.2_26.1+.zip": {
+      "usar": "obrigatorio",
+      "ordem": 30,
+      "padrao": false,
+      "grupo": "",
+      "titulo": "FreshAnimations v1.11.2 26.1+",
+      "descricao": "■ 1.11.2 BASE\n■ By FreshLX",
+      "do_mod": true
+    },
+    "FA+Player-v1.1.zip": {
+      "usar": "obrigatorio",
+      "ordem": 40,
+      "padrao": false,
+      "grupo": "",
+      "titulo": "FA+Player v1.1",
+      "descricao": "■ 1.1 : Player Add-on\n■ By FreshLX",
+      "do_mod": true
+    },
+    "PJ-Animacoes.zip": {
+      "usar": "opcional",
+      "ordem": 50,
+      "padrao": false,
+      "grupo": "",
+      "titulo": "PJ Animacoes",
+      "descricao": "PJ Animações v18 | ninja, crawl, herói e mais\nBase: Fresh Animations (FreshLX)",
+      "do_mod": false
+    }
+  },
+  "packs_inativas": [],
   "mods": [
     {
       "nome": "ae2importexportcard-26.1.2-2.3.1.jar",
@@ -1244,53 +1293,5 @@
       ]
     }
   ],
-  "packs_opcionais": [],
-  "packs_regras": {
-    "PJ-Dark.zip": {
-      "usar": "opcional",
-      "ordem": 10,
-      "padrao": true,
-      "grupo": "visual",
-      "titulo": "PJ Dark",
-      "descricao": "Visual PJ Dark — vidro fosco",
-      "do_mod": false
-    },
-    "PJ-White.zip": {
-      "usar": "opcional",
-      "ordem": 20,
-      "padrao": false,
-      "grupo": "visual",
-      "titulo": "PJ White",
-      "descricao": "Visual PJ White — vidro claro",
-      "do_mod": false
-    },
-    "FreshAnimations_v1.11.2_26.1+.zip": {
-      "usar": "obrigatorio",
-      "ordem": 30,
-      "padrao": false,
-      "grupo": "",
-      "titulo": "FreshAnimations v1.11.2 26.1+",
-      "descricao": "■ 1.11.2 BASE\n■ By FreshLX",
-      "do_mod": true
-    },
-    "FA+Player-v1.1.zip": {
-      "usar": "obrigatorio",
-      "ordem": 40,
-      "padrao": false,
-      "grupo": "",
-      "titulo": "FA+Player v1.1",
-      "descricao": "■ 1.1 : Player Add-on\n■ By FreshLX",
-      "do_mod": true
-    },
-    "PJ-Animacoes.zip": {
-      "usar": "opcional",
-      "ordem": 50,
-      "padrao": false,
-      "grupo": "",
-      "titulo": "PJ Animacoes",
-      "descricao": "PJ Animações v18 | ninja, crawl, herói e mais\nBase: Fresh Animations (FreshLX)",
-      "do_mod": false
-    }
-  },
-  "packs_inativas": []
+  "mods_opcionais": []
 }
