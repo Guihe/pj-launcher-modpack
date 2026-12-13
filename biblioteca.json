@@ -1,6 +1,6 @@
 {
   "descricao": "Cadastro permanente de todos os mods que ja passaram pelo servidor PJ.",
-  "total": 275,
+  "total": 276,
   "mods": [
     {
       "nome": "[Neoforge]ctov-26-1-4.0.1.jar",
@@ -10846,6 +10846,36 @@
       "modpacks": [
         "VANILLA"
       ],
+      "opcional": false
+    },
+    {
+      "nome": "pjreliquias-1.0.0.jar",
+      "ids": [
+        "pjreliquias"
+      ],
+      "versao": "1.0.0",
+      "nome_exibicao": "PJ Reliquias",
+      "sha256": "c9a80b2248a11e12995e7729de3d07024942af24964ef55f880f1cd0839c23d9",
+      "tamanho": 45005,
+      "classificacao": "servidor",
+      "motivo_classificacao": "mesma escolha da versao anterior",
+      "deps": [
+        {
+          "de": "pjreliquias",
+          "modId": "neoforge",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1.2,26.2)"
+        },
+        {
+          "de": "pjreliquias",
+          "modId": "minecraft",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1.2]"
+        }
+      ],
+      "primeira_vez": "2026-12-13T19:45:21-03:00",
       "opcional": false
     },
     {
