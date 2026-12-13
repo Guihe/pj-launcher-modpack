@@ -330,7 +330,7 @@
       "publicada_em": "2026-12-13T19:17:06-03:00",
       "ativa": true,
       "download": "obrigatorio",
-      "uso": "obrigatorio",
+      "uso": "opcional",
       "ordem": 70,
       "padrao": true,
       "origem": "enviada"
