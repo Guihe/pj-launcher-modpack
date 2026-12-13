@@ -5,6 +5,18 @@
   "modpack": "VANILLA",
   "resourcepacks": [
     {
+      "nome": "Everwild_1.5.zip",
+      "url": "https://cdn.modrinth.com/data/XBpzrf1L/versions/7RRp1L4V/Everwild_1.5.zip",
+      "sha256": "ec1baef2d7657bfbec726c5a1c1478b6117977d28fdf9647c3d23c561a51dbda",
+      "tamanho": 15851628
+    },
+    {
+      "nome": "PJ-Era-Perdida-Everwild.zip",
+      "url": "https://raw.githubusercontent.com/Guihe/pj-launcher-modpack/ef581986464fb891e48d1c51fde842036a5e0e31/resourcepacks/PJ-Era-Perdida-Everwild.zip?v=52681b3ab8",
+      "sha256": "52681b3ab814447836be846e3151083b2f216665a5a8caa97a81d6083496c3a2",
+      "tamanho": 53286
+    },
+    {
       "nome": "PJ-Dark-Menu.zip",
       "url": "https://raw.githubusercontent.com/Guihe/pj-launcher-modpack/a268005279bd004e7cca6bc0dec62934a71fab7f/resourcepacks/PJ-Dark-Menu.zip?v=4218affec0",
       "sha256": "4218affec02dbce1990685a2244907e7ec69bc08db786f80cda44b621c77fc79",
@@ -49,6 +61,29 @@
   ],
   "packs_opcionais": [],
   "packs_regras": {
+    "Everwild_1.5.zip": {
+      "usar": "opcional",
+      "ordem": 5,
+      "padrao": true,
+      "grupo": "",
+      "titulo": "Everwild",
+      "descricao": "A MedieVanilla Experience",
+      "do_mod": false,
+      "ligar_uma_vez": true,
+      "autor": "Hardek",
+      "pagina": "https://modrinth.com/resourcepack/everwild-rp"
+    },
+    "PJ-Era-Perdida-Everwild.zip": {
+      "usar": "opcional",
+      "ordem": 8,
+      "padrao": true,
+      "grupo": "",
+      "titulo": "PJ Era Perdida",
+      "descricao": "PJ Era Perdida — complemento do Everwild",
+      "do_mod": false,
+      "requer": "Everwild_1.5.zip",
+      "ligar_uma_vez": true
+    },
     "PJ-Dark-Menu.zip": {
       "usar": "opcional",
       "ordem": 12,
