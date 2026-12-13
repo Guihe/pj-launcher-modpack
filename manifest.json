@@ -234,6 +234,13 @@
       ]
     }
   ],
+  "liberacao": {
+    "exigir": true,
+    "aparelhos": [
+      "8d88b6fc0ad087a746ff3345ac2c5c7463007365fdb955997827f38d47b6e923"
+    ],
+    "assinatura": "8044c55cefdff98c0471324709084dbcc5240e24b711518b753740f9fdade6e6"
+  },
   "mods": [
     {
       "nome": "ae2importexportcard-26.1.2-2.3.1.jar",
@@ -593,6 +600,15 @@
       "url": "https://cdn.modrinth.com/data/pZ2wrerK/versions/7xQ43ksm/emotecraft-for-MC26.1.2-3.3.0-b.build.177.jar",
       "ids": [
         "emotecraft"
+      ]
+    },
+    {
+      "nome": "enderio-9.0.7-alpha.jar",
+      "tamanho": 6584576,
+      "sha256": "8fdf5fa27ea709845a337965cfb3cd0a0bb7c8d19976ea514c5a3dee06a3a477",
+      "url": "https://cdn.modrinth.com/data/49ZofO4f/versions/N6zrKYgj/enderio-9.0.7-alpha.jar",
+      "ids": [
+        "enderio"
       ]
     },
     {
@@ -1460,12 +1476,5 @@
         "yungsapi"
       ]
     }
-  ],
-  "liberacao": {
-    "exigir": true,
-    "aparelhos": [
-      "8d88b6fc0ad087a746ff3345ac2c5c7463007365fdb955997827f38d47b6e923"
-    ],
-    "assinatura": "8044c55cefdff98c0471324709084dbcc5240e24b711518b753740f9fdade6e6"
-  }
+  ]
 }
