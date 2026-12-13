@@ -38,11 +38,11 @@
   "packs_opcionais": [
     {
       "nome": "PJ-Teste.zip",
-      "url": "https://raw.githubusercontent.com/Guihe/pj-launcher-modpack/main/resourcepacks/PJ-Teste.zip?v=8832af098b",
-      "sha256": "8832af098b62fc4e7a9f626721d32fbeee64ec4f0af8744917abfa5a4ff25716",
+      "url": "https://raw.githubusercontent.com/Guihe/pj-launcher-modpack/main/resourcepacks/PJ-Teste.zip?v=636dbb2af1",
+      "sha256": "636dbb2af1d1a1d128b5e24064075b6e0f1c9d5da9da2147e60fdf5778b554d4",
       "tamanho": 341,
       "titulo": "Pack de teste",
-      "descricao": "PJ pack de teste v1"
+      "descricao": "PJ pack de teste v2"
     }
   ],
   "packs_regras": {
@@ -97,7 +97,7 @@
       "padrao": false,
       "grupo": "",
       "titulo": "Pack de teste",
-      "descricao": "PJ pack de teste v1",
+      "descricao": "PJ pack de teste v2",
       "do_mod": false
     }
   },
