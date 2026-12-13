@@ -57,6 +57,30 @@
       "url": "https://raw.githubusercontent.com/Guihe/pj-launcher-modpack/6cdbe1753534b46a64149618b64546ec54d9d3ab/resourcepacks/PJ-Animacoes.zip?v=f74e0f017b",
       "sha256": "f74e0f017b14564a3e643c4e021135c91e7c72c93b86d12b54110217ae80c50e",
       "tamanho": 14067
+    },
+    {
+      "nome": "PJ-Mapa.zip",
+      "url": "https://raw.githubusercontent.com/Guihe/pj-launcher-modpack/f38e88745e4d2e2784347810db6deb4e7cf98d5b/resourcepacks/PJ-Mapa.zip?v=c9acaf1826",
+      "sha256": "c9acaf18263ec25baa38ce8bae6542ee277def452a4ae157c3b4695eb2d258a5",
+      "tamanho": 72346
+    },
+    {
+      "nome": "PJ-Mapa-Nuvem-Aurora.zip",
+      "url": "https://raw.githubusercontent.com/Guihe/pj-launcher-modpack/1efb4e2b0c9575ba8a66383768e6197a9f5aa12d/resourcepacks/PJ-Mapa-Nuvem-Aurora.zip?v=d5f07d60fe",
+      "sha256": "d5f07d60fe9a263cb990f44bbd096b7aaf4c7559e7534ae7c7395f81c2c408c6",
+      "tamanho": 10233
+    },
+    {
+      "nome": "PJ-Mapa-Nuvem-DeepDark.zip",
+      "url": "https://raw.githubusercontent.com/Guihe/pj-launcher-modpack/1fe24c81b149f12221b4aee1021f09831697b9e1/resourcepacks/PJ-Mapa-Nuvem-DeepDark.zip?v=b661182997",
+      "sha256": "b661182997319e475978020831bbfb90db9bef9c105877ce28321c5515ffd13d",
+      "tamanho": 10342
+    },
+    {
+      "nome": "PJ-Mapa-Nuvem-Lilas.zip",
+      "url": "https://raw.githubusercontent.com/Guihe/pj-launcher-modpack/aabfa175c2da0a170bccfe08dab316a9cb1067a3/resourcepacks/PJ-Mapa-Nuvem-Lilas.zip?v=30d5b4132d",
+      "sha256": "30d5b4132d169d38b92a1586970e5973ba3f6400bcd433aa337deaf90590b7ea",
+      "tamanho": 10094
     }
   ],
   "packs_opcionais": [],
@@ -144,6 +168,43 @@
       "grupo": "",
       "titulo": "PJ Animacoes",
       "descricao": "PJ Animações v19 | ninja, crawl, herói e mais\nBase: Fresh Animations (FreshLX)",
+      "do_mod": false
+    },
+    "PJ-Mapa.zip": {
+      "usar": "opcional",
+      "ordem": 52,
+      "padrao": true,
+      "grupo": "",
+      "titulo": "PJ Mapa",
+      "descricao": "Ícones de mobs, borda PJ, nuvens do painel e tradução do mapa.",
+      "do_mod": false,
+      "ligar_uma_vez": true
+    },
+    "PJ-Mapa-Nuvem-Aurora.zip": {
+      "usar": "opcional",
+      "ordem": 53,
+      "padrao": false,
+      "grupo": "nuvem",
+      "titulo": "PJ Mapa · Nuvem Aurora",
+      "descricao": "Troca as nuvens do mapa. Ligue acima do PJ Mapa.",
+      "do_mod": false
+    },
+    "PJ-Mapa-Nuvem-DeepDark.zip": {
+      "usar": "opcional",
+      "ordem": 54,
+      "padrao": false,
+      "grupo": "nuvem",
+      "titulo": "PJ Mapa · Nuvem Deep Dark",
+      "descricao": "Troca as nuvens do mapa. Ligue acima do PJ Mapa.",
+      "do_mod": false
+    },
+    "PJ-Mapa-Nuvem-Lilas.zip": {
+      "usar": "opcional",
+      "ordem": 55,
+      "padrao": false,
+      "grupo": "nuvem",
+      "titulo": "PJ Mapa · Nuvem Lilás",
+      "descricao": "Troca as nuvens do mapa. Ligue acima do PJ Mapa.",
       "do_mod": false
     }
   },
