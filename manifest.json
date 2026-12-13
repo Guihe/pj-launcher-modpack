@@ -27,6 +27,12 @@
       "url": "https://cdn.modrinth.com/data/TAIMVZCL/versions/Wj7NeGjP/FA%2BPlayer-v1.1.zip",
       "sha256": "9ee3ae5b2fe5cd980e4041429dc66d88243f5f2420e2814e5361c746ad937f33",
       "tamanho": 110203
+    },
+    {
+      "nome": "PJ-Animacoes.zip",
+      "url": "https://raw.githubusercontent.com/Guihe/pj-launcher-modpack/main/resourcepacks/PJ-Animacoes.zip?v=6517ba61ef",
+      "sha256": "6517ba61efe4cdf943f4904aeced47e7ba5f32e8c12abe7bd74280412847e2e3",
+      "tamanho": 13142
     }
   ],
   "mods": [
