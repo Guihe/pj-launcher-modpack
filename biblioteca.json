@@ -1,6 +1,6 @@
 {
   "descricao": "Cadastro permanente de todos os mods que ja passaram pelo servidor PJ.",
-  "total": 273,
+  "total": 274,
   "mods": [
     {
       "nome": "[Neoforge]ctov-26-1-4.0.1.jar",
@@ -4362,6 +4362,151 @@
         "VANILLA"
       ],
       "projeto_modrinth": "enchanted-fishing-line"
+    },
+    {
+      "nome": "enderio-9.0.7-alpha.jar",
+      "ids": [
+        "enderio"
+      ],
+      "versao": "9.0.7-alpha",
+      "nome_exibicao": "Ender IO",
+      "sha256": "8fdf5fa27ea709845a337965cfb3cd0a0bb7c8d19976ea514c5a3dee06a3a477",
+      "tamanho": 6584576,
+      "classificacao": "ambos",
+      "motivo_classificacao": "escolhido ao aprovar",
+      "url": "https://cdn.modrinth.com/data/49ZofO4f/versions/N6zrKYgj/enderio-9.0.7-alpha.jar",
+      "origem_url": "modrinth",
+      "deps": [
+        {
+          "de": "enderio",
+          "modId": "minecraft",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1.2, 26.2)"
+        },
+        {
+          "de": "enderio",
+          "modId": "neoforge",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1.2.21-beta, 26.2)"
+        },
+        {
+          "de": "enderio",
+          "modId": "endercore",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "9.0.7-alpha"
+        },
+        {
+          "de": "enderio",
+          "modId": "ftbultimine",
+          "tipo": "optional",
+          "lado": "BOTH",
+          "versao": "[26.1, 26.2)"
+        },
+        {
+          "de": "enderio",
+          "modId": "curios",
+          "tipo": "optional",
+          "lado": "BOTH",
+          "versao": "15.0.0-beta.1+26.1"
+        }
+      ],
+      "embutidos": [
+        {
+          "arquivo": "com.enderio.endercore-9.0.7-alpha.jar",
+          "ids": [
+            "endercore"
+          ],
+          "versao": "9.0.7-alpha",
+          "deps": [
+            {
+              "de": "endercore",
+              "modId": "minecraft",
+              "tipo": "required",
+              "lado": "BOTH",
+              "versao": "[26.1.2, 26.2)"
+            },
+            {
+              "de": "endercore",
+              "modId": "neoforge",
+              "tipo": "required",
+              "lado": "BOTH",
+              "versao": "26.1.2.40-beta"
+            }
+          ]
+        },
+        {
+          "arquivo": "com.enderio.enderio-modded-conduits-9.0.7-alpha.jar",
+          "ids": [
+            "enderio_modded_conduits"
+          ],
+          "versao": "9.0.7-alpha",
+          "deps": [
+            {
+              "de": "enderio_modded_conduits",
+              "modId": "minecraft",
+              "tipo": "required",
+              "lado": "BOTH",
+              "versao": "[26.1.2, 26.2)"
+            },
+            {
+              "de": "enderio_modded_conduits",
+              "modId": "neoforge",
+              "tipo": "required",
+              "lado": "BOTH",
+              "versao": "[26.1.2.21-beta, 26.2)"
+            },
+            {
+              "de": "enderio_modded_conduits",
+              "modId": "endercore",
+              "tipo": "required",
+              "lado": "BOTH",
+              "versao": "9.0.7-alpha"
+            },
+            {
+              "de": "enderio_modded_conduits",
+              "modId": "enderio",
+              "tipo": "required",
+              "lado": "BOTH",
+              "versao": "9.0.7-alpha"
+            },
+            {
+              "de": "enderio_modded_conduits",
+              "modId": "mekanism",
+              "tipo": "optional",
+              "lado": "BOTH",
+              "versao": "[10.7.0,)"
+            },
+            {
+              "de": "enderio_modded_conduits",
+              "modId": "ae2",
+              "tipo": "optional",
+              "lado": "BOTH",
+              "versao": "[26.1.6-alpha,)"
+            },
+            {
+              "de": "enderio_modded_conduits",
+              "modId": "refinedstorage",
+              "tipo": "optional",
+              "lado": "BOTH",
+              "versao": "[3.0.2,)"
+            }
+          ]
+        },
+        {
+          "arquivo": "GraphLib3-3.0.5.jar",
+          "ids": [
+            "graphlib"
+          ],
+          "versao": "3.0.5",
+          "deps": []
+        }
+      ],
+      "primeira_vez": "2026-12-13T18:28:35-03:00",
+      "projeto_modrinth": "enderio",
+      "opcional": false
     },
     {
       "nome": "endrem-neoforge-26.1-6.2.0.jar",
