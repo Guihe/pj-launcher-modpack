@@ -88,6 +88,21 @@
       "padrao": false,
       "origem": "enviada",
       "removida": true
+    },
+    {
+      "nome": "PJ-Teste2.zip",
+      "titulo": "Pack de teste",
+      "descricao": "PJ pack de teste v1",
+      "versao": "1",
+      "sha256": "86f20ad8c371a6a02781af2749346fe55793157d620e13c994b6edf1d0fdad60",
+      "tamanho": 341,
+      "publicada_em": "2026-12-13T07:02:47-03:00",
+      "ativa": true,
+      "download": "opcional",
+      "uso": "opcional",
+      "ordem": 60,
+      "padrao": false,
+      "origem": "enviada"
     }
   ]
 }
