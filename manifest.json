@@ -1462,7 +1462,7 @@
     }
   ],
   "liberacao": {
-    "exigir": false,
+    "exigir": true,
     "aparelhos": []
   }
 }
