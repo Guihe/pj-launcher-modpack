@@ -248,23 +248,7 @@
     "PJ-Teste.zip",
     "PJ-Teste2.zip"
   ],
-  "mods_opcionais": [
-    {
-      "nome": "iris-neoforge-1.11.4+mc26.1.2.jar",
-      "tamanho": 2756643,
-      "sha256": "32d672a890d3c74f75227abc7e7ef048bbb83a799bf46632f03f0583d4c22be5",
-      "url": "https://cdn.modrinth.com/data/YL57xq9U/versions/qE5Y7GrZ/iris-neoforge-1.11.4%2Bmc26.1.2.jar",
-      "ids": [
-        "iris"
-      ],
-      "titulo": "Iris",
-      "requer": [
-        "minecraft",
-        "neoforge",
-        "sodium"
-      ]
-    }
-  ],
+  "mods_opcionais": [],
   "liberacao": {
     "exigir": true,
     "aparelhos": [
@@ -838,6 +822,15 @@
       "url": "https://cdn.modrinth.com/data/3hZmBMYA/versions/bI40UXjJ/immersive_gateways-neoforge-0.0.8.jar",
       "ids": [
         "immersive_gateways"
+      ]
+    },
+    {
+      "nome": "iris-neoforge-1.11.4+mc26.1.2.jar",
+      "tamanho": 2756643,
+      "sha256": "32d672a890d3c74f75227abc7e7ef048bbb83a799bf46632f03f0583d4c22be5",
+      "url": "https://cdn.modrinth.com/data/YL57xq9U/versions/qE5Y7GrZ/iris-neoforge-1.11.4%2Bmc26.1.2.jar",
+      "ids": [
+        "iris"
       ]
     },
     {
