@@ -1,6 +1,6 @@
 {
   "descricao": "Cadastro permanente de todos os mods que ja passaram pelo servidor PJ.",
-  "total": 266,
+  "total": 267,
   "mods": [
     {
       "nome": "[Neoforge]ctov-26-1-4.0.1.jar",
@@ -10190,7 +10190,10 @@
           "versao": "[26.1.2]"
         }
       ],
-      "primeira_vez": "2026-12-13T09:13:20-03:00"
+      "primeira_vez": "2026-12-13T09:13:20-03:00",
+      "modpacks": [
+        "VANILLA"
+      ]
     },
     {
       "nome": "pjhud-1.0.0+26.1.2.jar",
@@ -10335,6 +10338,51 @@
       "modpacks": [
         "VANILLA"
       ]
+    },
+    {
+      "nome": "pjhud-1.0.3+26.1.2.jar",
+      "ids": [
+        "pjhud"
+      ],
+      "versao": "1.0.3+26.1.2",
+      "nome_exibicao": "PJ HUD",
+      "sha256": "f49dd12a31d9660ee533d013e23223fcc03ac87c8092f2852a8eb1496f4e29da",
+      "tamanho": 178308,
+      "classificacao": "ambos",
+      "motivo_classificacao": "adiciona texturas/modelos/idiomas (blocos, itens ou entidades)",
+      "url": "https://github.com/Guihe/pj-launcher-modpack/releases/download/biblioteca/pjhud-1.0.3%2B26.1.2.jar",
+      "origem_url": "github-release",
+      "deps": [
+        {
+          "de": "pjhud",
+          "modId": "neoforge",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1,)"
+        },
+        {
+          "de": "pjhud",
+          "modId": "minecraft",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1.2]"
+        },
+        {
+          "de": "pjhud",
+          "modId": "playerrevive",
+          "tipo": "optional",
+          "lado": "BOTH",
+          "versao": "[2,)"
+        },
+        {
+          "de": "pjhud",
+          "modId": "waystones",
+          "tipo": "optional",
+          "lado": "BOTH",
+          "versao": "[26,)"
+        }
+      ],
+      "primeira_vez": "2026-12-13T09:21:46-03:00"
     },
     {
       "nome": "pjkibe-1.1.0+26.1.2.jar",
