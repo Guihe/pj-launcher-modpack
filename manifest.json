@@ -62,7 +62,7 @@
   "packs_opcionais": [],
   "packs_regras": {
     "Everwild_1.5.zip": {
-      "usar": "opcional",
+      "usar": "obrigatorio",
       "ordem": 5,
       "padrao": true,
       "grupo": "",
@@ -74,7 +74,7 @@
       "pagina": "https://modrinth.com/resourcepack/everwild-rp"
     },
     "PJ-Era-Perdida-Everwild.zip": {
-      "usar": "opcional",
+      "usar": "obrigatorio",
       "ordem": 8,
       "padrao": true,
       "grupo": "",
