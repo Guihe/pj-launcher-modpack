@@ -1075,10 +1075,10 @@
       ]
     },
     {
-      "nome": "pjpropulsao-1.4.1.jar",
-      "tamanho": 114873,
-      "sha256": "7ebb38506cfc665be8530f81233b1be41b50a4ace94c0d66b6170b25ed8e678f",
-      "url": "https://github.com/Guihe/pj-launcher-modpack/releases/download/biblioteca/pjpropulsao-1.4.1.jar",
+      "nome": "pjpropulsao-1.4.2.jar",
+      "tamanho": 115091,
+      "sha256": "d8092924276491cb060cacdfade7ce769f19805ff17fff00339aabc4a5915489",
+      "url": "https://github.com/Guihe/pj-launcher-modpack/releases/download/biblioteca/pjpropulsao-1.4.2.jar",
       "ids": [
         "pjpropulsao"
       ]
