@@ -10382,7 +10382,10 @@
           "versao": "[26,)"
         }
       ],
-      "primeira_vez": "2026-12-13T09:21:46-03:00"
+      "primeira_vez": "2026-12-13T09:21:46-03:00",
+      "modpacks": [
+        "VANILLA"
+      ]
     },
     {
       "nome": "pjkibe-1.1.0+26.1.2.jar",
