@@ -10822,8 +10822,8 @@
       "nome_exibicao": "PJ Reliquias",
       "sha256": "72ba65117e40caf6659870c8c98e89ffd93a439f66618ee9a1a785272e7ff1c5",
       "tamanho": 41099,
-      "classificacao": "ambos",
-      "motivo_classificacao": "na duvida, vai para o cliente (mais seguro do que faltar)",
+      "classificacao": "servidor",
+      "motivo_classificacao": "definido manualmente",
       "url": "https://github.com/Guihe/pj-launcher-modpack/releases/download/biblioteca/pjreliquias-1.0.0.jar",
       "origem_url": "github-release",
       "deps": [
@@ -10842,7 +10842,11 @@
           "versao": "[26.1.2]"
         }
       ],
-      "primeira_vez": "2026-12-13T19:38:21-03:00"
+      "primeira_vez": "2026-12-13T19:38:21-03:00",
+      "modpacks": [
+        "VANILLA"
+      ],
+      "opcional": false
     },
     {
       "nome": "pjrunas-1.0.0+26.1.2.jar",
