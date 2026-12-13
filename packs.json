@@ -80,12 +80,13 @@
       "sha256": "225ce99cf90d0b958f4d94fd5a71c53bca619045e8c82f21b80a512e08822ce9",
       "tamanho": 47186219,
       "publicada_em": "2026-12-13T07:15:30-03:00",
-      "ativa": true,
+      "ativa": false,
       "download": "opcional",
       "uso": "opcional",
       "ordem": 60,
       "padrao": false,
-      "origem": "enviada"
+      "origem": "enviada",
+      "removida": true
     },
     {
       "nome": "PJ-Teste.zip",
