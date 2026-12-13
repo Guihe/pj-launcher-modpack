@@ -1463,6 +1463,7 @@
   ],
   "liberacao": {
     "exigir": true,
-    "aparelhos": []
+    "aparelhos": [],
+    "assinatura": "186ea7fbb1640e14c3bd13b68146612ecf8d14b4516e5340d0d22aabde0cd5d9"
   }
 }
