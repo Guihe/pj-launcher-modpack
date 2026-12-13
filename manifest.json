@@ -35,16 +35,7 @@
       "tamanho": 13145
     }
   ],
-  "packs_opcionais": [
-    {
-      "nome": "PJ-Teste2.zip",
-      "url": "https://raw.githubusercontent.com/Guihe/pj-launcher-modpack/74d745d927d8212f8a17ce020c43746237921c48/resourcepacks/PJ-Teste2.zip?v=3b87041114",
-      "sha256": "3b87041114c1e1d143e00611a88136cee706ca15b86499a74dd5533131cfab40",
-      "tamanho": 341,
-      "titulo": "Pack de teste",
-      "descricao": "PJ pack de teste v2"
-    }
-  ],
+  "packs_opcionais": [],
   "packs_regras": {
     "PJ-Dark.zip": {
       "usar": "opcional",
@@ -90,19 +81,11 @@
       "titulo": "PJ Animacoes",
       "descricao": "PJ Animações v18 | ninja, crawl, herói e mais\nBase: Fresh Animations (FreshLX)",
       "do_mod": false
-    },
-    "PJ-Teste2.zip": {
-      "usar": "opcional",
-      "ordem": 60,
-      "padrao": false,
-      "grupo": "",
-      "titulo": "Pack de teste",
-      "descricao": "PJ pack de teste v2",
-      "do_mod": false
     }
   },
   "packs_inativas": [
-    "PJ-Teste.zip"
+    "PJ-Teste.zip",
+    "PJ-Teste2.zip"
   ],
   "mods_opcionais": [],
   "mods": [
