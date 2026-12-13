@@ -230,7 +230,7 @@
       "ligar_uma_vez": true
     },
     "PJ-Waystone-Tech.zip": {
-      "usar": "obrigatorio",
+      "usar": "opcional",
       "ordem": 70,
       "padrao": true,
       "grupo": "",
