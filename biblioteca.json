@@ -10030,8 +10030,10 @@
       "nome_exibicao": "PJ Emote Fix",
       "sha256": "a47b81e9f7fe0e19dee7471e6294e8fb49e825d19f717e1ded9bb95df372d01f",
       "tamanho": 6858,
-      "classificacao": "servidor",
-      "motivo_classificacao": "displayTest=IGNORE_ALL_VERSION e sem conteudo visual",
+      "classificacao": "ambos",
+      "motivo_classificacao": "definido manualmente",
+      "url": "https://github.com/Guihe/pj-launcher-modpack/releases/download/biblioteca/pjemotefix-1.2.0%2B26.1.2.jar",
+      "origem_url": "github-release",
       "deps": [
         {
           "de": "pjemotefix",
@@ -10048,7 +10050,11 @@
           "versao": "[2,)"
         }
       ],
-      "primeira_vez": "2026-12-13T06:53:34-03:00"
+      "primeira_vez": "2026-12-13T06:53:34-03:00",
+      "modpacks": [
+        "VANILLA"
+      ],
+      "opcional": false
     },
     {
       "nome": "pjhud-1.0.0+26.1.2.jar",
