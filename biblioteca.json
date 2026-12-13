@@ -1,6 +1,6 @@
 {
   "descricao": "Cadastro permanente de todos os mods que ja passaram pelo servidor PJ.",
-  "total": 261,
+  "total": 262,
   "mods": [
     {
       "nome": "[Neoforge]ctov-26-1-4.0.1.jar",
@@ -10234,6 +10234,37 @@
       ]
     },
     {
+      "nome": "pjpropulsao-1.2.0.jar",
+      "ids": [
+        "pjpropulsao"
+      ],
+      "versao": "1.2.0",
+      "nome_exibicao": "PJ Propulsao",
+      "sha256": "3ad6f608a6cceb0ee8c3b6461919449b82575d380b48504a4ae7edc9ccddc6b4",
+      "tamanho": 80623,
+      "classificacao": "ambos",
+      "motivo_classificacao": "adiciona texturas/modelos/idiomas (blocos, itens ou entidades)",
+      "url": "https://github.com/Guihe/pj-launcher-modpack/releases/download/biblioteca/pjpropulsao-1.2.0.jar",
+      "origem_url": "github-release",
+      "deps": [
+        {
+          "de": "pjpropulsao",
+          "modId": "neoforge",
+          "tipo": "required",
+          "lado": "CLIENT",
+          "versao": "[26.1.2,26.2)"
+        },
+        {
+          "de": "pjpropulsao",
+          "modId": "minecraft",
+          "tipo": "required",
+          "lado": "CLIENT",
+          "versao": "[26.1.2]"
+        }
+      ],
+      "primeira_vez": "2026-12-13T05:43:43-03:00"
+    },
+    {
       "nome": "pjrunas-1.0.0+26.1.2.jar",
       "ids": [
         "pjrunas"
@@ -13290,6 +13321,9 @@
         }
       ],
       "primeira_vez": "2026-12-12T19:55:45-03:00",
+      "modpacks": [
+        "VANILLA"
+      ],
       "projeto_modrinth": "villager-in-a-bucket"
     },
     {
