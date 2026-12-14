@@ -1245,6 +1245,15 @@
       ]
     },
     {
+      "nome": "pjtooltips-1.0.0.jar",
+      "tamanho": 29368,
+      "sha256": "7b77e9775393ac43cb83f310d22f7898e793f451949c71838902c559facf6ca7",
+      "url": "https://github.com/Guihe/pj-launcher-modpack/releases/download/biblioteca/pjtooltips-1.0.0.jar",
+      "ids": [
+        "pjtooltips"
+      ]
+    },
+    {
       "nome": "pjwaystones-1.0.2+26.1.2.jar",
       "tamanho": 106898,
       "sha256": "148a2e28442dcf7e00e0c5169853fb315d85762eb2a0c576bd1bd41086c2a2b2",
