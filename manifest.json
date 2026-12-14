@@ -250,10 +250,10 @@
   ],
   "mods_opcionais": [
     {
-      "nome": "handglow-1.1.0+26.1.2-pj.jar",
-      "tamanho": 138777,
-      "sha256": "8bbb13586e830fb6500584f12cad6251124dde9575b7f683ebe8380e94bb3eb0",
-      "url": "https://github.com/Guihe/pj-launcher-modpack/releases/download/biblioteca/handglow-1.1.0%2B26.1.2-pj.jar",
+      "nome": "handglow-1.1.1+26.1.2-pj.jar",
+      "tamanho": 142257,
+      "sha256": "a88dc1f7b2470af76e50b13788832746639d99917938215993c092e1907ac1ac",
+      "url": "https://github.com/Guihe/pj-launcher-modpack/releases/download/biblioteca/handglow-1.1.1%2B26.1.2-pj.jar",
       "ids": [
         "handglow"
       ],
