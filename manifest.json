@@ -53,12 +53,6 @@
       "tamanho": 110203
     },
     {
-      "nome": "PJ-Animacoes.zip",
-      "url": "https://raw.githubusercontent.com/Guihe/pj-launcher-modpack/6cdbe1753534b46a64149618b64546ec54d9d3ab/resourcepacks/PJ-Animacoes.zip?v=f74e0f017b",
-      "sha256": "f74e0f017b14564a3e643c4e021135c91e7c72c93b86d12b54110217ae80c50e",
-      "tamanho": 14067
-    },
-    {
       "nome": "PJ-Mapa.zip",
       "url": "https://raw.githubusercontent.com/Guihe/pj-launcher-modpack/f38e88745e4d2e2784347810db6deb4e7cf98d5b/resourcepacks/PJ-Mapa.zip?v=c9acaf1826",
       "sha256": "c9acaf18263ec25baa38ce8bae6542ee277def452a4ae157c3b4695eb2d258a5",
@@ -93,13 +87,19 @@
       "url": "https://raw.githubusercontent.com/Guihe/pj-launcher-modpack/ff10b819c4844c0a85b54edf01fbb2bf27ffc20c/resourcepacks/PJ-Waystone-Tech.zip?v=084f834b93",
       "sha256": "084f834b93bd719c71d08493b17799f1bf94b750f12e39166df6305bdd4140c7",
       "tamanho": 47214
+    },
+    {
+      "nome": "PJ-Animacoes.zip",
+      "url": "https://raw.githubusercontent.com/Guihe/pj-launcher-modpack/6cdbe1753534b46a64149618b64546ec54d9d3ab/resourcepacks/PJ-Animacoes.zip?v=f74e0f017b",
+      "sha256": "f74e0f017b14564a3e643c4e021135c91e7c72c93b86d12b54110217ae80c50e",
+      "tamanho": 14067
     }
   ],
   "packs_opcionais": [],
   "packs_regras": {
     "Excalibur_V26.1_01.zip": {
       "usar": "opcional",
-      "ordem": 5,
+      "ordem": 10,
       "padrao": false,
       "grupo": "",
       "titulo": "Excalibur",
@@ -110,7 +110,7 @@
     },
     "JICKLUS.zip": {
       "usar": "opcional",
-      "ordem": 6,
+      "ordem": 20,
       "padrao": false,
       "grupo": "",
       "titulo": "JICKLUS",
@@ -121,7 +121,7 @@
     },
     "PJ-Dark-Menu.zip": {
       "usar": "opcional",
-      "ordem": 12,
+      "ordem": 40,
       "padrao": true,
       "grupo": "menu",
       "titulo": "PJ Dark · Menu",
@@ -130,7 +130,7 @@
     },
     "PJ-White-Menu.zip": {
       "usar": "opcional",
-      "ordem": 14,
+      "ordem": 50,
       "padrao": false,
       "grupo": "menu",
       "titulo": "PJ White · Menu",
@@ -139,7 +139,7 @@
     },
     "PJ-Dark-Inventario.zip": {
       "usar": "opcional",
-      "ordem": 22,
+      "ordem": 70,
       "padrao": true,
       "grupo": "inventario",
       "titulo": "PJ Dark · Inventário",
@@ -148,7 +148,7 @@
     },
     "PJ-White-Inventario.zip": {
       "usar": "opcional",
-      "ordem": 24,
+      "ordem": 80,
       "padrao": false,
       "grupo": "inventario",
       "titulo": "PJ White · Inventário",
@@ -157,7 +157,7 @@
     },
     "FreshAnimations_v1.11.2_26.1+.zip": {
       "usar": "obrigatorio",
-      "ordem": 30,
+      "ordem": 90,
       "padrao": false,
       "grupo": "",
       "titulo": "FreshAnimations v1.11.2 26.1+",
@@ -166,25 +166,16 @@
     },
     "FA+Player-v1.1.zip": {
       "usar": "obrigatorio",
-      "ordem": 40,
+      "ordem": 100,
       "padrao": false,
       "grupo": "",
       "titulo": "FA+Player v1.1",
       "descricao": "■ 1.1 : Player Add-on\n■ By FreshLX",
       "do_mod": true
     },
-    "PJ-Animacoes.zip": {
-      "usar": "opcional",
-      "ordem": 50,
-      "padrao": false,
-      "grupo": "",
-      "titulo": "PJ Animacoes",
-      "descricao": "PJ Animações v19 | ninja, crawl, herói e mais\nBase: Fresh Animations (FreshLX)",
-      "do_mod": false
-    },
     "PJ-Mapa.zip": {
       "usar": "opcional",
-      "ordem": 52,
+      "ordem": 110,
       "padrao": true,
       "grupo": "",
       "titulo": "PJ Mapa",
@@ -194,7 +185,7 @@
     },
     "PJ-Mapa-Nuvem-Aurora.zip": {
       "usar": "opcional",
-      "ordem": 53,
+      "ordem": 120,
       "padrao": false,
       "grupo": "nuvem",
       "titulo": "PJ Mapa · Nuvem Aurora",
@@ -203,7 +194,7 @@
     },
     "PJ-Mapa-Nuvem-DeepDark.zip": {
       "usar": "opcional",
-      "ordem": 54,
+      "ordem": 130,
       "padrao": false,
       "grupo": "nuvem",
       "titulo": "PJ Mapa · Nuvem Deep Dark",
@@ -212,7 +203,7 @@
     },
     "PJ-Mapa-Nuvem-Lilas.zip": {
       "usar": "opcional",
-      "ordem": 55,
+      "ordem": 140,
       "padrao": false,
       "grupo": "nuvem",
       "titulo": "PJ Mapa · Nuvem Lilás",
@@ -221,7 +212,7 @@
     },
     "PJ-Quadros-Era-Perdida.zip": {
       "usar": "opcional",
-      "ordem": 65,
+      "ordem": 150,
       "padrao": true,
       "grupo": "",
       "titulo": "PJ Quadros Era Perdida",
@@ -231,11 +222,20 @@
     },
     "PJ-Waystone-Tech.zip": {
       "usar": "opcional",
-      "ordem": 70,
+      "ordem": 160,
       "padrao": true,
       "grupo": "",
       "titulo": "PJ Waystone Tech",
       "descricao": "PJ Waystone Tech — janela com orb de energia",
+      "do_mod": false
+    },
+    "PJ-Animacoes.zip": {
+      "usar": "opcional",
+      "ordem": 170,
+      "padrao": false,
+      "grupo": "",
+      "titulo": "PJ Animacoes",
+      "descricao": "PJ Animações v19 | ninja, crawl, herói e mais\nBase: Fresh Animations (FreshLX)",
       "do_mod": false
     }
   },
@@ -243,10 +243,10 @@
     "Everwild_1.5.zip",
     "PJ-Era-Perdida-Everwild.zip",
     "PJ-Dark.zip",
-    "PJ-White.zip",
     "PJ-Grande.zip",
     "PJ-Teste.zip",
-    "PJ-Teste2.zip"
+    "PJ-Teste2.zip",
+    "PJ-White.zip"
   ],
   "mods_opcionais": [
     {
