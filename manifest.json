@@ -273,15 +273,6 @@
   },
   "mods": [
     {
-      "nome": "AE2-TangibleBookmarks-26.1.2-26.0.0.jar",
-      "tamanho": 62362,
-      "sha256": "a434d446fc0c83191a56bce96935e97dfec24ae48ed2680acd80675aa61c71f3",
-      "url": "https://cdn.modrinth.com/data/gpwwX5bd/versions/NcrkJ0O4/AE2-TangibleBookmarks-26.1.2-26.0.0.jar",
-      "ids": [
-        "ae2tb"
-      ]
-    },
-    {
       "nome": "ae2importexportcard-26.1.2-2.3.1.jar",
       "tamanho": 480657,
       "sha256": "4edabdd02315bdc7bae73bf9ac122642e52ac0fc3f8c759642d5c2768a18d6a1",
