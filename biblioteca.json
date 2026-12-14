@@ -1,6 +1,6 @@
 {
   "descricao": "Cadastro permanente de todos os mods que ja passaram pelo servidor PJ.",
-  "total": 285,
+  "total": 290,
   "mods": [
     {
       "nome": "[Neoforge]ctov-26-1-4.0.1.jar",
@@ -124,6 +124,60 @@
         "Principal"
       ],
       "projeto_modrinth": "achievements-optimizer"
+    },
+    {
+      "nome": "AE2-TangibleBookmarks-26.1.2-26.0.0.jar",
+      "ids": [
+        "ae2tb"
+      ],
+      "versao": "26.0.0",
+      "nome_exibicao": "AE2 Tangible Bookmarks",
+      "sha256": "a434d446fc0c83191a56bce96935e97dfec24ae48ed2680acd80675aa61c71f3",
+      "tamanho": 62362,
+      "classificacao": "ambos",
+      "motivo_classificacao": "escolhido ao aprovar",
+      "url": "https://cdn.modrinth.com/data/gpwwX5bd/versions/NcrkJ0O4/AE2-TangibleBookmarks-26.1.2-26.0.0.jar",
+      "origem_url": "modrinth",
+      "deps": [
+        {
+          "de": "ae2tb",
+          "modId": "neoforge",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1.2.99,26.2)"
+        },
+        {
+          "de": "ae2tb",
+          "modId": "minecraft",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1.2,26.2)"
+        },
+        {
+          "de": "ae2tb",
+          "modId": "ae2",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1.10-beta,27)"
+        },
+        {
+          "de": "ae2tb",
+          "modId": "myotus",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.0.0,)"
+        },
+        {
+          "de": "ae2tb",
+          "modId": "jei",
+          "tipo": "optional",
+          "lado": "CLIENT",
+          "versao": "[29.33.0.87,)"
+        }
+      ],
+      "primeira_vez": "2026-12-14T11:19:40-03:00",
+      "projeto_modrinth": "ae2-tangible-bookmarks",
+      "opcional": false
     },
     {
       "nome": "ae2importexportcard-26.1.2-2.3.1.jar",
@@ -7175,6 +7229,9 @@
         }
       ],
       "primeira_vez": "2026-12-14T01:47:21-03:00",
+      "modpacks": [
+        "VANILLA"
+      ],
       "opcional": true,
       "so_cliente": true
     },
@@ -7855,6 +7912,53 @@
         "VANILLA"
       ],
       "projeto_modrinth": "jasione"
+    },
+    {
+      "nome": "jei-26.1.2-neoforge-29.54.0.123.jar",
+      "ids": [
+        "jei"
+      ],
+      "versao": "29.54.0.123",
+      "nome_exibicao": "Just Enough Items",
+      "sha256": "dd62c0bfa92d50c74e437ae959d9f83ae146f0c160614887db454d90ac7a59f9",
+      "tamanho": 7102428,
+      "classificacao": "ambos",
+      "motivo_classificacao": "escolhido ao aprovar",
+      "url": "https://cdn.modrinth.com/data/u6dRKJwZ/versions/dptdI3yM/jei-26.1.2-neoforge-29.54.0.123.jar",
+      "origem_url": "modrinth",
+      "deps": [
+        {
+          "de": "jei",
+          "modId": "mezz_config",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[0.6.10,1.0.0)"
+        },
+        {
+          "de": "jei",
+          "modId": "mezz_config_gui",
+          "tipo": "optional",
+          "lado": "CLIENT",
+          "versao": "[0.8.1,0.9)"
+        },
+        {
+          "de": "jei",
+          "modId": "neoforge",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1.2.99,)"
+        },
+        {
+          "de": "jei",
+          "modId": "minecraft",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1, 26.1.2]"
+        }
+      ],
+      "primeira_vez": "2026-12-14T11:19:40-03:00",
+      "projeto_modrinth": "jei",
+      "opcional": false
     },
     {
       "nome": "katters-structures-2.4.jar",
@@ -8831,6 +8935,47 @@
       "projeto_modrinth": "merequester"
     },
     {
+      "nome": "mezz_config-26.1.2-neoforge-0.7.3-standalone.jar",
+      "ids": [
+        "net.mezzdev.config.neoforge.distribution"
+      ],
+      "versao": "0.7.3",
+      "sha256": "74f9461700201c78d2b378ef5ee035214a15a9633fcfa6c79bc260d5b07c2a2b",
+      "tamanho": 347862,
+      "classificacao": "ambos",
+      "motivo_classificacao": "escolhido ao aprovar",
+      "url": "https://cdn.modrinth.com/data/7tEfOcA7/versions/lmv4izFB/mezz_config-26.1.2-neoforge-0.7.3-standalone.jar",
+      "origem_url": "modrinth",
+      "embutidos": [
+        {
+          "arquivo": "mezz_config-26.1.2-neoforge-0.7.3.jar",
+          "ids": [
+            "mezz_config"
+          ],
+          "versao": "0.7.3",
+          "deps": [
+            {
+              "de": "mezz_config",
+              "modId": "neoforge",
+              "tipo": "required",
+              "lado": "BOTH",
+              "versao": "[26.1.2.99,)"
+            },
+            {
+              "de": "mezz_config",
+              "modId": "minecraft",
+              "tipo": "required",
+              "lado": "BOTH",
+              "versao": "[26.1.2]"
+            }
+          ]
+        }
+      ],
+      "primeira_vez": "2026-12-14T11:19:40-03:00",
+      "projeto_modrinth": "mezzconfig",
+      "opcional": false
+    },
+    {
       "nome": "midnightlib-neoforge-1.10.0+26.1.jar",
       "ids": [
         "midnightlib"
@@ -9492,6 +9637,46 @@
         "VANILLA"
       ],
       "projeto_modrinth": "mossylib"
+    },
+    {
+      "nome": "Myotus-26.1.2-26.0.1.jar",
+      "ids": [
+        "myotus"
+      ],
+      "versao": "26.0.1",
+      "nome_exibicao": "Myotus",
+      "sha256": "6940d3a4d72ce10928abf9b9b828f888143b6ed724c415be5a0d03ee18839a5b",
+      "tamanho": 467623,
+      "classificacao": "ambos",
+      "motivo_classificacao": "escolhido ao aprovar",
+      "url": "https://cdn.modrinth.com/data/32YA23Pp/versions/exkElrKH/Myotus-26.1.2-26.0.1.jar",
+      "origem_url": "modrinth",
+      "deps": [
+        {
+          "de": "myotus",
+          "modId": "neoforge",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1.2.97,26.2)"
+        },
+        {
+          "de": "myotus",
+          "modId": "minecraft",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1.2,26.2)"
+        },
+        {
+          "de": "myotus",
+          "modId": "ae2",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1.10-beta,27)"
+        }
+      ],
+      "primeira_vez": "2026-12-14T11:19:40-03:00",
+      "projeto_modrinth": "myotus-lib",
+      "opcional": false
     },
     {
       "nome": "mystianapiary-neoforge-1.11.jar",
@@ -13080,6 +13265,88 @@
         "VANILLA"
       ],
       "projeto_modrinth": "sophisticated-backpackstorage-emerald-upgrade"
+    },
+    {
+      "nome": "sophisticated_jei_index-1.2.4+26.1.2.jar",
+      "ids": [
+        "sophisticated_jei_index"
+      ],
+      "versao": "1.2.4",
+      "nome_exibicao": "Sophisticated JEI Index",
+      "sha256": "87c025f6b20f18f932a814ff4acd33beb6555c5c917a5f2394c97bd4263a3a73",
+      "tamanho": 91686,
+      "classificacao": "ambos",
+      "motivo_classificacao": "escolhido ao aprovar",
+      "url": "https://cdn.modrinth.com/data/u7Rbf90L/versions/ujPts6Xt/sophisticated_jei_index-1.2.4%2B26.1.2.jar",
+      "origem_url": "modrinth",
+      "deps": [
+        {
+          "de": "sophisticated_jei_index",
+          "modId": "neoforge",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1.2.71,)"
+        },
+        {
+          "de": "sophisticated_jei_index",
+          "modId": "minecraft",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1.2,26.2)"
+        },
+        {
+          "de": "sophisticated_jei_index",
+          "modId": "sophisticatedcore",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[1.4.76,)"
+        },
+        {
+          "de": "sophisticated_jei_index",
+          "modId": "sophisticatedbackpacks",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[3.25.76,)"
+        },
+        {
+          "de": "sophisticated_jei_index",
+          "modId": "jei",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[29.20.0.60,)"
+        },
+        {
+          "de": "sophisticated_jei_index",
+          "modId": "ae2",
+          "tipo": "optional",
+          "lado": "BOTH",
+          "versao": "[0,)"
+        },
+        {
+          "de": "sophisticated_jei_index",
+          "modId": "refinedstorage",
+          "tipo": "optional",
+          "lado": "BOTH",
+          "versao": "[0,)"
+        },
+        {
+          "de": "sophisticated_jei_index",
+          "modId": "toms_storage",
+          "tipo": "optional",
+          "lado": "BOTH",
+          "versao": "[0,)"
+        },
+        {
+          "de": "sophisticated_jei_index",
+          "modId": "beyonddimensions",
+          "tipo": "optional",
+          "lado": "BOTH",
+          "versao": "[0,)"
+        }
+      ],
+      "primeira_vez": "2026-12-14T11:19:40-03:00",
+      "projeto_modrinth": "sophisticated-jei-index",
+      "opcional": false
     },
     {
       "nome": "sophisticatedbackpacks-26.1.2-3.26.20.2250.jar",
