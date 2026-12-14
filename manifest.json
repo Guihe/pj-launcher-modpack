@@ -1218,10 +1218,10 @@
       ]
     },
     {
-      "nome": "pjhud-1.0.3+26.1.2.jar",
-      "tamanho": 178308,
-      "sha256": "f49dd12a31d9660ee533d013e23223fcc03ac87c8092f2852a8eb1496f4e29da",
-      "url": "https://github.com/Guihe/pj-launcher-modpack/releases/download/biblioteca/pjhud-1.0.3%2B26.1.2.jar",
+      "nome": "pjhud-1.1.0+26.1.2.jar",
+      "tamanho": 182591,
+      "sha256": "090181e75f32e71594bb1296f6852384178a5aad611e34a2ce42a9acdae64cdd",
+      "url": "https://github.com/Guihe/pj-launcher-modpack/releases/download/biblioteca/pjhud-1.1.0%2B26.1.2.jar",
       "ids": [
         "pjhud"
       ]
