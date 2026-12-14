@@ -273,6 +273,15 @@
   },
   "mods": [
     {
+      "nome": "AE2-TangibleBookmarks-26.1.2-26.0.0.jar",
+      "tamanho": 62362,
+      "sha256": "a434d446fc0c83191a56bce96935e97dfec24ae48ed2680acd80675aa61c71f3",
+      "url": "https://cdn.modrinth.com/data/gpwwX5bd/versions/NcrkJ0O4/AE2-TangibleBookmarks-26.1.2-26.0.0.jar",
+      "ids": [
+        "ae2tb"
+      ]
+    },
+    {
       "nome": "ae2importexportcard-26.1.2-2.3.1.jar",
       "tamanho": 480657,
       "sha256": "4edabdd02315bdc7bae73bf9ac122642e52ac0fc3f8c759642d5c2768a18d6a1",
@@ -885,6 +894,15 @@
       ]
     },
     {
+      "nome": "jei-26.1.2-neoforge-29.54.0.123.jar",
+      "tamanho": 7102428,
+      "sha256": "dd62c0bfa92d50c74e437ae959d9f83ae146f0c160614887db454d90ac7a59f9",
+      "url": "https://cdn.modrinth.com/data/u6dRKJwZ/versions/dptdI3yM/jei-26.1.2-neoforge-29.54.0.123.jar",
+      "ids": [
+        "jei"
+      ]
+    },
+    {
       "nome": "konkrete_neoforge_1.10.1_MC_26.1.1.jar",
       "tamanho": 612182,
       "sha256": "f06e5919536b38e209af0455ba765e2f9dbbfd9b2e23ff83e62b3c8da07dd0ea",
@@ -1002,6 +1020,15 @@
       ]
     },
     {
+      "nome": "mezz_config-26.1.2-neoforge-0.7.3-standalone.jar",
+      "tamanho": 347862,
+      "sha256": "74f9461700201c78d2b378ef5ee035214a15a9633fcfa6c79bc260d5b07c2a2b",
+      "url": "https://cdn.modrinth.com/data/7tEfOcA7/versions/lmv4izFB/mezz_config-26.1.2-neoforge-0.7.3-standalone.jar",
+      "ids": [
+        "net.mezzdev.config.neoforge.distribution"
+      ]
+    },
+    {
       "nome": "midnightlib-neoforge-1.10.0+26.1.jar",
       "tamanho": 66189,
       "sha256": "6673fb614e699d0fafb07ed4fc5a5b73d5d36d7220584ea41c4cf780eaf3fa8d",
@@ -1044,6 +1071,15 @@
       "url": "https://cdn.modrinth.com/data/51shyZVL/versions/r6dLgc9r/moreculling-neoforge-26.1.2-1.7.4.jar",
       "ids": [
         "moreculling"
+      ]
+    },
+    {
+      "nome": "Myotus-26.1.2-26.0.1.jar",
+      "tamanho": 467623,
+      "sha256": "6940d3a4d72ce10928abf9b9b828f888143b6ed724c415be5a0d03ee18839a5b",
+      "url": "https://cdn.modrinth.com/data/32YA23Pp/versions/exkElrKH/Myotus-26.1.2-26.0.1.jar",
+      "ids": [
+        "myotus"
       ]
     },
     {
@@ -1350,6 +1386,15 @@
       "url": "https://cdn.modrinth.com/data/qkIuMMRF/versions/QG0YDami/sophisticated_emerald_upgrade-1.0.8.jar",
       "ids": [
         "sophisticated_emerald_upgrade"
+      ]
+    },
+    {
+      "nome": "sophisticated_jei_index-1.2.4+26.1.2.jar",
+      "tamanho": 91686,
+      "sha256": "87c025f6b20f18f932a814ff4acd33beb6555c5c917a5f2394c97bd4263a3a73",
+      "url": "https://cdn.modrinth.com/data/u7Rbf90L/versions/ujPts6Xt/sophisticated_jei_index-1.2.4%2B26.1.2.jar",
+      "ids": [
+        "sophisticated_jei_index"
       ]
     },
     {
