@@ -1343,6 +1343,15 @@
       ]
     },
     {
+      "nome": "pjarmas-1.0.0.jar",
+      "tamanho": 25565,
+      "sha256": "c1a1de5ace9e8b2ebfa80dd4ad5b10e05833ca6832019c1578440e16305ff101",
+      "url": "https://github.com/Guihe/pj-launcher-modpack/releases/download/biblioteca/pjarmas-1.0.0.jar",
+      "ids": [
+        "pjarmas"
+      ]
+    },
+    {
       "nome": "pjassistir-1.0.1.jar",
       "tamanho": 38862,
       "sha256": "70cbb8c0fce14ff8dc2b8e02c4fd9893dacbfd8745388cb78988d99509c233b5",
@@ -1529,6 +1538,15 @@
       "url": "https://cdn.modrinth.com/data/G1hIVOrD/versions/2wWp7MFY/ResourcefulLib-neoforge-4.0.2.jar",
       "ids": [
         "resourcefullib"
+      ]
+    },
+    {
+      "nome": "RPRenames-26.1.2-0.12.0.jar",
+      "tamanho": 269980,
+      "sha256": "9d747cb28d044bc1c2c983238c6c1b29c6569c772ba1acfd4e23bd9cc3dcac67",
+      "url": "https://cdn.modrinth.com/data/hvqcuDMT/versions/NG6XFFee/RPRenames-26.1.2-0.12.0.jar",
+      "ids": [
+        "rprenames"
       ]
     },
     {
