@@ -1209,10 +1209,10 @@
       ]
     },
     {
-      "nome": "pjgodmode-1.0.1.jar",
-      "tamanho": 64551,
-      "sha256": "d8cefbecc89f0426f14d37cab7b3f84f38589e99f83de4e98e8dfb03bba09de4",
-      "url": "https://github.com/Guihe/pj-launcher-modpack/releases/download/biblioteca/pjgodmode-1.0.1.jar",
+      "nome": "pjgodmode-1.1.0.jar",
+      "tamanho": 73284,
+      "sha256": "a76c9cd9f280430b309b79b77f983f201d1ea577044b81a379aa58e19f302d65",
+      "url": "https://github.com/Guihe/pj-launcher-modpack/releases/download/biblioteca/pjgodmode-1.1.0.jar",
       "ids": [
         "pjgodmode"
       ]
