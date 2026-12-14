@@ -1,6 +1,6 @@
 {
   "descricao": "Cadastro permanente de todos os mods que ja passaram pelo servidor PJ.",
-  "total": 284,
+  "total": 285,
   "mods": [
     {
       "nome": "[Neoforge]ctov-26-1-4.0.1.jar",
@@ -7139,6 +7139,42 @@
         }
       ],
       "primeira_vez": "2026-12-14T01:37:21-03:00",
+      "modpacks": [
+        "VANILLA"
+      ],
+      "opcional": true,
+      "so_cliente": true
+    },
+    {
+      "nome": "handglow-1.1.1+26.1.2-pj.jar",
+      "ids": [
+        "handglow"
+      ],
+      "versao": "1.0.0+26.1.2-pj",
+      "nome_exibicao": "HandGlow",
+      "sha256": "a88dc1f7b2470af76e50b13788832746639d99917938215993c092e1907ac1ac",
+      "tamanho": 142257,
+      "classificacao": "cliente",
+      "motivo_classificacao": "so cliente (pasta mods-cliente; o servidor nao carrega)",
+      "url": "https://github.com/Guihe/pj-launcher-modpack/releases/download/biblioteca/handglow-1.1.1%2B26.1.2-pj.jar",
+      "origem_url": "github-release",
+      "deps": [
+        {
+          "de": "handglow",
+          "modId": "neoforge",
+          "tipo": "required",
+          "lado": "CLIENT",
+          "versao": "[26.1.2,26.2)"
+        },
+        {
+          "de": "handglow",
+          "modId": "minecraft",
+          "tipo": "required",
+          "lado": "CLIENT",
+          "versao": "[26.1.2]"
+        }
+      ],
+      "primeira_vez": "2026-12-14T01:47:21-03:00",
       "opcional": true,
       "so_cliente": true
     },
