@@ -1,6 +1,6 @@
 {
   "descricao": "Cadastro permanente de todos os mods que ja passaram pelo servidor PJ.",
-  "total": 290,
+  "total": 291,
   "mods": [
     {
       "nome": "[Neoforge]ctov-26-1-4.0.1.jar",
@@ -176,6 +176,9 @@
         }
       ],
       "primeira_vez": "2026-12-14T11:19:40-03:00",
+      "modpacks": [
+        "VANILLA"
+      ],
       "projeto_modrinth": "ae2-tangible-bookmarks",
       "opcional": false
     },
@@ -7957,6 +7960,9 @@
         }
       ],
       "primeira_vez": "2026-12-14T11:19:40-03:00",
+      "modpacks": [
+        "VANILLA"
+      ],
       "projeto_modrinth": "jei",
       "opcional": false
     },
@@ -8972,6 +8978,9 @@
         }
       ],
       "primeira_vez": "2026-12-14T11:19:40-03:00",
+      "modpacks": [
+        "VANILLA"
+      ],
       "projeto_modrinth": "mezzconfig",
       "opcional": false
     },
@@ -9675,6 +9684,9 @@
         }
       ],
       "primeira_vez": "2026-12-14T11:19:40-03:00",
+      "modpacks": [
+        "VANILLA"
+      ],
       "projeto_modrinth": "myotus-lib",
       "opcional": false
     },
@@ -10356,6 +10368,37 @@
         "INICIAL",
         "VANILLA"
       ]
+    },
+    {
+      "nome": "pjavisos-1.0.0.jar",
+      "ids": [
+        "pjavisos"
+      ],
+      "versao": "1.0.0",
+      "nome_exibicao": "PJ Avisos",
+      "sha256": "897f0205455625055f5063885f12c50234cfa3f99fbc8e4202f6ea176117d603",
+      "tamanho": 225200,
+      "classificacao": "ambos",
+      "motivo_classificacao": "adiciona texturas/modelos/idiomas (blocos, itens ou entidades)",
+      "url": "https://github.com/Guihe/pj-launcher-modpack/releases/download/biblioteca/pjavisos-1.0.0.jar",
+      "origem_url": "github-release",
+      "deps": [
+        {
+          "de": "pjavisos",
+          "modId": "neoforge",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1.2,26.2)"
+        },
+        {
+          "de": "pjavisos",
+          "modId": "minecraft",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1.2]"
+        }
+      ],
+      "primeira_vez": "2026-12-14T12:27:05-03:00"
     },
     {
       "nome": "pjcavalosfix-1.0.0+26.1.2.jar",
@@ -13345,6 +13388,9 @@
         }
       ],
       "primeira_vez": "2026-12-14T11:19:40-03:00",
+      "modpacks": [
+        "VANILLA"
+      ],
       "projeto_modrinth": "sophisticated-jei-index",
       "opcional": false
     },
