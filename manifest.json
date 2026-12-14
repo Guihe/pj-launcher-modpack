@@ -1194,10 +1194,10 @@
       ]
     },
     {
-      "nome": "pjwaystones-1.0.1+26.1.2.jar",
-      "tamanho": 105931,
-      "sha256": "6be1283efa8427b18583f04c7cb74070667e1d12d2f2be398967500b1c553d40",
-      "url": "https://github.com/Guihe/pj-launcher-modpack/releases/download/biblioteca/pjwaystones-1.0.1%2B26.1.2.jar",
+      "nome": "pjwaystones-1.0.2+26.1.2.jar",
+      "tamanho": 106898,
+      "sha256": "148a2e28442dcf7e00e0c5169853fb315d85762eb2a0c576bd1bd41086c2a2b2",
+      "url": "https://github.com/Guihe/pj-launcher-modpack/releases/download/biblioteca/pjwaystones-1.0.2%2B26.1.2.jar",
       "ids": [
         "pjwaystones"
       ]
