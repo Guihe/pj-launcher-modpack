@@ -10398,7 +10398,10 @@
           "versao": "[26.1.2]"
         }
       ],
-      "primeira_vez": "2026-12-14T12:27:05-03:00"
+      "primeira_vez": "2026-12-14T12:27:05-03:00",
+      "modpacks": [
+        "VANILLA"
+      ]
     },
     {
       "nome": "pjcavalosfix-1.0.0+26.1.2.jar",
