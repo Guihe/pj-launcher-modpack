@@ -93,6 +93,66 @@
       "url": "https://raw.githubusercontent.com/Guihe/pj-launcher-modpack/6cdbe1753534b46a64149618b64546ec54d9d3ab/resourcepacks/PJ-Animacoes.zip?v=f74e0f017b",
       "sha256": "f74e0f017b14564a3e643c4e021135c91e7c72c93b86d12b54110217ae80c50e",
       "tamanho": 14067
+    },
+    {
+      "nome": "Armas-Fantasia.zip",
+      "url": "https://cdn.modrinth.com/data/4XVKh1GK/versions/Uxk8yPAn/nongko%27s_Fantasy_Weapons_v1.20A.zip",
+      "sha256": "103f787fa5a77914ce69f81a1b79f3e6b5dedfe2e10f264e1be32e11e907bf7f",
+      "tamanho": 1694984
+    },
+    {
+      "nome": "Armas-Ancient.zip",
+      "url": "https://cdn.modrinth.com/data/TZT5uzVb/versions/1es8JvSo/The%20Ancient%20Greatsword.zip",
+      "sha256": "12c606d5de48ab2be8ed459a3d77a564c26ff88c410cf532f70c22deb9466cca",
+      "tamanho": 155432
+    },
+    {
+      "nome": "Armas-Arcane.zip",
+      "url": "https://cdn.modrinth.com/data/zHqACM6k/versions/HLdoHnch/ArcaneForge%201.2.zip",
+      "sha256": "13c2ea20dd6791f3b9ff502df677f30bce31ec4e67c9e367a129bf9034d3b1ec",
+      "tamanho": 1996591
+    },
+    {
+      "nome": "Armas-Cyber.zip",
+      "url": "https://cdn.modrinth.com/data/G3j047V9/versions/RyTJ0xoS/%C2%A7cCyber%C2%A7bPack%20%C2%A7ev2.8%20%C2%A78%5B%C2%A7f1.21.5%C2%A7a%2B%C2%A78%5D.zip",
+      "sha256": "d246db041e28424c27ccc5b4a95cf2b53dd6e686ae969f8ae0c18d6d209df863",
+      "tamanho": 611719
+    },
+    {
+      "nome": "Armas-BladesOfWar.zip",
+      "url": "https://cdn.modrinth.com/data/ZBlqsg00/versions/Pjxr4WW5/Blades_of_War_2_v2.1.zip",
+      "sha256": "54da2c7fd78a0628846adbd05d13ad566fdb7a072031afed06ce2d515e30cdf0",
+      "tamanho": 1996056
+    },
+    {
+      "nome": "Armas-Xenoris.zip",
+      "url": "https://cdn.modrinth.com/data/Tota2DTu/versions/suvAQxkZ/Xenoris%20Blade.zip",
+      "sha256": "1611dac5158ed7c369cd63994a41130c11c5d8227113714d4b0d9a6a9cd0b9da",
+      "tamanho": 146926
+    },
+    {
+      "nome": "Armas-Escudo-Mirror-Shield.zip",
+      "url": "https://cdn.modrinth.com/data/lKrUDe8N/versions/mmjs2MeB/Mirror%20Shield_v1.0.0.zip",
+      "sha256": "4c31db25525f05b53e2f50f761395f1e0b779f7ecff22159b3d3f5cba940e249",
+      "tamanho": 76006
+    },
+    {
+      "nome": "Armas-Escudo-Black-Steel-Shield.zip",
+      "url": "https://cdn.modrinth.com/data/MWuXGNZ9/versions/6t5JBwPQ/Black%20Steel%20Shield_v1.0.0.zip",
+      "sha256": "52b4c18a7562fb50762aac5a1937211db41c94e5d943f4ce50b4846ba64b00cd",
+      "tamanho": 111500
+    },
+    {
+      "nome": "Armas-Cit-Neon-Ronin.zip",
+      "url": "https://cdn.modrinth.com/data/eZMhM7Zv/versions/NsVA4IJ7/Neon_Ronin_26.2_v2.zip",
+      "sha256": "9af33c6a40b8a9718773343b839e8a8c96f4e0cc040eea34d67c5d904c40284a",
+      "tamanho": 11595
+    },
+    {
+      "nome": "Armas-Cit-Blood-Ronin.zip",
+      "url": "https://cdn.modrinth.com/data/fCawvWN8/versions/r6441VxY/Blood_Ronin_Katana_v2.zip",
+      "sha256": "07270516756f307ebc7a37599a2b0ccfbd32fcfcf141f8d43af4f7bac7ae4d89",
+      "tamanho": 7720
     }
   ],
   "packs_opcionais": [],
@@ -237,6 +297,116 @@
       "titulo": "PJ Animacoes",
       "descricao": "PJ Animações v19 | ninja, crawl, herói e mais\nBase: Fresh Animations (FreshLX)",
       "do_mod": false
+    },
+    "Armas-Fantasia.zip": {
+      "usar": "opcional",
+      "ordem": 200,
+      "padrao": false,
+      "grupo": "",
+      "titulo": "Armas · Fantasia",
+      "descricao": "3D Fantasy Weapons\nv1.20A for Vanilla",
+      "do_mod": false,
+      "autor": "nongko",
+      "pagina": "https://modrinth.com/resourcepack/fantasy-3d-weapons-cit"
+    },
+    "Armas-Ancient.zip": {
+      "usar": "opcional",
+      "ordem": 210,
+      "padrao": false,
+      "grupo": "",
+      "titulo": "Armas · Ancient Greatsword",
+      "descricao": "Created By HanzZEmporium",
+      "do_mod": false,
+      "autor": "HanzZEmporium",
+      "pagina": "https://modrinth.com/resourcepack/the-ancient-greatsword"
+    },
+    "Armas-Arcane.zip": {
+      "usar": "opcional",
+      "ordem": 220,
+      "padrao": false,
+      "grupo": "",
+      "titulo": "Armas · Arcane Forge",
+      "descricao": "ArcaneForge By HanzZEmporium",
+      "do_mod": false,
+      "autor": "HanzZEmporium",
+      "pagina": "https://modrinth.com/resourcepack/arcane-forge-pack"
+    },
+    "Armas-Cyber.zip": {
+      "usar": "opcional",
+      "ordem": 230,
+      "padrao": false,
+      "grupo": "",
+      "titulo": "Armas · Cyber",
+      "descricao": "■ Created by ''Z1COB''\n■ 1.21.5 port by ''caiosx22''",
+      "do_mod": false,
+      "autor": "zicob",
+      "pagina": "https://modrinth.com/resourcepack/cyberpack"
+    },
+    "Armas-BladesOfWar.zip": {
+      "usar": "opcional",
+      "ordem": 240,
+      "padrao": false,
+      "grupo": "",
+      "titulo": "Armas · Blades of War",
+      "descricao": "by Zerotekz\nv2.1 - 1.21.5+",
+      "do_mod": false,
+      "autor": "Zerotekz",
+      "pagina": "https://modrinth.com/resourcepack/zerotekzs-blades-of-war-2"
+    },
+    "Armas-Xenoris.zip": {
+      "usar": "opcional",
+      "ordem": 250,
+      "padrao": false,
+      "grupo": "",
+      "titulo": "Armas · Xenoris Blade",
+      "descricao": "Generate By RefaShop",
+      "do_mod": false,
+      "autor": "HanzZEmporium",
+      "pagina": "https://modrinth.com/resourcepack/xenorisblade"
+    },
+    "Armas-Escudo-Mirror-Shield.zip": {
+      "usar": "opcional",
+      "ordem": 260,
+      "padrao": false,
+      "grupo": "",
+      "titulo": "Armas · Mirror Shield",
+      "descricao": "By 6MHz",
+      "do_mod": false,
+      "autor": "6MHz",
+      "pagina": "https://modrinth.com/resourcepack/mirror-shield"
+    },
+    "Armas-Escudo-Black-Steel-Shield.zip": {
+      "usar": "opcional",
+      "ordem": 270,
+      "padrao": false,
+      "grupo": "",
+      "titulo": "Armas · Black Steel Shield",
+      "descricao": "By 6MHz",
+      "do_mod": false,
+      "autor": "6MHz",
+      "pagina": "https://modrinth.com/resourcepack/black-steel-shield"
+    },
+    "Armas-Cit-Neon-Ronin.zip": {
+      "usar": "opcional",
+      "ordem": 280,
+      "padrao": false,
+      "grupo": "",
+      "titulo": "Armas · Neon Ronin",
+      "descricao": "Armas · Neon Ronin",
+      "do_mod": false,
+      "autor": "unstoppable_s",
+      "pagina": "https://modrinth.com/resourcepack/neonroninkatana"
+    },
+    "Armas-Cit-Blood-Ronin.zip": {
+      "usar": "opcional",
+      "ordem": 290,
+      "padrao": false,
+      "grupo": "",
+      "titulo": "Armas · Blood Ronin",
+      "descricao": "Armas · Blood Ronin",
+      "do_mod": false,
+      "autor": "unstoppable_s",
+      "pagina": "https://modrinth.com/resourcepack/blood-ronin-katana"
     }
   },
   "packs_inativas": [
