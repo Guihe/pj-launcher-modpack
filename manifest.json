@@ -1176,6 +1176,15 @@
       ]
     },
     {
+      "nome": "pjmudas-1.0.0.jar",
+      "tamanho": 3827,
+      "sha256": "3ce4f0b8b1c7ae1e36b06f641ae0ff692f670ed92b918bd1a6d54d499e0eb2e6",
+      "url": "https://github.com/Guihe/pj-launcher-modpack/releases/download/biblioteca/pjmudas-1.0.0.jar",
+      "ids": [
+        "pjmudas"
+      ]
+    },
+    {
       "nome": "pjpropulsao-1.4.2.jar",
       "tamanho": 115091,
       "sha256": "d8092924276491cb060cacdfade7ce769f19805ff17fff00339aabc4a5915489",
