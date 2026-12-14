@@ -1191,6 +1191,15 @@
       ]
     },
     {
+      "nome": "pjavisos-1.0.0.jar",
+      "tamanho": 225200,
+      "sha256": "897f0205455625055f5063885f12c50234cfa3f99fbc8e4202f6ea176117d603",
+      "url": "https://github.com/Guihe/pj-launcher-modpack/releases/download/biblioteca/pjavisos-1.0.0.jar",
+      "ids": [
+        "pjavisos"
+      ]
+    },
+    {
       "nome": "pjemotefix-1.2.0+26.1.2.jar",
       "tamanho": 6858,
       "sha256": "a47b81e9f7fe0e19dee7471e6294e8fb49e825d19f717e1ded9bb95df372d01f",
