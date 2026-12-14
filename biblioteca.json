@@ -1,6 +1,6 @@
 {
   "descricao": "Cadastro permanente de todos os mods que ja passaram pelo servidor PJ.",
-  "total": 282,
+  "total": 283,
   "mods": [
     {
       "nome": "[Neoforge]ctov-26-1-4.0.1.jar",
@@ -11352,6 +11352,44 @@
       "modpacks": [
         "VANILLA"
       ]
+    },
+    {
+      "nome": "pjwaystones-1.0.2+26.1.2.jar",
+      "ids": [
+        "pjwaystones"
+      ],
+      "versao": "1.0.2+26.1.2",
+      "nome_exibicao": "PJ Waystones Tech",
+      "sha256": "148a2e28442dcf7e00e0c5169853fb315d85762eb2a0c576bd1bd41086c2a2b2",
+      "tamanho": 106898,
+      "classificacao": "ambos",
+      "motivo_classificacao": "adiciona texturas/modelos/idiomas (blocos, itens ou entidades)",
+      "url": "https://github.com/Guihe/pj-launcher-modpack/releases/download/biblioteca/pjwaystones-1.0.2%2B26.1.2.jar",
+      "origem_url": "github-release",
+      "deps": [
+        {
+          "de": "pjwaystones",
+          "modId": "neoforge",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1,)"
+        },
+        {
+          "de": "pjwaystones",
+          "modId": "minecraft",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1.2]"
+        },
+        {
+          "de": "pjwaystones",
+          "modId": "waystones",
+          "tipo": "optional",
+          "lado": "BOTH",
+          "versao": "[26,)"
+        }
+      ],
+      "primeira_vez": "2026-12-14T01:31:53-03:00"
     },
     {
       "nome": "PlacablePlants-Expanded-NeoForge-26.1.x-v1.1.0.jar",
