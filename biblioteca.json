@@ -1,6 +1,6 @@
 {
   "descricao": "Cadastro permanente de todos os mods que ja passaram pelo servidor PJ.",
-  "total": 294,
+  "total": 296,
   "mods": [
     {
       "nome": "[Neoforge]ctov-26-1-4.0.1.jar",
@@ -10301,6 +10301,37 @@
       ]
     },
     {
+      "nome": "pjarmas-1.0.0.jar",
+      "ids": [
+        "pjarmas"
+      ],
+      "versao": "1.0.0",
+      "nome_exibicao": "PJ Armas",
+      "sha256": "c1a1de5ace9e8b2ebfa80dd4ad5b10e05833ca6832019c1578440e16305ff101",
+      "tamanho": 25565,
+      "classificacao": "ambos",
+      "motivo_classificacao": "na duvida, vai para o cliente (mais seguro do que faltar)",
+      "url": "https://github.com/Guihe/pj-launcher-modpack/releases/download/biblioteca/pjarmas-1.0.0.jar",
+      "origem_url": "github-release",
+      "deps": [
+        {
+          "de": "pjarmas",
+          "modId": "neoforge",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1.2,26.2)"
+        },
+        {
+          "de": "pjarmas",
+          "modId": "minecraft",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1.2]"
+        }
+      ],
+      "primeira_vez": "2026-12-14T17:19:21-03:00"
+    },
+    {
       "nome": "pjassistir-1.0.0.jar",
       "ids": [
         "pjassistir"
@@ -11683,6 +11714,9 @@
         }
       ],
       "primeira_vez": "2026-12-14T14:19:21-03:00",
+      "modpacks": [
+        "VANILLA"
+      ],
       "so_cliente": true
     },
     {
@@ -12999,6 +13033,39 @@
         "INICIAL",
         "Principal"
       ]
+    },
+    {
+      "nome": "RPRenames-26.1.2-0.12.0.jar",
+      "ids": [
+        "rprenames"
+      ],
+      "versao": "0.12.0",
+      "nome_exibicao": "RP Renames",
+      "sha256": "9d747cb28d044bc1c2c983238c6c1b29c6569c772ba1acfd4e23bd9cc3dcac67",
+      "tamanho": 269980,
+      "classificacao": "cliente",
+      "motivo_classificacao": "so cliente (pasta mods-cliente; o servidor nao carrega)",
+      "url": "https://cdn.modrinth.com/data/hvqcuDMT/versions/NG6XFFee/RPRenames-26.1.2-0.12.0.jar",
+      "origem_url": "modrinth",
+      "deps": [
+        {
+          "de": "rprenames",
+          "modId": "neoforge",
+          "tipo": "required",
+          "lado": "CLIENT",
+          "versao": "*"
+        },
+        {
+          "de": "rprenames",
+          "modId": "minecraft",
+          "tipo": "required",
+          "lado": "CLIENT",
+          "versao": "*"
+        }
+      ],
+      "primeira_vez": "2026-12-14T17:19:22-03:00",
+      "projeto_modrinth": "rp-renames",
+      "so_cliente": true
     },
     {
       "nome": "rtsbuilding-neoforge-26.1.2-0.0.1.jar",
