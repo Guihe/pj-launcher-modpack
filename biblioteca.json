@@ -10648,8 +10648,8 @@
       "nome_exibicao": "PJ Mudas",
       "sha256": "3ce4f0b8b1c7ae1e36b06f641ae0ff692f670ed92b918bd1a6d54d499e0eb2e6",
       "tamanho": 3827,
-      "classificacao": "ambos",
-      "motivo_classificacao": "na duvida, vai para o cliente (mais seguro do que faltar)",
+      "classificacao": "servidor",
+      "motivo_classificacao": "definido manualmente",
       "url": "https://github.com/Guihe/pj-launcher-modpack/releases/download/biblioteca/pjmudas-1.0.0.jar",
       "origem_url": "github-release",
       "deps": [
@@ -10668,7 +10668,11 @@
           "versao": "[26.1.2]"
         }
       ],
-      "primeira_vez": "2026-12-14T01:20:29-03:00"
+      "primeira_vez": "2026-12-14T01:20:29-03:00",
+      "modpacks": [
+        "VANILLA"
+      ],
+      "opcional": false
     },
     {
       "nome": "pjpropulsao-1.0.0.jar",
