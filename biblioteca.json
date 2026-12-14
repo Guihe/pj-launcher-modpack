@@ -1,6 +1,6 @@
 {
   "descricao": "Cadastro permanente de todos os mods que ja passaram pelo servidor PJ.",
-  "total": 283,
+  "total": 284,
   "mods": [
     {
       "nome": "[Neoforge]ctov-26-1-4.0.1.jar",
@@ -7110,6 +7110,39 @@
       "projeto_modrinth": "guideme"
     },
     {
+      "nome": "handglow-1.1.0+26.1.2-pj.jar",
+      "ids": [
+        "handglow"
+      ],
+      "versao": "1.0.0+26.1.2-pj",
+      "nome_exibicao": "HandGlow",
+      "sha256": "8bbb13586e830fb6500584f12cad6251124dde9575b7f683ebe8380e94bb3eb0",
+      "tamanho": 138777,
+      "classificacao": "cliente",
+      "motivo_classificacao": "so cliente (pasta mods-cliente; o servidor nao carrega)",
+      "url": "https://github.com/Guihe/pj-launcher-modpack/releases/download/biblioteca/handglow-1.1.0%2B26.1.2-pj.jar",
+      "origem_url": "github-release",
+      "deps": [
+        {
+          "de": "handglow",
+          "modId": "neoforge",
+          "tipo": "required",
+          "lado": "CLIENT",
+          "versao": "[26.1.2,26.2)"
+        },
+        {
+          "de": "handglow",
+          "modId": "minecraft",
+          "tipo": "required",
+          "lado": "CLIENT",
+          "versao": "[26.1.2]"
+        }
+      ],
+      "primeira_vez": "2026-12-14T01:37:21-03:00",
+      "opcional": true,
+      "so_cliente": true
+    },
+    {
       "nome": "heavy-core-duplication-1.11.jar",
       "ids": [
         "mr_heavy_coreduplication"
@@ -11389,7 +11422,10 @@
           "versao": "[26,)"
         }
       ],
-      "primeira_vez": "2026-12-14T01:31:53-03:00"
+      "primeira_vez": "2026-12-14T01:31:53-03:00",
+      "modpacks": [
+        "VANILLA"
+      ]
     },
     {
       "nome": "PlacablePlants-Expanded-NeoForge-26.1.x-v1.1.0.jar",
