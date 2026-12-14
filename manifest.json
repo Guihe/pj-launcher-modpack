@@ -248,7 +248,22 @@
     "PJ-Teste.zip",
     "PJ-Teste2.zip"
   ],
-  "mods_opcionais": [],
+  "mods_opcionais": [
+    {
+      "nome": "handglow-1.1.0+26.1.2-pj.jar",
+      "tamanho": 138777,
+      "sha256": "8bbb13586e830fb6500584f12cad6251124dde9575b7f683ebe8380e94bb3eb0",
+      "url": "https://github.com/Guihe/pj-launcher-modpack/releases/download/biblioteca/handglow-1.1.0%2B26.1.2-pj.jar",
+      "ids": [
+        "handglow"
+      ],
+      "titulo": "HandGlow",
+      "requer": [
+        "minecraft",
+        "neoforge"
+      ]
+    }
+  ],
   "liberacao": {
     "exigir": true,
     "aparelhos": [
