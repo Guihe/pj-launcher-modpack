@@ -1343,10 +1343,10 @@
       ]
     },
     {
-      "nome": "pjarmas-1.0.0.jar",
-      "tamanho": 25565,
-      "sha256": "c1a1de5ace9e8b2ebfa80dd4ad5b10e05833ca6832019c1578440e16305ff101",
-      "url": "https://github.com/Guihe/pj-launcher-modpack/releases/download/biblioteca/pjarmas-1.0.0.jar",
+      "nome": "pjarmas-1.0.1.jar",
+      "tamanho": 24910,
+      "sha256": "4486be3d046a225a4513772f3f0338f6c35fd3a283bd6504c76bec6f60716188",
+      "url": "https://github.com/Guihe/pj-launcher-modpack/releases/download/biblioteca/pjarmas-1.0.1.jar",
       "ids": [
         "pjarmas"
       ]
@@ -1403,6 +1403,15 @@
       "url": "https://github.com/Guihe/pj-launcher-modpack/releases/download/biblioteca/pjkibe-1.1.2%2B26.1.2.jar",
       "ids": [
         "pj_kibe"
+      ]
+    },
+    {
+      "nome": "pjmaos-1.0.0.jar",
+      "tamanho": 66764,
+      "sha256": "769ea99e9c3f0f597f52d201fba4aedbf152a41e68b0abc675eb2f8052fd0f64",
+      "url": "https://github.com/Guihe/pj-launcher-modpack/releases/download/biblioteca/pjmaos-1.0.0.jar",
+      "ids": [
+        "pjmaos"
       ]
     },
     {
@@ -1565,6 +1574,24 @@
       "url": "https://raw.githubusercontent.com/Guihe/pj-launcher-modpack/main/mods/shogi-neoforge-26.1.2-26.1.2.12.jar",
       "ids": [
         "shogi"
+      ]
+    },
+    {
+      "nome": "silent-gear-26.1.2-neoforge-4.2.3.jar",
+      "tamanho": 3270401,
+      "sha256": "2e08d9822ccf78fad669a82f341987ba498289f60e0d12a863402527ae6742bf",
+      "url": "https://cdn.modrinth.com/data/73mSSnCf/versions/eG4f2c3T/silent-gear-26.1.2-neoforge-4.2.3.jar",
+      "ids": [
+        "silentgear"
+      ]
+    },
+    {
+      "nome": "silent-lib-26.1.2-neoforge-11.2.0.jar",
+      "tamanho": 277893,
+      "sha256": "0a1f987abbcb9cf1f5f45752fb569009af56553d397ec406c1a54451a7b1a655",
+      "url": "https://cdn.modrinth.com/data/BQhuHQo4/versions/Rc4eCDXl/silent-lib-26.1.2-neoforge-11.2.0.jar",
+      "ids": [
+        "silentlib"
       ]
     },
     {
