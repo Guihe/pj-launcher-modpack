@@ -10363,7 +10363,10 @@
           "versao": "[26.1.2]"
         }
       ],
-      "primeira_vez": "2026-12-14T21:23:32-03:00"
+      "primeira_vez": "2026-12-14T21:23:32-03:00",
+      "modpacks": [
+        "VANILLA"
+      ]
     },
     {
       "nome": "pjassistir-1.0.0.jar",
@@ -11109,6 +11112,9 @@
         }
       ],
       "primeira_vez": "2026-12-14T21:23:33-03:00",
+      "modpacks": [
+        "VANILLA"
+      ],
       "so_cliente": true
     },
     {
@@ -13445,6 +13451,9 @@
         }
       ],
       "primeira_vez": "2026-12-14T21:23:32-03:00",
+      "modpacks": [
+        "VANILLA"
+      ],
       "projeto_modrinth": "silent-gear"
     },
     {
@@ -13477,6 +13486,9 @@
         }
       ],
       "primeira_vez": "2026-12-14T21:23:32-03:00",
+      "modpacks": [
+        "VANILLA"
+      ],
       "projeto_modrinth": "silent-lib"
     },
     {
