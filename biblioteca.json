@@ -1,6 +1,6 @@
 {
   "descricao": "Cadastro permanente de todos os mods que ja passaram pelo servidor PJ.",
-  "total": 304,
+  "total": 305,
   "mods": [
     {
       "nome": "[Neoforge]ctov-26-1-4.0.1.jar",
@@ -10691,7 +10691,41 @@
           "versao": "*"
         }
       ],
-      "primeira_vez": "2026-12-16T00:44:20-03:00"
+      "primeira_vez": "2026-12-16T00:44:20-03:00",
+      "modpacks": [
+        "VANILLA"
+      ]
+    },
+    {
+      "nome": "pjcombate-1.0.2.jar",
+      "ids": [
+        "pjcombate"
+      ],
+      "versao": "1.0.2",
+      "nome_exibicao": "PJ Combate",
+      "sha256": "7cf7ad3d3184667d8c3a5c319cb05726737eb29bd5edfbf6fc79d76f91f2308d",
+      "tamanho": 79841,
+      "classificacao": "ambos",
+      "motivo_classificacao": "adiciona texturas/modelos/idiomas (blocos, itens ou entidades)",
+      "url": "https://github.com/Guihe/pj-launcher-modpack/releases/download/biblioteca/pjcombate-1.0.2.jar",
+      "origem_url": "github-release",
+      "deps": [
+        {
+          "de": "pjcombate",
+          "modId": "neoforge",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1.2,26.2)"
+        },
+        {
+          "de": "pjcombate",
+          "modId": "irons_spellbooks",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "*"
+        }
+      ],
+      "primeira_vez": "2026-12-16T01:21:29-03:00"
     },
     {
       "nome": "pjefeitos-1.0.0.jar",
