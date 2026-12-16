@@ -1,6 +1,6 @@
 {
   "descricao": "Cadastro permanente de todos os mods que ja passaram pelo servidor PJ.",
-  "total": 300,
+  "total": 303,
   "mods": [
     {
       "nome": "[Neoforge]ctov-26-1-4.0.1.jar",
@@ -7622,8 +7622,8 @@
       "tamanho": 420821,
       "classificacao": "ambos",
       "motivo_classificacao": "Modrinth: cliente required, servidor required",
-      "url": "https://raw.githubusercontent.com/Guihe/pj-launcher-modpack/main/mods/irons_lib-26.1.2-2.4.0.jar",
-      "origem_url": "manifesto anterior",
+      "url": "https://pj-servidor.tailc07776.ts.net/api/publico/mod/99ae377ef18faadad669e1cf413ad2fccfb94188036dd3871cfee0ba6ace629c.jar",
+      "origem_url": "tailscale",
       "deps": [
         {
           "de": "irons_lib",
@@ -7685,6 +7685,65 @@
         "Principal"
       ],
       "projeto_modrinth": "irons-lib"
+    },
+    {
+      "nome": "irons_spellbooks-26.1.2-3.16.4.jar",
+      "ids": [
+        "irons_spellbooks"
+      ],
+      "versao": "26.1.2-3.16.4",
+      "nome_exibicao": "Iron's Spells 'n Spellbooks",
+      "sha256": "3b4a7ccbe494a8d951008cc6f619b30710ac9695b9fddaffdf6ef449d068f031",
+      "tamanho": 14035449,
+      "classificacao": "ambos",
+      "motivo_classificacao": "adiciona texturas/modelos/idiomas (blocos, itens ou entidades)",
+      "url": "https://pj-servidor.tailc07776.ts.net/api/publico/mod/3b4a7ccbe494a8d951008cc6f619b30710ac9695b9fddaffdf6ef449d068f031.jar",
+      "origem_url": "tailscale",
+      "deps": [
+        {
+          "de": "irons_spellbooks",
+          "modId": "neoforge",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1.2.0,)"
+        },
+        {
+          "de": "irons_spellbooks",
+          "modId": "minecraft",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1.2,26.2)"
+        },
+        {
+          "de": "irons_spellbooks",
+          "modId": "geckolib",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[5.5.2,)"
+        },
+        {
+          "de": "irons_spellbooks",
+          "modId": "player_animation_library",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[1.2.9,)"
+        },
+        {
+          "de": "irons_spellbooks",
+          "modId": "curios",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[15.0.0,)"
+        },
+        {
+          "de": "irons_spellbooks",
+          "modId": "irons_lib",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1.2-2.4,26.1.2-3)"
+        }
+      ],
+      "primeira_vez": "2026-12-16T00:07:21-03:00"
     },
     {
       "nome": "IRONSS.jar",
@@ -10301,6 +10360,58 @@
       ]
     },
     {
+      "nome": "pj_parry-0.1.1+26.1.2.jar",
+      "ids": [
+        "pj_parry"
+      ],
+      "versao": "0.1.1+26.1.2",
+      "nome_exibicao": "PJ Parry",
+      "sha256": "757957e426cfde0db21c83af2fdd9606f8fd08d660370a282572a29370d5449d",
+      "tamanho": 110308,
+      "classificacao": "ambos",
+      "motivo_classificacao": "adiciona texturas/modelos/idiomas (blocos, itens ou entidades)",
+      "url": "https://github.com/Guihe/pj-launcher-modpack/releases/download/biblioteca/pj_parry-0.1.1%2B26.1.2.jar",
+      "origem_url": "github-release",
+      "deps": [
+        {
+          "de": "pj_parry",
+          "modId": "neoforge",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1,)"
+        },
+        {
+          "de": "pj_parry",
+          "modId": "minecraft",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1.2]"
+        },
+        {
+          "de": "pj_parry",
+          "modId": "player_animation_library",
+          "tipo": "optional",
+          "lado": "CLIENT",
+          "versao": "[1.2,)"
+        },
+        {
+          "de": "pj_parry",
+          "modId": "bettercombat",
+          "tipo": "optional",
+          "lado": "BOTH",
+          "versao": "[3.2,4)"
+        },
+        {
+          "de": "pj_parry",
+          "modId": "irons_spellbooks",
+          "tipo": "optional",
+          "lado": "BOTH",
+          "versao": "*"
+        }
+      ],
+      "primeira_vez": "2026-12-16T00:07:21-03:00"
+    },
+    {
       "nome": "pjarmas-1.0.0.jar",
       "ids": [
         "pjarmas"
@@ -10509,6 +10620,37 @@
       "modpacks": [
         "VANILLA"
       ]
+    },
+    {
+      "nome": "pjcombate-1.0.0.jar",
+      "ids": [
+        "pjcombate"
+      ],
+      "versao": "1.0.0",
+      "nome_exibicao": "PJ Combate",
+      "sha256": "44613fead0d768dfe7d9355b605beb577f5267498341b35cd9cc575f7add54b5",
+      "tamanho": 78270,
+      "classificacao": "ambos",
+      "motivo_classificacao": "adiciona texturas/modelos/idiomas (blocos, itens ou entidades)",
+      "url": "https://github.com/Guihe/pj-launcher-modpack/releases/download/biblioteca/pjcombate-1.0.0.jar",
+      "origem_url": "github-release",
+      "deps": [
+        {
+          "de": "pjcombate",
+          "modId": "neoforge",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1.2,26.2)"
+        },
+        {
+          "de": "pjcombate",
+          "modId": "irons_spellbooks",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "*"
+        }
+      ],
+      "primeira_vez": "2026-12-16T00:07:21-03:00"
     },
     {
       "nome": "pjefeitos-1.0.0.jar",
