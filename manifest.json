@@ -1019,6 +1019,24 @@
       ]
     },
     {
+      "nome": "irons_lib-26.1.2-2.4.0.jar",
+      "tamanho": 420821,
+      "sha256": "99ae377ef18faadad669e1cf413ad2fccfb94188036dd3871cfee0ba6ace629c",
+      "url": "https://pj-servidor.tailc07776.ts.net/api/publico/mod/99ae377ef18faadad669e1cf413ad2fccfb94188036dd3871cfee0ba6ace629c.jar",
+      "ids": [
+        "irons_lib"
+      ]
+    },
+    {
+      "nome": "irons_spellbooks-26.1.2-3.16.4.jar",
+      "tamanho": 14035449,
+      "sha256": "3b4a7ccbe494a8d951008cc6f619b30710ac9695b9fddaffdf6ef449d068f031",
+      "url": "https://pj-servidor.tailc07776.ts.net/api/publico/mod/3b4a7ccbe494a8d951008cc6f619b30710ac9695b9fddaffdf6ef449d068f031.jar",
+      "ids": [
+        "irons_spellbooks"
+      ]
+    },
+    {
       "nome": "Ixeris-4.6.11+26.1.2-neoforge.jar",
       "tamanho": 695526,
       "sha256": "34a306cc82a7593b859c68293dd71edc47c38431687a3d0560179bdf8f7f8680",
@@ -1334,10 +1352,10 @@
       ]
     },
     {
-      "nome": "pj_parry-0.1.0+26.1.2.jar",
-      "tamanho": 110208,
-      "sha256": "d804d4575529cbb7ed96508e37b9b61dda655805c5e198546d631f5b21392791",
-      "url": "https://github.com/Guihe/pj-launcher-modpack/releases/download/biblioteca/pj_parry-0.1.0%2B26.1.2.jar",
+      "nome": "pj_parry-0.1.1+26.1.2.jar",
+      "tamanho": 110308,
+      "sha256": "757957e426cfde0db21c83af2fdd9606f8fd08d660370a282572a29370d5449d",
+      "url": "https://github.com/Guihe/pj-launcher-modpack/releases/download/biblioteca/pj_parry-0.1.1%2B26.1.2.jar",
       "ids": [
         "pj_parry"
       ]
@@ -1367,6 +1385,15 @@
       "url": "https://github.com/Guihe/pj-launcher-modpack/releases/download/biblioteca/pjavisos-1.0.0.jar",
       "ids": [
         "pjavisos"
+      ]
+    },
+    {
+      "nome": "pjcombate-1.0.0.jar",
+      "tamanho": 78270,
+      "sha256": "44613fead0d768dfe7d9355b605beb577f5267498341b35cd9cc575f7add54b5",
+      "url": "https://github.com/Guihe/pj-launcher-modpack/releases/download/biblioteca/pjcombate-1.0.0.jar",
+      "ids": [
+        "pjcombate"
       ]
     },
     {
