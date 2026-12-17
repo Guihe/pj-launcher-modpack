@@ -221,6 +221,36 @@
       "origem": "externa"
     },
     {
+      "nome": "Human-Era-Aldeoes.zip",
+      "titulo": "Human Era · Aldeões e Illagers",
+      "descricao": "Aldeões e illagers viram humanos. Precisa do Entity Model Features e Texture Features (já no jogo).",
+      "versao": "3.91.6",
+      "sha256": "9304f0e1a858cf7a057c67a68f10c20bea2a5af2d00d83c8badcc07287e93a52",
+      "tamanho": 11292169,
+      "publicada_em": "2026-12-17T14:48:26-03:00",
+      "ativa": true,
+      "download": "obrigatorio",
+      "uso": "opcional",
+      "ordem": 100,
+      "padrao": false,
+      "origem": "enviada"
+    },
+    {
+      "nome": "Human-Era-FreshAnimations.zip",
+      "titulo": "Human Era · Ativador Fresh Animations",
+      "descricao": "Use junto com a Human Era para os aldeões humanos terem as animações do Fresh Animations.",
+      "versao": "3.91.6",
+      "sha256": "e0ac1baa425461a63fb5ba3e57841e99dd7a626f2a4c7281f0874ddfd527d162",
+      "tamanho": 461736,
+      "publicada_em": "2026-12-17T14:48:26-03:00",
+      "ativa": true,
+      "download": "obrigatorio",
+      "uso": "opcional",
+      "ordem": 110,
+      "padrao": false,
+      "origem": "enviada"
+    },
+    {
       "nome": "FA+Player-v1.1.zip",
       "titulo": "FA+Player v1.1",
       "descricao": "■ 1.1 : Player Add-on\n■ By FreshLX",
@@ -230,7 +260,7 @@
       "ativa": true,
       "download": "obrigatorio",
       "uso": "obrigatorio",
-      "ordem": 100,
+      "ordem": 120,
       "padrao": false,
       "origem": "externa"
     },
@@ -244,7 +274,7 @@
       "ativa": true,
       "download": "obrigatorio",
       "uso": "opcional",
-      "ordem": 110,
+      "ordem": 130,
       "padrao": true,
       "origem": "enviada"
     },
@@ -258,7 +288,7 @@
       "ativa": true,
       "download": "obrigatorio",
       "uso": "opcional",
-      "ordem": 120,
+      "ordem": 140,
       "padrao": false,
       "grupo": "nuvem",
       "origem": "enviada"
@@ -273,7 +303,7 @@
       "ativa": true,
       "download": "obrigatorio",
       "uso": "opcional",
-      "ordem": 130,
+      "ordem": 150,
       "padrao": false,
       "grupo": "nuvem",
       "origem": "enviada"
@@ -288,7 +318,7 @@
       "ativa": true,
       "download": "obrigatorio",
       "uso": "opcional",
-      "ordem": 140,
+      "ordem": 160,
       "padrao": false,
       "grupo": "nuvem",
       "origem": "enviada"
@@ -303,7 +333,7 @@
       "ativa": true,
       "download": "obrigatorio",
       "uso": "opcional",
-      "ordem": 150,
+      "ordem": 170,
       "padrao": true,
       "origem": "enviada"
     },
@@ -317,7 +347,7 @@
       "ativa": true,
       "download": "obrigatorio",
       "uso": "opcional",
-      "ordem": 160,
+      "ordem": 180,
       "padrao": true,
       "origem": "enviada"
     },
@@ -331,7 +361,7 @@
       "ativa": true,
       "download": "obrigatorio",
       "uso": "opcional",
-      "ordem": 170,
+      "ordem": 190,
       "padrao": false,
       "origem": "enviada"
     },
