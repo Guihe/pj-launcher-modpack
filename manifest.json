@@ -1166,6 +1166,15 @@
       ]
     },
     {
+      "nome": "lambdynamiclights-4.11.2+26.1.2.jar",
+      "tamanho": 1340177,
+      "sha256": "a467c9175356e16f12ebbf464198c40af6c018fe7ec9faeb6445d924b3241607",
+      "url": "https://cdn.modrinth.com/data/yBW8D80W/versions/USlEyPPR/lambdynamiclights-4.11.2%2B26.1.2.jar",
+      "ids": [
+        "lambdynlights"
+      ]
+    },
+    {
       "nome": "laserbridges-26.1.2-neoforge-6.3.jar",
       "tamanho": 212233,
       "sha256": "ae58ee8e5e8df5f1d3f41ed464ce789aa43c937e2e0268335006cec5cd52fb4f",
