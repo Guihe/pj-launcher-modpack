@@ -467,9 +467,10 @@
   "liberacao": {
     "exigir": true,
     "aparelhos": [
-      "8d88b6fc0ad087a746ff3345ac2c5c7463007365fdb955997827f38d47b6e923"
+      "8d88b6fc0ad087a746ff3345ac2c5c7463007365fdb955997827f38d47b6e923",
+      "d25cee8819f2ec3b6d28ad6bf90a6ccd9f9d8c631e30becdbd1ef77d3702f4d3"
     ],
-    "assinatura": "8044c55cefdff98c0471324709084dbcc5240e24b711518b753740f9fdade6e6"
+    "assinatura": "ee70907c8d4825a6805a13855ec0e6c817eff08fc36eb4fbae62a6207c5ba730"
   },
   "mods": [
     {
