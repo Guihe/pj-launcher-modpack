@@ -1334,10 +1334,10 @@
       ]
     },
     {
-      "nome": "pjcombate-1.0.3.jar",
-      "tamanho": 79842,
-      "sha256": "8a03fe67dea19ae73d2184b9cecb6151dc66cf7e597058ed7d817f6bf40760f6",
-      "url": "https://github.com/Guihe/pj-launcher-modpack/releases/download/biblioteca/pjcombate-1.0.3.jar",
+      "nome": "pjcombate-1.0.4.jar",
+      "tamanho": 81794,
+      "sha256": "58c984471b335cabcdf20363b2beb3935e46ebb325cf3a0be60c39696f814013",
+      "url": "https://github.com/Guihe/pj-launcher-modpack/releases/download/biblioteca/pjcombate-1.0.4.jar",
       "ids": [
         "pjcombate"
       ]
