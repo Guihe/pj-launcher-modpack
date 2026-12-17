@@ -862,6 +862,15 @@
       ]
     },
     {
+      "nome": "diorama-0.14.0+neoforge-26.1.2.jar",
+      "tamanho": 2041890,
+      "sha256": "03132883f00e3291c0ed28a7f8ee5f9749efda005351f543bba70d00cf4f09a7",
+      "url": "https://cdn.modrinth.com/data/kwpTgbCk/versions/fZYTDMxa/diorama-0.14.0%2Bneoforge-26.1.2.jar",
+      "ids": [
+        "diorama"
+      ]
+    },
+    {
       "nome": "dynamic-fps-3.11.7+minecraft-26.1.0-neoforge.jar",
       "tamanho": 184719,
       "sha256": "7a0ef098fa6c16a9d786d82c77148db5b23a825e6b277ffdc2a1b8e14db037d5",
@@ -1876,6 +1885,15 @@
       "url": "https://cdn.modrinth.com/data/zDZHzg5L/versions/ycy0Ps9s/too-many-trials-1.0.0.jar",
       "ids": [
         "mr_too_manytrials"
+      ]
+    },
+    {
+      "nome": "TravelersTitles-26.1.2-NeoForge-6.1.0.jar",
+      "tamanho": 235610,
+      "sha256": "e46e29ee4d767d975571b1b0bf7d3efc4a8d5c7c4191bf90d980e1515b9c9f67",
+      "url": "https://cdn.modrinth.com/data/JtifUr64/versions/B2suTpMt/TravelersTitles-26.1.2-NeoForge-6.1.0.jar",
+      "ids": [
+        "travelerstitles"
       ]
     },
     {
