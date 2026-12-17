@@ -1406,6 +1406,15 @@
       ]
     },
     {
+      "nome": "pjera-1.0.0.jar",
+      "tamanho": 97137,
+      "sha256": "540503d10c4138970de37c60f5ee99b239ca0dbc020a9f53a849179663d2083f",
+      "url": "https://github.com/Guihe/pj-launcher-modpack/releases/download/biblioteca/pjera-1.0.0.jar",
+      "ids": [
+        "pjera"
+      ]
+    },
+    {
       "nome": "pjgodmode-1.1.0.jar",
       "tamanho": 73284,
       "sha256": "a76c9cd9f280430b309b79b77f983f201d1ea577044b81a379aa58e19f302d65",
