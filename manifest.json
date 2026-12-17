@@ -468,9 +468,10 @@
     "exigir": true,
     "aparelhos": [
       "8d88b6fc0ad087a746ff3345ac2c5c7463007365fdb955997827f38d47b6e923",
-      "d25cee8819f2ec3b6d28ad6bf90a6ccd9f9d8c631e30becdbd1ef77d3702f4d3"
+      "d25cee8819f2ec3b6d28ad6bf90a6ccd9f9d8c631e30becdbd1ef77d3702f4d3",
+      "e683c1a601908f17340f838633ab09d470c12e6e859300ee44dddad3c0249d66"
     ],
-    "assinatura": "ee70907c8d4825a6805a13855ec0e6c817eff08fc36eb4fbae62a6207c5ba730"
+    "assinatura": "2a5e6b176fb22a1e197e966dafd6253920de4448b8b2bca47d3cbd537d48efba"
   },
   "mods": [
     {
