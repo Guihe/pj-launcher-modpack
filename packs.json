@@ -304,7 +304,7 @@
       "download": "obrigatorio",
       "uso": "opcional",
       "ordem": 150,
-      "padrao": false,
+      "padrao": true,
       "grupo": "nuvem",
       "origem": "enviada"
     },
