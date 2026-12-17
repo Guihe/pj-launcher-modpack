@@ -506,6 +506,15 @@
       ]
     },
     {
+      "nome": "ApothicAttributes-26.1.2-3.1.0.jar",
+      "tamanho": 320305,
+      "sha256": "373fbbb5fa11d2ec33d4ae774fcce33d3dbdc8f46d868f12dff3faa7fc53e52e",
+      "url": "https://cdn.modrinth.com/data/DGaH8Rh0/versions/lLLTcZXk/ApothicAttributes-26.1.2-3.1.0.jar",
+      "ids": [
+        "apothic_attributes"
+      ]
+    },
+    {
       "nome": "appliedenergistics2-26.1.14-beta.jar",
       "tamanho": 8400599,
       "sha256": "d9033d4c7b8d2db09b991cd9979ad5e31f80c7ed374df6054d181fb8f445b8f1",
@@ -539,6 +548,15 @@
       "url": "https://raw.githubusercontent.com/Guihe/pj-launcher-modpack/main/mods/athena-4.7.3.jar",
       "ids": [
         "athena"
+      ]
+    },
+    {
+      "nome": "AttributeFix-neoforge-MC26.1.2-26.1.2.3.jar",
+      "tamanho": 19294,
+      "sha256": "04eaf6f70f74806ff2e93812ef8eb7c60ce9a18a8bed1140f059c6d507937c21",
+      "url": "https://cdn.modrinth.com/data/lOOpEntO/versions/sgmVOK63/AttributeFix-neoforge-MC26.1.2-26.1.2.3.jar",
+      "ids": [
+        "attributefix"
       ]
     },
     {
@@ -1466,6 +1484,15 @@
       "url": "https://raw.githubusercontent.com/Guihe/pj-launcher-modpack/main/mods/PlayerRevive_NEOFORGE_v2.1.2_mc26.1.2.jar",
       "ids": [
         "playerrevive"
+      ]
+    },
+    {
+      "nome": "PrickleMC-neoforge-MC26.1.2-26.1.2.6.jar",
+      "tamanho": 82327,
+      "sha256": "f77b6400f6181c51c8cc1db07f9dea63075fc1de3be4e5a6afd42b545f2b2e47",
+      "url": "https://cdn.modrinth.com/data/aaRl8GiW/versions/FzfKD3xX/PrickleMC-neoforge-MC26.1.2-26.1.2.6.jar",
+      "ids": [
+        "prickle"
       ]
     },
     {
