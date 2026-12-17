@@ -1802,6 +1802,15 @@
       ]
     },
     {
+      "nome": "VillageHorizons+_1.1.4.jar",
+      "tamanho": 1343992,
+      "sha256": "7f1d9e5e274af2ea796a7ec3cea384b0665dbb265c28c4ac3941a9cb5df01231",
+      "url": "https://cdn.modrinth.com/data/ZzH47uH1/versions/pufA26xS/VillageHorizons%2B_1.1.4.jar",
+      "ids": [
+        "villagehorizons"
+      ]
+    },
+    {
       "nome": "villager-inventory-hwyla-plugin-2.0.3.jar",
       "tamanho": 32786,
       "sha256": "e7c1aebce46e852f731e58c6abdb83f10ef4d0cdfb595f1b9cbd61d573438f32",
