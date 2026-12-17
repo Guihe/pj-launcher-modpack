@@ -5064,6 +5064,9 @@
       "url": "https://cdn.modrinth.com/data/3PvUBn3u/versions/Xe0e9VBX/epic-structures-villages-standalone-edition-1.0.1.jar",
       "origem_url": "modrinth",
       "primeira_vez": "2026-12-17T14:44:05-03:00",
+      "modpacks": [
+        "VANILLA"
+      ],
       "projeto_modrinth": "epic-structures-villages-standalone-edition"
     },
     {
