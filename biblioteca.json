@@ -1,6 +1,6 @@
 {
   "descricao": "Cadastro permanente de todos os mods que ja passaram pelo servidor PJ.",
-  "total": 307,
+  "total": 308,
   "mods": [
     {
       "nome": "[Neoforge]ctov-26-1-4.0.1.jar",
@@ -4604,6 +4604,38 @@
         "VANILLA"
       ],
       "projeto_modrinth": "endrem"
+    },
+    {
+      "nome": "energizedfurniture-26.1.2-0.2.0.jar",
+      "ids": [
+        "energizedfurniture"
+      ],
+      "versao": "0.2.0",
+      "nome_exibicao": "Energized Furniture",
+      "sha256": "892f6a3f2e4ebb51f3ba3f8712da60ba3fba7eefaee27a016c479129dd18fea0",
+      "tamanho": 61957,
+      "classificacao": "ambos",
+      "motivo_classificacao": "escolhido ao aprovar",
+      "url": "https://edge.forgecdn.net/files/8589/327/energizedfurniture-26.1.2-0.2.0.jar",
+      "origem_url": "curseforge",
+      "deps": [
+        {
+          "de": "energizedfurniture",
+          "modId": "neoforge",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1.2.10-beta,)"
+        },
+        {
+          "de": "energizedfurniture",
+          "modId": "minecraft",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1.2]"
+        }
+      ],
+      "primeira_vez": "2026-12-17T11:22:56-03:00",
+      "opcional": false
     },
     {
       "nome": "entity-cleaner-0.5.jar",
@@ -10793,7 +10825,10 @@
           "versao": "*"
         }
       ],
-      "primeira_vez": "2026-12-17T11:20:21-03:00"
+      "primeira_vez": "2026-12-17T11:20:21-03:00",
+      "modpacks": [
+        "VANILLA"
+      ]
     },
     {
       "nome": "pjefeitos-1.0.0.jar",
