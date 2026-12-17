@@ -671,6 +671,15 @@
       ]
     },
     {
+      "nome": "catalogue-neoforge-26.1.2-1.12.3.jar",
+      "tamanho": 309648,
+      "sha256": "3fa3e8a3d6a4016d0232657fefb144bd535f98b0247a2445446f9605b2d808b2",
+      "url": "https://github.com/Guihe/pj-launcher-modpack/releases/download/biblioteca/catalogue-neoforge-26.1.2-1.12.3.jar",
+      "ids": [
+        "catalogue"
+      ]
+    },
+    {
       "nome": "celeris-0.3.1.1-26.1.jar",
       "tamanho": 2103458,
       "sha256": "3cad06ab455aa8be4927456cb651d1586d88d94453e2b423a8bba559ba3cd2b9",
@@ -722,6 +731,15 @@
       "url": "https://cdn.modrinth.com/data/e0M1UDsY/versions/3EwgHAdd/collective-26.1.2-9.2.jar",
       "ids": [
         "collective"
+      ]
+    },
+    {
+      "nome": "configured-neoforge-26.1.2-2.7.5.jar",
+      "tamanho": 435347,
+      "sha256": "2cdba40e2b06429a5b705c5aa7e54aaac466325b62bad34ad8eed76cee17e8ff",
+      "url": "https://github.com/Guihe/pj-launcher-modpack/releases/download/biblioteca/configured-neoforge-26.1.2-2.7.5.jar",
+      "ids": [
+        "configured"
       ]
     },
     {
@@ -794,6 +812,15 @@
       "url": "https://raw.githubusercontent.com/Guihe/pj-launcher-modpack/main/mods/CreativeCore_NEOFORGE_v2.14.16_mc26.1.2.jar",
       "ids": [
         "creativecore"
+      ]
+    },
+    {
+      "nome": "cullleaves-neoforge-4.1.2+26.1.jar",
+      "tamanho": 40528,
+      "sha256": "72044ad37115033ad40c3171080d63630c612a47208f793af669615ff7384343",
+      "url": "https://cdn.modrinth.com/data/GNxdLCoP/versions/LCAZCdCv/cullleaves-neoforge-4.1.2%2B26.1.jar",
+      "ids": [
+        "cullleaves"
       ]
     },
     {
@@ -1694,6 +1721,24 @@
       "url": "https://cdn.modrinth.com/data/BQhuHQo4/versions/Rc4eCDXl/silent-lib-26.1.2-neoforge-11.2.0.jar",
       "ids": [
         "silentlib"
+      ]
+    },
+    {
+      "nome": "skinlayers3d-neoforge-1.12.0-mc26.1.2.jar",
+      "tamanho": 1881221,
+      "sha256": "6d84eff0e6a4620be2772f7b01700ff7e337784fb6ab95dc8ef7e227ddfc9f97",
+      "url": "https://cdn.modrinth.com/data/zV5r3pPn/versions/yeIo8OIY/skinlayers3d-neoforge-1.12.0-mc26.1.2.jar",
+      "ids": [
+        "skinlayers3d"
+      ]
+    },
+    {
+      "nome": "smart_particles-26.1.2.10.jar",
+      "tamanho": 51999,
+      "sha256": "7d03489fbd5caaa2bba421b09539d15404ff5670d90846a253e937eca1f053f6",
+      "url": "https://cdn.modrinth.com/data/l8rWP4Tc/versions/pbetCnKm/smart_particles-26.1.2.10.jar",
+      "ids": [
+        "smart_particles"
       ]
     },
     {
