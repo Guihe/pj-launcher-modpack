@@ -1,6 +1,6 @@
 {
   "descricao": "Cadastro permanente de todos os mods que ja passaram pelo servidor PJ.",
-  "total": 332,
+  "total": 334,
   "mods": [
     {
       "nome": "[Neoforge]ctov-26-1-4.0.1.jar",
@@ -3298,6 +3298,24 @@
       ],
       "projeto_modrinth": "collective",
       "opcional": false
+    },
+    {
+      "nome": "ConfigAPI-Universal-1.1.jar",
+      "ids": [
+        "configapi"
+      ],
+      "versao": "1.1",
+      "nome_exibicao": "ConfigAPI",
+      "sha256": "934136a692d581baa33fcb0be6ab79960fccb5538a5ad7ea1e595b10341159b2",
+      "tamanho": 13060,
+      "classificacao": "cliente",
+      "motivo_classificacao": "so cliente (pasta mods-cliente; o servidor nao carrega)",
+      "url": "https://cdn.modrinth.com/data/lmnH17AA/versions/zGLnuZKg/ConfigAPI-Universal-1.1.jar",
+      "origem_url": "modrinth",
+      "primeira_vez": "2026-12-17T17:11:50-03:00",
+      "projeto_modrinth": "configapi",
+      "opcional": false,
+      "so_cliente": true
     },
     {
       "nome": "configured-neoforge-26.1.2-2.7.5.jar",
@@ -8537,6 +8555,47 @@
         "Principal"
       ],
       "projeto_modrinth": "katters-structures"
+    },
+    {
+      "nome": "KeybindHider-Neoforge-26.1-1.3.1.jar",
+      "ids": [
+        "keybindhider"
+      ],
+      "versao": "1.3.1",
+      "nome_exibicao": "KeybindHider",
+      "sha256": "200a5e61f565cc10826e2dda04fc7539d60ffac167a763a107a70145583293ce",
+      "tamanho": 126345,
+      "classificacao": "cliente",
+      "motivo_classificacao": "so cliente (pasta mods-cliente; o servidor nao carrega)",
+      "url": "https://cdn.modrinth.com/data/MVgNXRxk/versions/S3T01Wkv/KeybindHider-Neoforge-26.1-1.3.1.jar",
+      "origem_url": "modrinth",
+      "deps": [
+        {
+          "de": "keybindhider",
+          "modId": "neoforge",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[21,)"
+        },
+        {
+          "de": "keybindhider",
+          "modId": "minecraft",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1,)"
+        },
+        {
+          "de": "keybindhider",
+          "modId": "configapi",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "*"
+        }
+      ],
+      "primeira_vez": "2026-12-17T17:11:51-03:00",
+      "projeto_modrinth": "keybindhider",
+      "opcional": false,
+      "so_cliente": true
     },
     {
       "nome": "konkrete_neoforge_1.10.1_MC_26.1.1.jar",
