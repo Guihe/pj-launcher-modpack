@@ -285,7 +285,7 @@
     "PJ-Mapa-Nuvem-DeepDark.zip": {
       "usar": "opcional",
       "ordem": 150,
-      "padrao": false,
+      "padrao": true,
       "grupo": "nuvem",
       "titulo": "PJ Mapa · Nuvem Deep Dark",
       "descricao": "Troca as nuvens do mapa. Ligue acima do PJ Mapa.",
