@@ -1,6 +1,6 @@
 {
   "descricao": "Cadastro permanente de todos os mods que ja passaram pelo servidor PJ.",
-  "total": 326,
+  "total": 327,
   "mods": [
     {
       "nome": "[Neoforge]ctov-26-1-4.0.1.jar",
@@ -8603,6 +8603,183 @@
         "Principal"
       ],
       "projeto_modrinth": "krypton-fnp"
+    },
+    {
+      "nome": "lambdynamiclights-4.11.2+26.1.2.jar",
+      "ids": [
+        "lambdynlights"
+      ],
+      "versao": "4.11.2+26.1.2",
+      "nome_exibicao": "LambDynamicLights",
+      "sha256": "a467c9175356e16f12ebbf464198c40af6c018fe7ec9faeb6445d924b3241607",
+      "tamanho": 1340177,
+      "classificacao": "cliente",
+      "motivo_classificacao": "so cliente (pasta mods-cliente; o servidor nao carrega)",
+      "url": "https://cdn.modrinth.com/data/yBW8D80W/versions/USlEyPPR/lambdynamiclights-4.11.2%2B26.1.2.jar",
+      "origem_url": "modrinth",
+      "deps": [
+        {
+          "de": "lambdynlights",
+          "modId": "lambdynlights_api",
+          "tipo": "required",
+          "lado": "CLIENT",
+          "versao": "[4.11.2+26.1.2,)"
+        },
+        {
+          "de": "lambdynlights",
+          "modId": "minecraft",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1,26.1.2]"
+        },
+        {
+          "de": "lambdynlights",
+          "modId": "spruceui",
+          "tipo": "required",
+          "lado": "CLIENT",
+          "versao": "[10.0.0+26.1,)"
+        },
+        {
+          "de": "lambdynlights",
+          "modId": "yumi_mc_core",
+          "tipo": "required",
+          "lado": "CLIENT",
+          "versao": "[1.1.0+26.1,)"
+        },
+        {
+          "de": "lambdynlights",
+          "modId": "sodiumdynamiclights",
+          "tipo": "incompatible",
+          "lado": "CLIENT",
+          "versao": ""
+        },
+        {
+          "de": "lambdynlights",
+          "modId": "ryoamiclights",
+          "tipo": "incompatible",
+          "lado": "CLIENT",
+          "versao": ""
+        }
+      ],
+      "embutidos": [
+        {
+          "arquivo": "pridelib-1.6.0+26.1.jar",
+          "ids": [
+            "pride"
+          ],
+          "versao": "1.6.0+26.1",
+          "deps": [
+            {
+              "de": "pride",
+              "modId": "minecraft",
+              "tipo": "required",
+              "lado": "BOTH",
+              "versao": "[26.1,)"
+            },
+            {
+              "de": "pride",
+              "modId": "yumi_mc_core",
+              "tipo": "required",
+              "lado": "CLIENT",
+              "versao": "[1.0.0-beta.2+26.1,)"
+            }
+          ]
+        },
+        {
+          "arquivo": "spruceui-10.0.0+26.1.jar",
+          "ids": [
+            "spruceui"
+          ],
+          "versao": "10.0.0+26.1",
+          "deps": [
+            {
+              "de": "spruceui",
+              "modId": "minecraft",
+              "tipo": "required",
+              "lado": "BOTH",
+              "versao": "[26.1,)"
+            },
+            {
+              "de": "spruceui",
+              "modId": "yumi_mc_core",
+              "tipo": "required",
+              "lado": "BOTH",
+              "versao": "[1.0.0-beta.2+26.1,)"
+            }
+          ]
+        },
+        {
+          "arquivo": "yumi-mc-foundation-1.1.0+26.1.jar",
+          "ids": [
+            "yumi_mc_core"
+          ],
+          "versao": "1.1.0+26.1",
+          "deps": [
+            {
+              "de": "yumi_mc_core",
+              "modId": "minecraft",
+              "tipo": "required",
+              "lado": "BOTH",
+              "versao": "[26.1,26.2)"
+            }
+          ]
+        },
+        {
+          "arquivo": "yumi-commons-event-2.0.0.jar",
+          "ids": [],
+          "versao": "2.0.0",
+          "deps": []
+        },
+        {
+          "arquivo": "yumi-commons-collections-2.0.0.jar",
+          "ids": [],
+          "versao": "2.0.0",
+          "deps": []
+        },
+        {
+          "arquivo": "yumi-commons-core-2.0.0.jar",
+          "ids": [],
+          "versao": "2.0.0",
+          "deps": []
+        },
+        {
+          "arquivo": "lambdynamiclights-api-4.11.2+26.1.2.jar",
+          "ids": [
+            "lambdynlights_api"
+          ],
+          "versao": "4.11.2+26.1.2",
+          "deps": [
+            {
+              "de": "lambdynlights_api",
+              "modId": "minecraft",
+              "tipo": "required",
+              "lado": "BOTH",
+              "versao": "[26.1,26.1.2]"
+            }
+          ]
+        },
+        {
+          "arquivo": "yumi-commons-event-2.0.0.jar",
+          "ids": [],
+          "versao": "2.0.0",
+          "deps": []
+        },
+        {
+          "arquivo": "yumi-commons-collections-2.0.0.jar",
+          "ids": [],
+          "versao": "2.0.0",
+          "deps": []
+        },
+        {
+          "arquivo": "yumi-commons-core-2.0.0.jar",
+          "ids": [],
+          "versao": "2.0.0",
+          "deps": []
+        }
+      ],
+      "primeira_vez": "2026-12-17T15:03:21-03:00",
+      "projeto_modrinth": "lambdynamiclights",
+      "so_cliente": true
     },
     {
       "nome": "laserbridges-26.1.2-neoforge-6.3.jar",
