@@ -1,6 +1,6 @@
 {
   "descricao": "Cadastro permanente de todos os mods que ja passaram pelo servidor PJ.",
-  "total": 308,
+  "total": 311,
   "mods": [
     {
       "nome": "[Neoforge]ctov-26-1-4.0.1.jar",
@@ -728,6 +728,46 @@
       "projeto_modrinth": "apexcore"
     },
     {
+      "nome": "ApothicAttributes-26.1.2-3.1.0.jar",
+      "ids": [
+        "apothic_attributes"
+      ],
+      "versao": "3.1.0",
+      "nome_exibicao": "Apothic Attributes",
+      "sha256": "373fbbb5fa11d2ec33d4ae774fcce33d3dbdc8f46d868f12dff3faa7fc53e52e",
+      "tamanho": 320305,
+      "classificacao": "ambos",
+      "motivo_classificacao": "escolhido ao aprovar",
+      "url": "https://cdn.modrinth.com/data/DGaH8Rh0/versions/lLLTcZXk/ApothicAttributes-26.1.2-3.1.0.jar",
+      "origem_url": "modrinth",
+      "deps": [
+        {
+          "de": "apothic_attributes",
+          "modId": "minecraft",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1.2,)"
+        },
+        {
+          "de": "apothic_attributes",
+          "modId": "neoforge",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1.2.70-beta,)"
+        },
+        {
+          "de": "apothic_attributes",
+          "modId": "placebo",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[10.0.0,)"
+        }
+      ],
+      "primeira_vez": "2026-12-17T11:32:52-03:00",
+      "projeto_modrinth": "apothic-attributes",
+      "opcional": false
+    },
+    {
       "nome": "appleskin-neoforge-mc26.1-3.0.9.jar",
       "ids": [
         "appleskin"
@@ -1241,6 +1281,46 @@
         "Principal"
       ],
       "projeto_modrinth": "ati-structures-vanilla-edition"
+    },
+    {
+      "nome": "AttributeFix-neoforge-MC26.1.2-26.1.2.3.jar",
+      "ids": [
+        "attributefix"
+      ],
+      "versao": "26.1.2.3",
+      "nome_exibicao": "AttributeFix",
+      "sha256": "04eaf6f70f74806ff2e93812ef8eb7c60ce9a18a8bed1140f059c6d507937c21",
+      "tamanho": 19294,
+      "classificacao": "ambos",
+      "motivo_classificacao": "escolhido ao aprovar",
+      "url": "https://cdn.modrinth.com/data/lOOpEntO/versions/sgmVOK63/AttributeFix-neoforge-MC26.1.2-26.1.2.3.jar",
+      "origem_url": "modrinth",
+      "deps": [
+        {
+          "de": "attributefix",
+          "modId": "minecraft",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "26.1"
+        },
+        {
+          "de": "attributefix",
+          "modId": "neoforge",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1.0.1-beta,)"
+        },
+        {
+          "de": "attributefix",
+          "modId": "prickle",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[0,)"
+        }
+      ],
+      "primeira_vez": "2026-12-17T11:32:52-03:00",
+      "projeto_modrinth": "attributefix",
+      "opcional": false
     },
     {
       "nome": "BadOptimizations-3.0.1-26.1-4.jar",
@@ -4635,6 +4715,9 @@
         }
       ],
       "primeira_vez": "2026-12-17T11:22:56-03:00",
+      "modpacks": [
+        "VANILLA"
+      ],
       "opcional": false
     },
     {
@@ -12548,6 +12631,39 @@
         "VANILLA"
       ],
       "projeto_modrinth": "polymorph_plus"
+    },
+    {
+      "nome": "PrickleMC-neoforge-MC26.1.2-26.1.2.6.jar",
+      "ids": [
+        "prickle"
+      ],
+      "versao": "26.1.2.6",
+      "nome_exibicao": "PrickleMC",
+      "sha256": "f77b6400f6181c51c8cc1db07f9dea63075fc1de3be4e5a6afd42b545f2b2e47",
+      "tamanho": 82327,
+      "classificacao": "ambos",
+      "motivo_classificacao": "escolhido ao aprovar",
+      "url": "https://cdn.modrinth.com/data/aaRl8GiW/versions/FzfKD3xX/PrickleMC-neoforge-MC26.1.2-26.1.2.6.jar",
+      "origem_url": "modrinth",
+      "deps": [
+        {
+          "de": "prickle",
+          "modId": "minecraft",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "26.1"
+        },
+        {
+          "de": "prickle",
+          "modId": "neoforge",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1.0.1-beta,)"
+        }
+      ],
+      "primeira_vez": "2026-12-17T11:32:52-03:00",
+      "projeto_modrinth": "prickle",
+      "opcional": false
     },
     {
       "nome": "productivebees-26.1.2-15.5.0.jar",
