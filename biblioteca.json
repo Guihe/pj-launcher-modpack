@@ -2961,6 +2961,9 @@
         }
       ],
       "primeira_vez": "2026-12-17T15:07:57-03:00",
+      "modpacks": [
+        "VANILLA"
+      ],
       "so_cliente": true
     },
     {
@@ -3340,6 +3343,9 @@
         }
       ],
       "primeira_vez": "2026-12-17T15:07:57-03:00",
+      "modpacks": [
+        "VANILLA"
+      ],
       "so_cliente": true
     },
     {
@@ -4189,6 +4195,9 @@
         }
       ],
       "primeira_vez": "2026-12-17T15:07:57-03:00",
+      "modpacks": [
+        "VANILLA"
+      ],
       "projeto_modrinth": "cull-leaves",
       "so_cliente": true
     },
@@ -5367,7 +5376,8 @@
       "bloqueado": true,
       "modpacks": [
         "INICIAL",
-        "Principal"
+        "Principal",
+        "VANILLA"
       ],
       "projeto_modrinth": "fast-ip-ping",
       "so_cliente": true
@@ -14396,7 +14406,7 @@
       "sha256": "85466d9b55239f5a13afcd41ec7eef816074427c5cd1080e740205ab8d7825b3",
       "tamanho": 78262,
       "classificacao": "cliente",
-      "motivo_classificacao": "Modrinth: so cliente",
+      "motivo_classificacao": "so cliente (pasta mods-cliente; o servidor nao carrega)",
       "url": "https://cdn.modrinth.com/data/fuuu3xnx/versions/OGi2qTkh/Searchables-neoforge-26.1.2-1.0.2.jar",
       "origem_url": "modrinth",
       "deps": [
@@ -14419,7 +14429,9 @@
       "modpacks": [
         "VANILLA"
       ],
-      "projeto_modrinth": "searchables"
+      "projeto_modrinth": "searchables",
+      "opcional": false,
+      "so_cliente": true
     },
     {
       "nome": "servercore-neoforge-1.5.19+26.1.2.jar",
@@ -14745,6 +14757,9 @@
         }
       ],
       "primeira_vez": "2026-12-17T15:07:58-03:00",
+      "modpacks": [
+        "VANILLA"
+      ],
       "projeto_modrinth": "3dskinlayers",
       "so_cliente": true
     },
@@ -14823,6 +14838,9 @@
         }
       ],
       "primeira_vez": "2026-12-17T15:07:59-03:00",
+      "modpacks": [
+        "VANILLA"
+      ],
       "projeto_modrinth": "smart-particles",
       "so_cliente": true
     },
