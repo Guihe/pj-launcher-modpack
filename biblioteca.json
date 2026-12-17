@@ -4411,6 +4411,9 @@
         }
       ],
       "primeira_vez": "2026-12-17T19:42:23-03:00",
+      "modpacks": [
+        "VANILLA"
+      ],
       "projeto_modrinth": "diorama-map",
       "opcional": false,
       "so_cliente": true
@@ -16146,6 +16149,9 @@
         }
       ],
       "primeira_vez": "2026-12-17T19:42:22-03:00",
+      "modpacks": [
+        "VANILLA"
+      ],
       "projeto_modrinth": "travelers-titles",
       "opcional": false,
       "so_cliente": true
