@@ -10759,7 +10759,10 @@
           "versao": "*"
         }
       ],
-      "primeira_vez": "2026-12-16T01:25:32-03:00"
+      "primeira_vez": "2026-12-16T01:25:32-03:00",
+      "modpacks": [
+        "VANILLA"
+      ]
     },
     {
       "nome": "pjefeitos-1.0.0.jar",
