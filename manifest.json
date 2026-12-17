@@ -1145,15 +1145,6 @@
       ]
     },
     {
-      "nome": "LootSentinel-neo-26.1.2_v1.0.0.jar",
-      "tamanho": 65003,
-      "sha256": "e39dbb6cd7a57cc48e3035fc92bbd659ade7badd5a89bcd980ada9410a8ee802",
-      "url": "https://cdn.modrinth.com/data/xMXPQgZY/versions/JdtIoqsZ/LootSentinel-neo-26.1.2_v1.0.0.jar",
-      "ids": [
-        "lootsentinel"
-      ]
-    },
-    {
       "nome": "mastercutter-1.6.2-mc26.1.jar",
       "tamanho": 407239,
       "sha256": "4c40eacd3b6467e99cca6ebd369ab4ed067af5920a4779f43a40e8654420e3b4",
