@@ -893,6 +893,15 @@
       ]
     },
     {
+      "nome": "epic-structures-villages-standalone-1.0.1.jar",
+      "tamanho": 18137627,
+      "sha256": "6d6e6ebdfbd661adc451fc428ab403eead3d90fe24ebac28be539e357fd011e6",
+      "url": "https://cdn.modrinth.com/data/3PvUBn3u/versions/Xe0e9VBX/epic-structures-villages-standalone-edition-1.0.1.jar",
+      "ids": [
+        "mr_epic_structuresvillagesstandaloneedition"
+      ]
+    },
+    {
       "nome": "FastFurnace-26.1.2-10.0.0.jar",
       "tamanho": 4547,
       "sha256": "c3fa81c5725a9ea7d33f5e925e1d458df5f8cb21c4301cab0e1d551cd0fc95bc",
@@ -1763,15 +1772,6 @@
       "url": "https://cdn.modrinth.com/data/MCnBYP0b/versions/A6RPFMyf/tru.e-ending-1.1.4d.jar",
       "ids": [
         "mr_limesplatus_ending"
-      ]
-    },
-    {
-      "nome": "underground_village-neoforge-26.1-2.1.1.jar",
-      "tamanho": 383221,
-      "sha256": "be0b37be8361defb258c90c0316f3df3f1d8f03861703972573f6c13ef58038b",
-      "url": "https://raw.githubusercontent.com/Guihe/pj-launcher-modpack/main/mods/underground_village-neoforge-26.1-2.1.1.jar",
-      "ids": [
-        "underground_village"
       ]
     },
     {
