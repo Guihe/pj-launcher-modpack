@@ -533,6 +533,15 @@
       ]
     },
     {
+      "nome": "areas-26.1.2-8.1.jar",
+      "tamanho": 140811,
+      "sha256": "8225ca2ac0c2381344d11e52ac7959d3ec9cf819a07493dec305a6793a8cac66",
+      "url": "https://cdn.modrinth.com/data/NWvsqJ2Z/versions/35GFAxbF/areas-26.1.2-8.1.jar",
+      "ids": [
+        "areas"
+      ]
+    },
+    {
       "nome": "artifacts-neoforge-15.1.3.jar",
       "tamanho": 1233255,
       "sha256": "9284f552b722637e6951d7d49723fb96f58c5a93f868d7ac58e9633be5a30209",
@@ -632,6 +641,15 @@
       ]
     },
     {
+      "nome": "celeris-0.3.1.1-26.1.jar",
+      "tamanho": 2103458,
+      "sha256": "3cad06ab455aa8be4927456cb651d1586d88d94453e2b423a8bba559ba3cd2b9",
+      "url": "https://edge.forgecdn.net/files/9354/646/celeris-0.3.1.1-26.1.jar",
+      "ids": [
+        "celeris"
+      ]
+    },
+    {
       "nome": "chunkloaders-1.2.9-neoforge-mc26.1.jar",
       "tamanho": 156041,
       "sha256": "2c0563c7ca33abd9aa6f48469bc60f6ddef82080f377f486dfacb7c0ce034c3a",
@@ -668,10 +686,10 @@
       ]
     },
     {
-      "nome": "collective-26.1.2-8.88.jar",
-      "tamanho": 1663670,
-      "sha256": "fa89467a6ac887215b90b4023f57b02e33fefc37a4ae0fcf32b397ad8d66f61d",
-      "url": "https://cdn.modrinth.com/data/e0M1UDsY/versions/tr2A8pin/collective-26.1.2-8.88.jar",
+      "nome": "collective-26.1.2-9.2.jar",
+      "tamanho": 1820141,
+      "sha256": "617185a1142e7e4203dab001b08b6c6b8adbf8da88e627f2760ba9e857180c69",
+      "url": "https://cdn.modrinth.com/data/e0M1UDsY/versions/3EwgHAdd/collective-26.1.2-9.2.jar",
       "ids": [
         "collective"
       ]
@@ -998,6 +1016,15 @@
       "url": "https://cdn.modrinth.com/data/XlUm5I57/versions/MwAFSUSV/icys-better-horses-2.0.0-26.1.2-neo.jar",
       "ids": [
         "icys_better_horses"
+      ]
+    },
+    {
+      "nome": "IllagerInvasion-v26.1.0-mc26.1.x-NeoForge.jar",
+      "tamanho": 2107672,
+      "sha256": "a6ad55c0266f42bf72ce7dc8f05b9fa9efd6eba9184259799ccbac8ea68062f2",
+      "url": "https://cdn.modrinth.com/data/jSV9w0J5/versions/Rl9dfKjx/IllagerInvasion-v26.1.0-mc26.1.x-NeoForge.jar",
+      "ids": [
+        "illagerinvasion"
       ]
     },
     {
@@ -1523,6 +1550,15 @@
       ]
     },
     {
+      "nome": "randomvillagenames-26.1.2-6.0.jar",
+      "tamanho": 83156,
+      "sha256": "1702353738ed132ea9457eb716be783f84f4a460f1ee4c4aae26baa2aa02867d",
+      "url": "https://cdn.modrinth.com/data/N0ytbukx/versions/FOiECHNx/randomvillagenames-26.1.2-6.0.jar",
+      "ids": [
+        "randomvillagenames"
+      ]
+    },
+    {
       "nome": "rechiseled-1.2.6-neoforge-mc26.1.jar",
       "tamanho": 11927954,
       "sha256": "3960da291c537e31f8bfca39664338bf95c794f67bfaf3de064ec1b85479f991",
@@ -1730,12 +1766,30 @@
       ]
     },
     {
+      "nome": "underwater_village-1.0.0 Neoforge 26.1.2.jar",
+      "tamanho": 387528,
+      "sha256": "81a1bf6e1cc545752d0aac4e28e025d16cbdd3a2bd0e2393f6d91b12d147a217",
+      "url": "https://cdn.modrinth.com/data/b4628Bd1/versions/72Xe49gm/underwater_village-1.0.0%20Neoforge%2026.1.2.jar",
+      "ids": [
+        "underwater_village"
+      ]
+    },
+    {
       "nome": "universalenchants-v26.1.3-mc26.1.x+neoforge.jar",
       "tamanho": 199921,
       "sha256": "f2b0856753cbbf5b6b8be3b2c1aac364831eb3b8a8e7eedb0a912770ae815477",
       "url": "https://cdn.modrinth.com/data/DT56YDir/versions/f8fLiVLf/universalenchants-v26.1.3-mc26.1.x%2Bneoforge.jar",
       "ids": [
         "universalenchants"
+      ]
+    },
+    {
+      "nome": "velox-0.1.1-26.1.jar",
+      "tamanho": 99034,
+      "sha256": "1d31dc8235a99e4132463cbb00083880722da683052c6639e017cf8df8ed3250",
+      "url": "https://edge.forgecdn.net/files/9415/190/velox-0.1.1-26.1.jar",
+      "ids": [
+        "velox"
       ]
     },
     {
