@@ -1,6 +1,6 @@
 {
   "descricao": "Cadastro permanente de todos os mods que ja passaram pelo servidor PJ.",
-  "total": 327,
+  "total": 332,
   "mods": [
     {
       "nome": "[Neoforge]ctov-26-1-4.0.1.jar",
@@ -2932,6 +2932,38 @@
       "projeto_modrinth": "c2me-neoforge"
     },
     {
+      "nome": "catalogue-neoforge-26.1.2-1.12.3.jar",
+      "ids": [
+        "catalogue"
+      ],
+      "versao": "1.12.3",
+      "nome_exibicao": "Catalogue",
+      "sha256": "3fa3e8a3d6a4016d0232657fefb144bd535f98b0247a2445446f9605b2d808b2",
+      "tamanho": 309648,
+      "classificacao": "cliente",
+      "motivo_classificacao": "so cliente (pasta mods-cliente; o servidor nao carrega)",
+      "url": "https://github.com/Guihe/pj-launcher-modpack/releases/download/biblioteca/catalogue-neoforge-26.1.2-1.12.3.jar",
+      "origem_url": "github-release",
+      "deps": [
+        {
+          "de": "catalogue",
+          "modId": "neoforge",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1.2,)"
+        },
+        {
+          "de": "catalogue",
+          "modId": "minecraft",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1.2,)"
+        }
+      ],
+      "primeira_vez": "2026-12-17T15:07:57-03:00",
+      "so_cliente": true
+    },
+    {
       "nome": "celeris-0.3.1.1-26.1.jar",
       "ids": [
         "celeris"
@@ -3263,6 +3295,52 @@
       ],
       "projeto_modrinth": "collective",
       "opcional": false
+    },
+    {
+      "nome": "configured-neoforge-26.1.2-2.7.5.jar",
+      "ids": [
+        "configured"
+      ],
+      "versao": "2.7.5",
+      "nome_exibicao": "Configured",
+      "sha256": "2cdba40e2b06429a5b705c5aa7e54aaac466325b62bad34ad8eed76cee17e8ff",
+      "tamanho": 435347,
+      "classificacao": "cliente",
+      "motivo_classificacao": "so cliente (pasta mods-cliente; o servidor nao carrega)",
+      "url": "https://github.com/Guihe/pj-launcher-modpack/releases/download/biblioteca/configured-neoforge-26.1.2-2.7.5.jar",
+      "origem_url": "github-release",
+      "deps": [
+        {
+          "de": "configured",
+          "modId": "neoforge",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1.2,)"
+        },
+        {
+          "de": "configured",
+          "modId": "minecraft",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1.2,)"
+        },
+        {
+          "de": "configured",
+          "modId": "framework",
+          "tipo": "optional",
+          "lado": "BOTH",
+          "versao": "[0.13.22,)"
+        },
+        {
+          "de": "configured",
+          "modId": "jei",
+          "tipo": "optional",
+          "lado": "BOTH",
+          "versao": "[29.5.0.24,)"
+        }
+      ],
+      "primeira_vez": "2026-12-17T15:07:57-03:00",
+      "so_cliente": true
     },
     {
       "nome": "connectedglass-1.1.14-neoforge-mc26.1.jar",
@@ -4073,6 +4151,46 @@
         "VANILLA"
       ],
       "projeto_modrinth": "creativecore"
+    },
+    {
+      "nome": "cullleaves-neoforge-4.1.2+26.1.jar",
+      "ids": [
+        "cullleaves"
+      ],
+      "versao": "4.1.2",
+      "nome_exibicao": "CullLeaves",
+      "sha256": "72044ad37115033ad40c3171080d63630c612a47208f793af669615ff7384343",
+      "tamanho": 40528,
+      "classificacao": "cliente",
+      "motivo_classificacao": "so cliente (pasta mods-cliente; o servidor nao carrega)",
+      "url": "https://cdn.modrinth.com/data/GNxdLCoP/versions/LCAZCdCv/cullleaves-neoforge-4.1.2%2B26.1.jar",
+      "origem_url": "modrinth",
+      "deps": [
+        {
+          "de": "cullleaves",
+          "modId": "neoforge",
+          "tipo": "required",
+          "lado": "CLIENT",
+          "versao": "[20.3,)"
+        },
+        {
+          "de": "cullleaves",
+          "modId": "minecraft",
+          "tipo": "required",
+          "lado": "CLIENT",
+          "versao": "[26.1,)"
+        },
+        {
+          "de": "cullleaves",
+          "modId": "midnightlib",
+          "tipo": "required",
+          "lado": "CLIENT",
+          "versao": "[1.0.0,)"
+        }
+      ],
+      "primeira_vez": "2026-12-17T15:07:57-03:00",
+      "projeto_modrinth": "cull-leaves",
+      "so_cliente": true
     },
     {
       "nome": "curios-neoforge-15.0.0+26.1.2.jar",
@@ -5233,7 +5351,7 @@
       "sha256": "820a4503c2b4677e97fd485111936a404815e5f3ef96546c49e6da98abfed019",
       "tamanho": 11321,
       "classificacao": "cliente",
-      "motivo_classificacao": "Modrinth: so cliente",
+      "motivo_classificacao": "so cliente (pasta mods-cliente; o servidor nao carrega)",
       "url": "https://cdn.modrinth.com/data/9mtu0sUO/versions/DVeo5EO0/fast-ip-ping-v1.0.12-mc26.1.2.jar",
       "origem_url": "modrinth",
       "deps": [
@@ -5251,7 +5369,8 @@
         "INICIAL",
         "Principal"
       ],
-      "projeto_modrinth": "fast-ip-ping"
+      "projeto_modrinth": "fast-ip-ping",
+      "so_cliente": true
     },
     {
       "nome": "FastFurnace-26.1.2-10.0.0.jar",
@@ -8778,6 +8897,9 @@
         }
       ],
       "primeira_vez": "2026-12-17T15:03:21-03:00",
+      "modpacks": [
+        "VANILLA"
+      ],
       "projeto_modrinth": "lambdynamiclights",
       "so_cliente": true
     },
@@ -14546,6 +14668,87 @@
       "projeto_modrinth": "silent-lib"
     },
     {
+      "nome": "skinlayers3d-neoforge-1.12.0-mc26.1.2.jar",
+      "ids": [
+        "skinlayers3d"
+      ],
+      "versao": "1.12.0",
+      "nome_exibicao": "3d-Skin-Layers",
+      "sha256": "6d84eff0e6a4620be2772f7b01700ff7e337784fb6ab95dc8ef7e227ddfc9f97",
+      "tamanho": 1881221,
+      "classificacao": "cliente",
+      "motivo_classificacao": "so cliente (pasta mods-cliente; o servidor nao carrega)",
+      "url": "https://cdn.modrinth.com/data/zV5r3pPn/versions/yeIo8OIY/skinlayers3d-neoforge-1.12.0-mc26.1.2.jar",
+      "origem_url": "modrinth",
+      "deps": [
+        {
+          "de": "skinlayers3d",
+          "modId": "minecraft",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "~26.1"
+        },
+        {
+          "de": "skinlayers3d",
+          "modId": "neoforge",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.0,)"
+        }
+      ],
+      "embutidos": [
+        {
+          "arquivo": "TRansition-1.0.29-26.1.2-neoforge-SNAPSHOT.jar",
+          "ids": [
+            "transition"
+          ],
+          "versao": "1.0.29",
+          "deps": [
+            {
+              "de": "transition",
+              "modId": "minecraft",
+              "tipo": "required",
+              "lado": "BOTH",
+              "versao": "~26.1"
+            },
+            {
+              "de": "transition",
+              "modId": "neoforge",
+              "tipo": "required",
+              "lado": "BOTH",
+              "versao": "[26.0,)"
+            }
+          ]
+        },
+        {
+          "arquivo": "TRender-1.0.18-26.1.2-neoforge-SNAPSHOT.jar",
+          "ids": [
+            "trender"
+          ],
+          "versao": "1.0.18",
+          "deps": [
+            {
+              "de": "trender",
+              "modId": "minecraft",
+              "tipo": "required",
+              "lado": "BOTH",
+              "versao": "~26.1"
+            },
+            {
+              "de": "trender",
+              "modId": "neoforge",
+              "tipo": "required",
+              "lado": "BOTH",
+              "versao": "[26.0,)"
+            }
+          ]
+        }
+      ],
+      "primeira_vez": "2026-12-17T15:07:58-03:00",
+      "projeto_modrinth": "3dskinlayers",
+      "so_cliente": true
+    },
+    {
       "nome": "skinrestorer-2.11.0+26.1-neoforge.jar",
       "ids": [
         "skinrestorer"
@@ -14589,6 +14792,39 @@
         "VANILLA"
       ],
       "projeto_modrinth": "skinrestorer"
+    },
+    {
+      "nome": "smart_particles-26.1.2.10.jar",
+      "ids": [
+        "smart_particles"
+      ],
+      "versao": "26.1.2.10",
+      "nome_exibicao": "Smart Particles",
+      "sha256": "7d03489fbd5caaa2bba421b09539d15404ff5670d90846a253e937eca1f053f6",
+      "tamanho": 51999,
+      "classificacao": "cliente",
+      "motivo_classificacao": "so cliente (pasta mods-cliente; o servidor nao carrega)",
+      "url": "https://cdn.modrinth.com/data/l8rWP4Tc/versions/pbetCnKm/smart_particles-26.1.2.10.jar",
+      "origem_url": "modrinth",
+      "deps": [
+        {
+          "de": "smart_particles",
+          "modId": "neoforge",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1.0,26.2)"
+        },
+        {
+          "de": "smart_particles",
+          "modId": "minecraft",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1,26.2)"
+        }
+      ],
+      "primeira_vez": "2026-12-17T15:07:59-03:00",
+      "projeto_modrinth": "smart-particles",
+      "so_cliente": true
     },
     {
       "nome": "sodium-neoforge-0.9.2+mc26.1.2.jar",
