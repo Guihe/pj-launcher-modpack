@@ -47,6 +47,18 @@
       "tamanho": 778725
     },
     {
+      "nome": "Human-Era-Aldeoes.zip",
+      "url": "https://raw.githubusercontent.com/Guihe/pj-launcher-modpack/30afacefb6e9a673e7f8b1689ae136edfb85cb40/resourcepacks/Human-Era-Aldeoes.zip?v=9304f0e1a8",
+      "sha256": "9304f0e1a858cf7a057c67a68f10c20bea2a5af2d00d83c8badcc07287e93a52",
+      "tamanho": 11292169
+    },
+    {
+      "nome": "Human-Era-FreshAnimations.zip",
+      "url": "https://raw.githubusercontent.com/Guihe/pj-launcher-modpack/d27b6546e8050bdb6864da62aed99a4bb475044e/resourcepacks/Human-Era-FreshAnimations.zip?v=e0ac1baa42",
+      "sha256": "e0ac1baa425461a63fb5ba3e57841e99dd7a626f2a4c7281f0874ddfd527d162",
+      "tamanho": 461736
+    },
+    {
       "nome": "FA+Player-v1.1.zip",
       "url": "https://cdn.modrinth.com/data/TAIMVZCL/versions/Wj7NeGjP/FA%2BPlayer-v1.1.zip",
       "sha256": "9ee3ae5b2fe5cd980e4041429dc66d88243f5f2420e2814e5361c746ad937f33",
@@ -224,9 +236,27 @@
       "descricao": "■ 1.11.2 BASE\n■ By FreshLX",
       "do_mod": true
     },
+    "Human-Era-Aldeoes.zip": {
+      "usar": "opcional",
+      "ordem": 100,
+      "padrao": false,
+      "grupo": "",
+      "titulo": "Human Era · Aldeões e Illagers",
+      "descricao": "Aldeões e illagers viram humanos. Precisa do Entity Model Features e Texture Features (já no jogo).",
+      "do_mod": false
+    },
+    "Human-Era-FreshAnimations.zip": {
+      "usar": "opcional",
+      "ordem": 110,
+      "padrao": false,
+      "grupo": "",
+      "titulo": "Human Era · Ativador Fresh Animations",
+      "descricao": "Use junto com a Human Era para os aldeões humanos terem as animações do Fresh Animations.",
+      "do_mod": false
+    },
     "FA+Player-v1.1.zip": {
       "usar": "obrigatorio",
-      "ordem": 100,
+      "ordem": 120,
       "padrao": false,
       "grupo": "",
       "titulo": "FA+Player v1.1",
@@ -235,7 +265,7 @@
     },
     "PJ-Mapa.zip": {
       "usar": "opcional",
-      "ordem": 110,
+      "ordem": 130,
       "padrao": true,
       "grupo": "",
       "titulo": "PJ Mapa",
@@ -245,7 +275,7 @@
     },
     "PJ-Mapa-Nuvem-Aurora.zip": {
       "usar": "opcional",
-      "ordem": 120,
+      "ordem": 140,
       "padrao": false,
       "grupo": "nuvem",
       "titulo": "PJ Mapa · Nuvem Aurora",
@@ -254,7 +284,7 @@
     },
     "PJ-Mapa-Nuvem-DeepDark.zip": {
       "usar": "opcional",
-      "ordem": 130,
+      "ordem": 150,
       "padrao": false,
       "grupo": "nuvem",
       "titulo": "PJ Mapa · Nuvem Deep Dark",
@@ -263,7 +293,7 @@
     },
     "PJ-Mapa-Nuvem-Lilas.zip": {
       "usar": "opcional",
-      "ordem": 140,
+      "ordem": 160,
       "padrao": false,
       "grupo": "nuvem",
       "titulo": "PJ Mapa · Nuvem Lilás",
@@ -272,7 +302,7 @@
     },
     "PJ-Quadros-Era-Perdida.zip": {
       "usar": "opcional",
-      "ordem": 150,
+      "ordem": 170,
       "padrao": true,
       "grupo": "",
       "titulo": "PJ Quadros Era Perdida",
@@ -282,7 +312,7 @@
     },
     "PJ-Waystone-Tech.zip": {
       "usar": "opcional",
-      "ordem": 160,
+      "ordem": 180,
       "padrao": true,
       "grupo": "",
       "titulo": "PJ Waystone Tech",
@@ -291,7 +321,7 @@
     },
     "PJ-Animacoes.zip": {
       "usar": "opcional",
-      "ordem": 170,
+      "ordem": 190,
       "padrao": false,
       "grupo": "",
       "titulo": "PJ Animacoes",
