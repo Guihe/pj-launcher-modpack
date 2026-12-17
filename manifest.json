@@ -1537,10 +1537,10 @@
       ]
     },
     {
-      "nome": "pjinventario-0.1.0.jar",
-      "tamanho": 92046,
-      "sha256": "48a092de599dc79f1432e5951f4ec8f7ddd68f2d2c23fe786f441c0f8f9eca21",
-      "url": "https://github.com/Guihe/pj-launcher-modpack/releases/download/biblioteca/pjinventario-0.1.0.jar",
+      "nome": "pjinventario-0.2.0.jar",
+      "tamanho": 108456,
+      "sha256": "624fcd9bdf89ead542408418fde5e4a015c8d808a02017dbe678681fee347535",
+      "url": "https://github.com/Guihe/pj-launcher-modpack/releases/download/biblioteca/pjinventario-0.2.0.jar",
       "ids": [
         "pjinventario"
       ]
