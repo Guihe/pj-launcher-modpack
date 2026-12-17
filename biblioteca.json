@@ -1,6 +1,6 @@
 {
   "descricao": "Cadastro permanente de todos os mods que ja passaram pelo servidor PJ.",
-  "total": 336,
+  "total": 337,
   "mods": [
     {
       "nome": "[Neoforge]ctov-26-1-4.0.1.jar",
@@ -12079,6 +12079,37 @@
       "modpacks": [
         "VANILLA"
       ]
+    },
+    {
+      "nome": "pjinventario-0.1.0.jar",
+      "ids": [
+        "pjinventario"
+      ],
+      "versao": "0.1.0",
+      "nome_exibicao": "PJ Inventario",
+      "sha256": "48a092de599dc79f1432e5951f4ec8f7ddd68f2d2c23fe786f441c0f8f9eca21",
+      "tamanho": 92046,
+      "classificacao": "ambos",
+      "motivo_classificacao": "na duvida, vai para o cliente (mais seguro do que faltar)",
+      "url": "https://github.com/Guihe/pj-launcher-modpack/releases/download/biblioteca/pjinventario-0.1.0.jar",
+      "origem_url": "github-release",
+      "deps": [
+        {
+          "de": "pjinventario",
+          "modId": "neoforge",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1.2,26.2)"
+        },
+        {
+          "de": "pjinventario",
+          "modId": "minecraft",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1.2]"
+        }
+      ],
+      "primeira_vez": "2026-12-17T20:10:21-03:00"
     },
     {
       "nome": "pjkibe-1.1.0+26.1.2.jar",
