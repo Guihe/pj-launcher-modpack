@@ -1698,6 +1698,15 @@
       ]
     },
     {
+      "nome": "Searchables-neoforge-26.1.2-1.0.2.jar",
+      "tamanho": 78262,
+      "sha256": "85466d9b55239f5a13afcd41ec7eef816074427c5cd1080e740205ab8d7825b3",
+      "url": "https://cdn.modrinth.com/data/fuuu3xnx/versions/OGi2qTkh/Searchables-neoforge-26.1.2-1.0.2.jar",
+      "ids": [
+        "searchables"
+      ]
+    },
+    {
       "nome": "shogi-neoforge-26.1.2-26.1.2.12.jar",
       "tamanho": 424108,
       "sha256": "7a211e2899f6bbaded2c03a468f651fece0bec22c1738b907999a8fefb75e2d8",
