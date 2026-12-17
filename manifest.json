@@ -812,6 +812,15 @@
       ]
     },
     {
+      "nome": "energizedfurniture-26.1.2-0.2.0.jar",
+      "tamanho": 61957,
+      "sha256": "892f6a3f2e4ebb51f3ba3f8712da60ba3fba7eefaee27a016c479129dd18fea0",
+      "url": "https://edge.forgecdn.net/files/8589/327/energizedfurniture-26.1.2-0.2.0.jar",
+      "ids": [
+        "energizedfurniture"
+      ]
+    },
+    {
       "nome": "entity_model_features-3.3.15-26.1-neoforge.jar",
       "tamanho": 679157,
       "sha256": "1dbe8ac09ed7b7ecc7c7ccf7835a0297a7787a14c6dcca6cf9ba5525ac6595e4",
