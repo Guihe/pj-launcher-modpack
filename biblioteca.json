@@ -1,6 +1,6 @@
 {
   "descricao": "Cadastro permanente de todos os mods que ja passaram pelo servidor PJ.",
-  "total": 325,
+  "total": 326,
   "mods": [
     {
       "nome": "[Neoforge]ctov-26-1-4.0.1.jar",
@@ -5049,6 +5049,22 @@
         "VANILLA"
       ],
       "projeto_modrinth": "entity-player-compat"
+    },
+    {
+      "nome": "epic-structures-villages-standalone-1.0.1.jar",
+      "ids": [
+        "mr_epic_structuresvillagesstandaloneedition"
+      ],
+      "versao": "1.0.1",
+      "nome_exibicao": "Epic Structures: Villages Standalone Edition",
+      "sha256": "6d6e6ebdfbd661adc451fc428ab403eead3d90fe24ebac28be539e357fd011e6",
+      "tamanho": 18137627,
+      "classificacao": "ambos",
+      "motivo_classificacao": "Modrinth: cliente optional, servidor required",
+      "url": "https://cdn.modrinth.com/data/3PvUBn3u/versions/Xe0e9VBX/epic-structures-villages-standalone-edition-1.0.1.jar",
+      "origem_url": "modrinth",
+      "primeira_vez": "2026-12-17T14:44:05-03:00",
+      "projeto_modrinth": "epic-structures-villages-standalone-edition"
     },
     {
       "nome": "EternalNether-v26.1.4-mc26.1.x-NeoForge.jar",
@@ -15797,6 +15813,9 @@
       "url": "https://cdn.modrinth.com/data/ZzH47uH1/versions/pufA26xS/VillageHorizons%2B_1.1.4.jar",
       "origem_url": "modrinth",
       "primeira_vez": "2026-12-17T14:31:36-03:00",
+      "modpacks": [
+        "VANILLA"
+      ],
       "projeto_modrinth": "village-horizons-plus"
     },
     {
