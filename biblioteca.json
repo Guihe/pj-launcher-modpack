@@ -3313,6 +3313,9 @@
       "url": "https://cdn.modrinth.com/data/lmnH17AA/versions/zGLnuZKg/ConfigAPI-Universal-1.1.jar",
       "origem_url": "modrinth",
       "primeira_vez": "2026-12-17T17:11:50-03:00",
+      "modpacks": [
+        "VANILLA"
+      ],
       "projeto_modrinth": "configapi",
       "opcional": false,
       "so_cliente": true
@@ -8593,6 +8596,9 @@
         }
       ],
       "primeira_vez": "2026-12-17T17:11:51-03:00",
+      "modpacks": [
+        "VANILLA"
+      ],
       "projeto_modrinth": "keybindhider",
       "opcional": false,
       "so_cliente": true
