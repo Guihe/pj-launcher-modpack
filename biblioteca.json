@@ -1,6 +1,6 @@
 {
   "descricao": "Cadastro permanente de todos os mods que ja passaram pelo servidor PJ.",
-  "total": 340,
+  "total": 341,
   "mods": [
     {
       "nome": "[Neoforge]ctov-26-1-4.0.1.jar",
@@ -12211,7 +12211,10 @@
           "versao": "[26.1.2]"
         }
       ],
-      "primeira_vez": "2026-12-17T22:50:22-03:00"
+      "primeira_vez": "2026-12-17T22:50:22-03:00",
+      "modpacks": [
+        "VANILLA"
+      ]
     },
     {
       "nome": "pjkibe-1.1.0+26.1.2.jar",
@@ -16189,6 +16192,46 @@
         "VANILLA"
       ],
       "projeto_modrinth": "countereds-terrain-slabs"
+    },
+    {
+      "nome": "toms_storage-26.1-2.10.4.jar",
+      "ids": [
+        "toms_storage"
+      ],
+      "versao": "2.10.4",
+      "nome_exibicao": "Tom's Simple Storage Mod",
+      "sha256": "e4665facaafb776190f012f42b983ebb63420eb5272416535aa9af84cb38aeef",
+      "tamanho": 881648,
+      "classificacao": "ambos",
+      "motivo_classificacao": "escolhido ao aprovar",
+      "url": "https://cdn.modrinth.com/data/XZNI4Cpy/versions/tgQOLqMn/toms_storage-26.1-2.10.4.jar",
+      "origem_url": "modrinth",
+      "deps": [
+        {
+          "de": "toms_storage",
+          "modId": "neoforge",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1.2.21-beta,)"
+        },
+        {
+          "de": "toms_storage",
+          "modId": "minecraft",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26.1.2,26.2)"
+        },
+        {
+          "de": "toms_storage",
+          "modId": "sophisticatedstorage",
+          "tipo": "optional",
+          "lado": "BOTH",
+          "versao": "[1.5.36,)"
+        }
+      ],
+      "primeira_vez": "2026-12-17T23:47:00-03:00",
+      "projeto_modrinth": "toms-storage",
+      "opcional": false
     },
     {
       "nome": "too-many-trials-1.0.0.jar",
