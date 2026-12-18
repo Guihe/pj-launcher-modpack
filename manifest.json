@@ -1537,15 +1537,6 @@
       ]
     },
     {
-      "nome": "pjinventario-0.2.2.jar",
-      "tamanho": 121915,
-      "sha256": "8829d6ab6267acfaac8260b557fe08f30a095a08c4c14bc0d4421e6bafc19635",
-      "url": "https://github.com/Guihe/pj-launcher-modpack/releases/download/biblioteca/pjinventario-0.2.2.jar",
-      "ids": [
-        "pjinventario"
-      ]
-    },
-    {
       "nome": "pjkibe-1.1.2+26.1.2.jar",
       "tamanho": 365552,
       "sha256": "c8ed43f504a8e9b07b59aaf04ac60fdf22a354936d92e80de245bfa86ffc1cff",
@@ -1885,6 +1876,15 @@
       "url": "https://raw.githubusercontent.com/Guihe/pj-launcher-modpack/main/mods/supermartijn642corelib-1.1.26b-neoforge-mc26.1.jar",
       "ids": [
         "supermartijn642corelib"
+      ]
+    },
+    {
+      "nome": "toms_storage-26.1-2.10.4.jar",
+      "tamanho": 881648,
+      "sha256": "e4665facaafb776190f012f42b983ebb63420eb5272416535aa9af84cb38aeef",
+      "url": "https://cdn.modrinth.com/data/XZNI4Cpy/versions/tgQOLqMn/toms_storage-26.1-2.10.4.jar",
+      "ids": [
+        "toms_storage"
       ]
     },
     {
