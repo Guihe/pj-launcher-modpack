@@ -1537,10 +1537,10 @@
       ]
     },
     {
-      "nome": "pjkibe-1.1.2+26.1.2.jar",
-      "tamanho": 365552,
-      "sha256": "c8ed43f504a8e9b07b59aaf04ac60fdf22a354936d92e80de245bfa86ffc1cff",
-      "url": "https://github.com/Guihe/pj-launcher-modpack/releases/download/biblioteca/pjkibe-1.1.2%2B26.1.2.jar",
+      "nome": "pjkibe-1.2.0+26.1.2.jar",
+      "tamanho": 372202,
+      "sha256": "0808982ca01d1bd09b33f0981a1f5bbffeb1c7aeaeaecb8a633f82edfb2be5dc",
+      "url": "https://github.com/Guihe/pj-launcher-modpack/releases/download/biblioteca/pjkibe-1.2.0%2B26.1.2.jar",
       "ids": [
         "pj_kibe"
       ]
