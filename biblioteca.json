@@ -16230,6 +16230,9 @@
         }
       ],
       "primeira_vez": "2026-12-17T23:47:00-03:00",
+      "modpacks": [
+        "VANILLA"
+      ],
       "projeto_modrinth": "toms-storage",
       "opcional": false
     },
