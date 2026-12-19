@@ -15446,6 +15446,9 @@
         }
       ],
       "primeira_vez": "2026-12-18T21:24:47-03:00",
+      "modpacks": [
+        "VANILLA"
+      ],
       "projeto_modrinth": "sophisticated-jei-index",
       "opcional": false
     },
