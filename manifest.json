@@ -1060,15 +1060,6 @@
       ]
     },
     {
-      "nome": "Gnetum-4.6.5+26.1.2-neoforge.jar",
-      "tamanho": 95599,
-      "sha256": "055fe1d18a0be8a6a4ddcf4aa94800548a9aa57a428296f3c82cc0fb2978bc13",
-      "url": "https://cdn.modrinth.com/data/7MoE34WK/versions/D03qZ31f/Gnetum-4.6.5%2B26.1.2-neoforge.jar",
-      "ids": [
-        "gnetum"
-      ]
-    },
-    {
       "nome": "growthacceleratortiers-2.0.0+26.1.2.jar",
       "tamanho": 150923,
       "sha256": "3cc8dfbc7e6e37c5c627513fd7ec699f0e0860f26543dff0d4ad06a0ef4f61a6",
