@@ -1933,15 +1933,6 @@
       ]
     },
     {
-      "nome": "velox-0.1.1-26.1.jar",
-      "tamanho": 99034,
-      "sha256": "1d31dc8235a99e4132463cbb00083880722da683052c6639e017cf8df8ed3250",
-      "url": "https://edge.forgecdn.net/files/9415/190/velox-0.1.1-26.1.jar",
-      "ids": [
-        "velox"
-      ]
-    },
-    {
       "nome": "VillageHorizons+_1.1.4.jar",
       "tamanho": 1343992,
       "sha256": "7f1d9e5e274af2ea796a7ec3cea384b0665dbb265c28c4ac3941a9cb5df01231",
