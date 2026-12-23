@@ -1519,15 +1519,6 @@
       ]
     },
     {
-      "nome": "pjhud-1.1.0+26.1.2.jar",
-      "tamanho": 182591,
-      "sha256": "090181e75f32e71594bb1296f6852384178a5aad611e34a2ce42a9acdae64cdd",
-      "url": "https://github.com/Guihe/pj-launcher-modpack/releases/download/biblioteca/pjhud-1.1.0%2B26.1.2.jar",
-      "ids": [
-        "pjhud"
-      ]
-    },
-    {
       "nome": "pjinventario-0.2.3.jar",
       "tamanho": 123750,
       "sha256": "ecc84f3e85238adba6de3af41f19d1bde1cf1b48b7447d7ccb5eff55ee5d66c0",
