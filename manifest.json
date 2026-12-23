@@ -907,6 +907,15 @@
       ]
     },
     {
+      "nome": "elevatorid-neoforge-26.1.2-1.16.4.jar",
+      "tamanho": 193434,
+      "sha256": "f5bf0b648292f35e8e8f99e58aff4507332f37e0c49f75a69adfcf16e7c1d3bb",
+      "url": "https://cdn.modrinth.com/data/hi2dSXTu/versions/AtlrxH6J/elevatorid-neoforge-26.1.2-1.16.4.jar",
+      "ids": [
+        "elevatorid"
+      ]
+    },
+    {
       "nome": "emotecraft-for-MC26.1.2-3.3.0-b.build.177.jar",
       "tamanho": 931206,
       "sha256": "35671269ab94457c3cd2a89dc4c3ae8650ef4b8d40459dbc9f1528de82ac1776",
