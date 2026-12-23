@@ -673,6 +673,15 @@
       ]
     },
     {
+      "nome": "cardboardboxes-26.1.1-0.1.3.jar",
+      "tamanho": 68834,
+      "sha256": "84e4c76077da8b025652b917966a9c6a63019fbd8311fa21c449fce402a05446",
+      "url": "https://edge.forgecdn.net/files/7878/476/cardboardboxes-26.1.1-0.1.3.jar",
+      "ids": [
+        "cardboardboxes"
+      ]
+    },
+    {
       "nome": "catalogue-neoforge-26.1.2-1.12.3.jar",
       "tamanho": 309648,
       "sha256": "3fa3e8a3d6a4016d0232657fefb144bd535f98b0247a2445446f9605b2d808b2",
