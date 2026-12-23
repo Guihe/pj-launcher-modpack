@@ -1105,12 +1105,30 @@
       ]
     },
     {
+      "nome": "illager_war_trireme-1.0.0 Neoforge 26.1.2.jar",
+      "tamanho": 58700,
+      "sha256": "2fb76fdd50abade2a33a4904438cf98e7787eb07ea95d31c32c9f2094b996079",
+      "url": "https://cdn.modrinth.com/data/YcGaXNNp/versions/NOQB3u0V/illager_war_trireme-1.0.0%20Neoforge%2026.1.2.jar",
+      "ids": [
+        "illager_war_trireme"
+      ]
+    },
+    {
       "nome": "IllagerInvasion-v26.1.0-mc26.1.x-NeoForge.jar",
       "tamanho": 2107672,
       "sha256": "a6ad55c0266f42bf72ce7dc8f05b9fa9efd6eba9184259799ccbac8ea68062f2",
       "url": "https://cdn.modrinth.com/data/jSV9w0J5/versions/Rl9dfKjx/IllagerInvasion-v26.1.0-mc26.1.x-NeoForge.jar",
       "ids": [
         "illagerinvasion"
+      ]
+    },
+    {
+      "nome": "illagerwarship-1.0.0 Neoforge 26.1.2.jar",
+      "tamanho": 71972,
+      "sha256": "3174de2105914206fc525eb223a65f96acbfe997ff3d66f01842e0bef9e3d07e",
+      "url": "https://cdn.modrinth.com/data/tUpIHo95/versions/VmyiPcfZ/illagerwarship-1.0.0%20Neoforge%2026.1.2.jar",
+      "ids": [
+        "illagerwarship"
       ]
     },
     {
