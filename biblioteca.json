@@ -1,6 +1,6 @@
 {
   "descricao": "Cadastro permanente de todos os mods que ja passaram pelo servidor PJ.",
-  "total": 346,
+  "total": 347,
   "mods": [
     {
       "nome": "[Neoforge]ctov-26-1-4.0.1.jar",
@@ -2930,6 +2930,38 @@
         "VANILLA"
       ],
       "projeto_modrinth": "c2me-neoforge"
+    },
+    {
+      "nome": "cardboardboxes-26.1.1-0.1.3.jar",
+      "ids": [
+        "cardboardboxes"
+      ],
+      "versao": "26.1.1-0.1.3",
+      "nome_exibicao": "[SBM] Cardboard Boxes",
+      "sha256": "84e4c76077da8b025652b917966a9c6a63019fbd8311fa21c449fce402a05446",
+      "tamanho": 68834,
+      "classificacao": "ambos",
+      "motivo_classificacao": "escolhido ao aprovar",
+      "url": "https://edge.forgecdn.net/files/7878/476/cardboardboxes-26.1.1-0.1.3.jar",
+      "origem_url": "curseforge",
+      "deps": [
+        {
+          "de": "cardboardboxes",
+          "modId": "neoforge",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26,)"
+        },
+        {
+          "de": "cardboardboxes",
+          "modId": "minecraft",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[26,)"
+        }
+      ],
+      "primeira_vez": "2026-12-23T13:43:47-03:00",
+      "opcional": false
     },
     {
       "nome": "catalogue-neoforge-26.1.2-1.12.3.jar",
