@@ -534,6 +534,34 @@
       "origem": "externa",
       "autor": "unstoppable_s",
       "pagina": "https://modrinth.com/resourcepack/blood-ronin-katana"
+    },
+    {
+      "nome": "Christmas Mobs.zip",
+      "titulo": "Christmas Mobs",
+      "descricao": "Jolly mobs!!1!!1 By Super_Jose",
+      "sha256": "d0310a8e24207eafe4249ac19858f00776f53a7057800162d589ff1d3a8c40fc",
+      "tamanho": 900388,
+      "publicada_em": "2026-12-24T10:25:41-03:00",
+      "ativa": true,
+      "download": "obrigatorio",
+      "uso": "obrigatorio",
+      "ordem": 300,
+      "padrao": false,
+      "origem": "enviada"
+    },
+    {
+      "nome": "A Very Minecraft Christmas 1.4.0 - 1.21.11 to 26.1.zip",
+      "titulo": "A Very Minecraft Christmas 1.4.0   1.21.11 to 26.1",
+      "descricao": "■ Christmas Vibes\n■ By ninaxenchanted <3",
+      "sha256": "bc6fb00fe711218cb18c33128b6b6b3e53ae769521f50b9e08e3b66ec67e1587",
+      "tamanho": 990352,
+      "publicada_em": "2026-12-24T10:25:41-03:00",
+      "ativa": true,
+      "download": "obrigatorio",
+      "uso": "obrigatorio",
+      "ordem": 310,
+      "padrao": false,
+      "origem": "enviada"
     }
   ]
 }
