@@ -557,12 +557,13 @@
       "sha256": "bc6fb00fe711218cb18c33128b6b6b3e53ae769521f50b9e08e3b66ec67e1587",
       "tamanho": 990352,
       "publicada_em": "2026-12-24T10:25:41-03:00",
-      "ativa": true,
+      "ativa": false,
       "download": "obrigatorio",
       "uso": "obrigatorio",
       "ordem": 310,
       "padrao": false,
-      "origem": "enviada"
+      "origem": "enviada",
+      "removida": true
     }
   ]
 }
