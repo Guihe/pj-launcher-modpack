@@ -165,6 +165,18 @@
       "url": "https://cdn.modrinth.com/data/fCawvWN8/versions/r6441VxY/Blood_Ronin_Katana_v2.zip",
       "sha256": "07270516756f307ebc7a37599a2b0ccfbd32fcfcf141f8d43af4f7bac7ae4d89",
       "tamanho": 7720
+    },
+    {
+      "nome": "Christmas Mobs.zip",
+      "url": "https://raw.githubusercontent.com/Guihe/pj-launcher-modpack/52249a13ccbf365f9a126a62b078a7220178502c/resourcepacks/Christmas%20Mobs.zip?v=d0310a8e24",
+      "sha256": "d0310a8e24207eafe4249ac19858f00776f53a7057800162d589ff1d3a8c40fc",
+      "tamanho": 900388
+    },
+    {
+      "nome": "A Very Minecraft Christmas 1.4.0 - 1.21.11 to 26.1.zip",
+      "url": "https://raw.githubusercontent.com/Guihe/pj-launcher-modpack/55cefc8b75fdf8998667583a320be8d9bbc8a7eb/resourcepacks/A%20Very%20Minecraft%20Christmas%201.4.0%20-%201.21.11%20to%2026.1.zip?v=bc6fb00fe7",
+      "sha256": "bc6fb00fe711218cb18c33128b6b6b3e53ae769521f50b9e08e3b66ec67e1587",
+      "tamanho": 990352
     }
   ],
   "packs_opcionais": [],
@@ -437,6 +449,24 @@
       "do_mod": false,
       "autor": "unstoppable_s",
       "pagina": "https://modrinth.com/resourcepack/blood-ronin-katana"
+    },
+    "Christmas Mobs.zip": {
+      "usar": "obrigatorio",
+      "ordem": 300,
+      "padrao": false,
+      "grupo": "",
+      "titulo": "Christmas Mobs",
+      "descricao": "Jolly mobs!!1!!1 By Super_Jose",
+      "do_mod": false
+    },
+    "A Very Minecraft Christmas 1.4.0 - 1.21.11 to 26.1.zip": {
+      "usar": "obrigatorio",
+      "ordem": 310,
+      "padrao": false,
+      "grupo": "",
+      "titulo": "A Very Minecraft Christmas 1.4.0   1.21.11 to 26.1",
+      "descricao": "■ Christmas Vibes\n■ By ninaxenchanted <3",
+      "do_mod": false
     }
   },
   "packs_inativas": [
