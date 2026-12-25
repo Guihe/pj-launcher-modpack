@@ -675,10 +675,10 @@
       ]
     },
     {
-      "nome": "cardboardboxes-26.1.1-0.1.3.jar",
-      "tamanho": 68834,
-      "sha256": "84e4c76077da8b025652b917966a9c6a63019fbd8311fa21c449fce402a05446",
-      "url": "https://edge.forgecdn.net/files/7878/476/cardboardboxes-26.1.1-0.1.3.jar",
+      "nome": "cardboardboxes-26.1.1-todos-os-blocos-experimental.jar",
+      "tamanho": 70502,
+      "sha256": "c161161c0afe5b8d901782d8af5ed6430d65ef3d501031ae1c84f51c3664a28b",
+      "url": "https://github.com/Guihe/pj-launcher-modpack/releases/download/biblioteca/cardboardboxes-26.1.1-todos-os-blocos-experimental.jar",
       "ids": [
         "cardboardboxes"
       ]
