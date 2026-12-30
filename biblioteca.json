@@ -1,6 +1,6 @@
 {
   "descricao": "Cadastro permanente de todos os mods que ja passaram pelo servidor PJ.",
-  "total": 351,
+  "total": 352,
   "mods": [
     {
       "nome": "[Neoforge]ctov-26-1-4.0.1.jar",
@@ -40,6 +40,7 @@
       ],
       "primeira_vez": "2026-12-01T19:44:39-03:00",
       "modpacks": [
+        "PJ",
         "VANILLA"
       ],
       "projeto_modrinth": "ct-overhaul-village"
@@ -227,6 +228,7 @@
       ],
       "primeira_vez": "2026-12-03T12:51:59-03:00",
       "modpacks": [
+        "PJ",
         "VANILLA"
       ],
       "projeto_modrinth": "ae2-import-export-card"
@@ -269,6 +271,7 @@
       ],
       "primeira_vez": "2026-12-01T18:55:21-03:00",
       "modpacks": [
+        "PJ",
         "VANILLA"
       ],
       "projeto_modrinth": "ae2-omni-cells"
@@ -343,6 +346,7 @@
       ],
       "primeira_vez": "2026-12-01T18:55:21-03:00",
       "modpacks": [
+        "PJ",
         "VANILLA"
       ],
       "projeto_modrinth": "applied-energistics-2-wireless-terminals"
@@ -385,6 +389,7 @@
       ],
       "primeira_vez": "2026-12-03T12:51:59-03:00",
       "modpacks": [
+        "PJ",
         "VANILLA"
       ],
       "projeto_modrinth": "aeinfinitybooster"
@@ -421,6 +426,7 @@
       "primeira_vez": "2026-11-29T20:14:58-03:00",
       "modpacks": [
         "INICIAL",
+        "PJ",
         "Principal",
         "VANILLA"
       ],
@@ -532,6 +538,7 @@
       "primeira_vez": "2026-11-29T20:14:59-03:00",
       "modpacks": [
         "INICIAL",
+        "PJ",
         "Principal",
         "VANILLA"
       ],
@@ -569,6 +576,7 @@
       "primeira_vez": "2026-11-29T20:14:59-03:00",
       "modpacks": [
         "INICIAL",
+        "PJ",
         "Principal",
         "VANILLA"
       ],
@@ -605,6 +613,7 @@
       ],
       "primeira_vez": "2026-12-12T14:39:43-03:00",
       "modpacks": [
+        "PJ",
         "VANILLA"
       ],
       "projeto_modrinth": "amber"
@@ -648,6 +657,7 @@
       "primeira_vez": "2026-11-29T20:15:00-03:00",
       "modpacks": [
         "INICIAL",
+        "PJ",
         "Principal",
         "VANILLA"
       ],
@@ -677,6 +687,7 @@
       ],
       "primeira_vez": "2026-12-01T05:49:46-03:00",
       "modpacks": [
+        "PJ",
         "VANILLA"
       ],
       "projeto_modrinth": "antiblocksrechiseled"
@@ -765,6 +776,7 @@
       ],
       "primeira_vez": "2026-12-17T11:32:52-03:00",
       "modpacks": [
+        "PJ",
         "VANILLA"
       ],
       "projeto_modrinth": "apothic-attributes",
@@ -865,6 +877,7 @@
       ],
       "primeira_vez": "2026-12-01T18:55:21-03:00",
       "modpacks": [
+        "PJ",
         "VANILLA"
       ],
       "projeto_modrinth": "ae2"
@@ -1007,6 +1020,7 @@
       ],
       "primeira_vez": "2026-12-01T19:19:22-03:00",
       "modpacks": [
+        "PJ",
         "VANILLA"
       ],
       "projeto_modrinth": "architectury-api"
@@ -1042,6 +1056,7 @@
       ],
       "primeira_vez": "2026-12-17T13:58:53-03:00",
       "modpacks": [
+        "PJ",
         "VANILLA"
       ],
       "projeto_modrinth": "areas",
@@ -1168,6 +1183,7 @@
       "primeira_vez": "2026-11-29T20:15:00-03:00",
       "modpacks": [
         "INICIAL",
+        "PJ",
         "Principal",
         "VANILLA"
       ],
@@ -1296,6 +1312,7 @@
       "primeira_vez": "2026-11-29T20:15:00-03:00",
       "modpacks": [
         "INICIAL",
+        "PJ",
         "Principal",
         "VANILLA"
       ],
@@ -1359,6 +1376,7 @@
       ],
       "primeira_vez": "2026-12-17T11:32:52-03:00",
       "modpacks": [
+        "PJ",
         "VANILLA"
       ],
       "projeto_modrinth": "attributefix",
@@ -1388,6 +1406,7 @@
       ],
       "primeira_vez": "2026-11-30T23:18:56-03:00",
       "modpacks": [
+        "PJ",
         "VANILLA"
       ],
       "projeto_modrinth": "badoptimizations"
@@ -1416,6 +1435,7 @@
       ],
       "primeira_vez": "2026-12-01T17:40:23-03:00",
       "modpacks": [
+        "PJ",
         "VANILLA"
       ],
       "projeto_modrinth": "badpackets"
@@ -1452,6 +1472,7 @@
       "primeira_vez": "2026-11-29T20:15:00-03:00",
       "modpacks": [
         "INICIAL",
+        "PJ",
         "Principal",
         "VANILLA"
       ],
@@ -1514,6 +1535,7 @@
       "primeira_vez": "2026-11-29T20:15:00-03:00",
       "modpacks": [
         "INICIAL",
+        "PJ",
         "Principal",
         "VANILLA"
       ],
@@ -1620,6 +1642,7 @@
       "primeira_vez": "2026-11-29T20:15:00-03:00",
       "modpacks": [
         "INICIAL",
+        "PJ",
         "Principal",
         "VANILLA"
       ],
@@ -1656,6 +1679,7 @@
       ],
       "primeira_vez": "2026-11-30T23:18:56-03:00",
       "modpacks": [
+        "PJ",
         "VANILLA"
       ],
       "projeto_modrinth": "better-biome-blend"
@@ -1731,6 +1755,7 @@
       "primeira_vez": "2026-11-29T20:15:00-03:00",
       "modpacks": [
         "INICIAL",
+        "PJ",
         "Principal",
         "VANILLA"
       ],
@@ -1751,6 +1776,7 @@
       "origem_url": "modrinth",
       "primeira_vez": "2026-12-10T06:42:43-03:00",
       "modpacks": [
+        "PJ",
         "VANILLA"
       ],
       "projeto_modrinth": "beyondenchant"
@@ -2927,6 +2953,7 @@
       ],
       "primeira_vez": "2026-11-30T23:25:36-03:00",
       "modpacks": [
+        "PJ",
         "VANILLA"
       ],
       "projeto_modrinth": "c2me-neoforge"
@@ -2997,6 +3024,7 @@
       ],
       "primeira_vez": "2026-12-24T22:10:58-03:00",
       "modpacks": [
+        "PJ",
         "VANILLA"
       ],
       "opcional": false
@@ -3032,6 +3060,7 @@
       ],
       "primeira_vez": "2026-12-17T15:07:57-03:00",
       "modpacks": [
+        "PJ",
         "VANILLA"
       ],
       "so_cliente": true
@@ -3067,6 +3096,7 @@
       ],
       "primeira_vez": "2026-12-17T13:58:53-03:00",
       "modpacks": [
+        "PJ",
         "VANILLA"
       ],
       "opcional": false
@@ -3095,6 +3125,7 @@
       ],
       "primeira_vez": "2026-11-30T23:40:21-03:00",
       "modpacks": [
+        "PJ",
         "VANILLA"
       ],
       "projeto_modrinth": "cerulean-fork"
@@ -3144,6 +3175,7 @@
       ],
       "primeira_vez": "2026-12-01T18:55:21-03:00",
       "modpacks": [
+        "PJ",
         "VANILLA"
       ],
       "projeto_modrinth": "chunk-loaders"
@@ -3179,6 +3211,7 @@
       ],
       "primeira_vez": "2026-11-30T23:18:56-03:00",
       "modpacks": [
+        "PJ",
         "VANILLA"
       ],
       "projeto_modrinth": "chunky"
@@ -3208,6 +3241,7 @@
       "primeira_vez": "2026-11-29T20:15:00-03:00",
       "modpacks": [
         "INICIAL",
+        "PJ",
         "Principal",
         "VANILLA"
       ],
@@ -3244,6 +3278,7 @@
       ],
       "primeira_vez": "2026-11-30T23:05:35-03:00",
       "modpacks": [
+        "PJ",
         "VANILLA"
       ],
       "projeto_modrinth": "clumps"
@@ -3279,6 +3314,7 @@
       ],
       "primeira_vez": "2026-12-01T19:19:22-03:00",
       "modpacks": [
+        "PJ",
         "VANILLA"
       ],
       "projeto_modrinth": "codxlib"
@@ -3364,6 +3400,7 @@
       ],
       "primeira_vez": "2026-12-17T13:58:53-03:00",
       "modpacks": [
+        "PJ",
         "VANILLA"
       ],
       "projeto_modrinth": "collective",
@@ -3384,6 +3421,7 @@
       "origem_url": "modrinth",
       "primeira_vez": "2026-12-17T17:11:50-03:00",
       "modpacks": [
+        "PJ",
         "VANILLA"
       ],
       "projeto_modrinth": "configapi",
@@ -3435,6 +3473,7 @@
       ],
       "primeira_vez": "2026-12-17T15:07:57-03:00",
       "modpacks": [
+        "PJ",
         "VANILLA"
       ],
       "so_cliente": true
@@ -3484,6 +3523,7 @@
       ],
       "primeira_vez": "2026-12-01T13:40:26-03:00",
       "modpacks": [
+        "PJ",
         "VANILLA"
       ],
       "projeto_modrinth": "connected-glass"
@@ -3817,6 +3857,7 @@
       "primeira_vez": "2026-11-29T20:15:00-03:00",
       "modpacks": [
         "INICIAL",
+        "PJ",
         "Principal",
         "VANILLA"
       ],
@@ -3875,6 +3916,7 @@
       "primeira_vez": "2026-11-29T20:15:00-03:00",
       "modpacks": [
         "INICIAL",
+        "PJ",
         "Principal",
         "VANILLA"
       ],
@@ -3904,6 +3946,7 @@
       ],
       "primeira_vez": "2026-12-10T07:58:24-03:00",
       "modpacks": [
+        "PJ",
         "VANILLA"
       ]
     },
@@ -3923,6 +3966,7 @@
       "primeira_vez": "2026-11-29T20:15:00-03:00",
       "modpacks": [
         "INICIAL",
+        "PJ",
         "Principal",
         "VANILLA"
       ],
@@ -3944,6 +3988,7 @@
       "primeira_vez": "2026-11-29T20:15:00-03:00",
       "modpacks": [
         "INICIAL",
+        "PJ",
         "Principal",
         "VANILLA"
       ],
@@ -4099,6 +4144,7 @@
       ],
       "primeira_vez": "2026-12-01T18:15:40-03:00",
       "modpacks": [
+        "PJ",
         "VANILLA"
       ]
     },
@@ -4140,6 +4186,7 @@
       ],
       "primeira_vez": "2026-12-01T18:15:40-03:00",
       "modpacks": [
+        "PJ",
         "VANILLA"
       ]
     },
@@ -4209,6 +4256,7 @@
       ],
       "primeira_vez": "2026-12-01T18:15:40-03:00",
       "modpacks": [
+        "PJ",
         "VANILLA"
       ]
     },
@@ -4244,6 +4292,7 @@
       "primeira_vez": "2026-11-29T20:14:58-03:00",
       "modpacks": [
         "INICIAL",
+        "PJ",
         "Principal",
         "VANILLA"
       ],
@@ -4287,6 +4336,7 @@
       ],
       "primeira_vez": "2026-12-17T15:07:57-03:00",
       "modpacks": [
+        "PJ",
         "VANILLA"
       ],
       "projeto_modrinth": "cull-leaves",
@@ -4324,6 +4374,7 @@
       "primeira_vez": "2026-11-29T20:15:00-03:00",
       "modpacks": [
         "INICIAL",
+        "PJ",
         "Principal",
         "VANILLA"
       ],
@@ -4411,6 +4462,7 @@
       "primeira_vez": "2026-11-29T20:15:00-03:00",
       "modpacks": [
         "INICIAL",
+        "PJ",
         "Principal",
         "VANILLA"
       ],
@@ -4447,6 +4499,7 @@
       ],
       "primeira_vez": "2026-12-04T14:29:40-03:00",
       "modpacks": [
+        "PJ",
         "VANILLA"
       ],
       "projeto_modrinth": "deimos"
@@ -4482,6 +4535,7 @@
       ],
       "primeira_vez": "2026-12-17T19:42:23-03:00",
       "modpacks": [
+        "PJ",
         "VANILLA"
       ],
       "projeto_modrinth": "diorama-map",
@@ -4519,6 +4573,7 @@
       ],
       "primeira_vez": "2026-11-30T23:18:56-03:00",
       "modpacks": [
+        "PJ",
         "VANILLA"
       ],
       "projeto_modrinth": "disconnect-packet-fix"
@@ -4571,6 +4626,7 @@
       ],
       "primeira_vez": "2026-11-30T23:18:56-03:00",
       "modpacks": [
+        "PJ",
         "VANILLA"
       ],
       "projeto_modrinth": "dynamic-fps"
@@ -4661,6 +4717,7 @@
       ],
       "primeira_vez": "2026-12-04T14:29:40-03:00",
       "modpacks": [
+        "PJ",
         "VANILLA"
       ]
     },
@@ -4709,6 +4766,7 @@
       ],
       "primeira_vez": "2026-12-10T06:42:43-03:00",
       "modpacks": [
+        "PJ",
         "VANILLA"
       ]
     },
@@ -4743,6 +4801,7 @@
       ],
       "primeira_vez": "2026-12-23T15:16:37-03:00",
       "modpacks": [
+        "PJ",
         "VANILLA"
       ],
       "projeto_modrinth": "elevatormod",
@@ -4858,6 +4917,7 @@
       ],
       "primeira_vez": "2026-12-01T13:26:22-03:00",
       "modpacks": [
+        "PJ",
         "VANILLA"
       ],
       "projeto_modrinth": "emotecraft"
@@ -5040,6 +5100,7 @@
       ],
       "primeira_vez": "2026-12-13T18:28:35-03:00",
       "modpacks": [
+        "PJ",
         "VANILLA"
       ],
       "projeto_modrinth": "enderio",
@@ -5077,6 +5138,7 @@
       "primeira_vez": "2026-11-29T20:15:01-03:00",
       "modpacks": [
         "INICIAL",
+        "PJ",
         "Principal",
         "VANILLA"
       ],
@@ -5113,6 +5175,7 @@
       ],
       "primeira_vez": "2026-12-17T11:22:56-03:00",
       "modpacks": [
+        "PJ",
         "VANILLA"
       ],
       "opcional": false
@@ -5134,6 +5197,7 @@
       "bloqueado": true,
       "modpacks": [
         "INICIAL",
+        "PJ",
         "Principal",
         "VANILLA"
       ],
@@ -5177,6 +5241,7 @@
       ],
       "primeira_vez": "2026-12-10T08:17:21-03:00",
       "modpacks": [
+        "PJ",
         "VANILLA"
       ],
       "projeto_modrinth": "entity-model-features"
@@ -5205,6 +5270,7 @@
       ],
       "primeira_vez": "2026-12-10T08:17:21-03:00",
       "modpacks": [
+        "PJ",
         "VANILLA"
       ],
       "projeto_modrinth": "entitytexturefeatures"
@@ -5288,6 +5354,7 @@
       ],
       "primeira_vez": "2026-11-30T23:18:56-03:00",
       "modpacks": [
+        "PJ",
         "VANILLA"
       ],
       "projeto_modrinth": "entityculling"
@@ -5337,6 +5404,7 @@
       ],
       "primeira_vez": "2026-12-10T08:17:21-03:00",
       "modpacks": [
+        "PJ",
         "VANILLA"
       ],
       "projeto_modrinth": "entity-player-compat"
@@ -5356,6 +5424,7 @@
       "origem_url": "modrinth",
       "primeira_vez": "2026-12-17T14:44:05-03:00",
       "modpacks": [
+        "PJ",
         "VANILLA"
       ],
       "projeto_modrinth": "epic-structures-villages-standalone-edition"
@@ -5540,6 +5609,7 @@
       "bloqueado": true,
       "modpacks": [
         "INICIAL",
+        "PJ",
         "Principal",
         "VANILLA"
       ],
@@ -5585,6 +5655,7 @@
       "primeira_vez": "2026-11-29T20:14:59-03:00",
       "modpacks": [
         "INICIAL",
+        "PJ",
         "Principal",
         "VANILLA"
       ],
@@ -5629,6 +5700,7 @@
       "primeira_vez": "2026-11-29T20:14:59-03:00",
       "modpacks": [
         "INICIAL",
+        "PJ",
         "Principal",
         "VANILLA"
       ],
@@ -5710,6 +5782,7 @@
       "primeira_vez": "2026-11-29T20:15:01-03:00",
       "modpacks": [
         "INICIAL",
+        "PJ",
         "Principal",
         "VANILLA"
       ],
@@ -5730,6 +5803,7 @@
       "origem_url": "modrinth",
       "primeira_vez": "2026-12-01T13:26:22-03:00",
       "modpacks": [
+        "PJ",
         "VANILLA"
       ],
       "projeto_modrinth": "fishing-frontier"
@@ -5765,6 +5839,7 @@
       ],
       "primeira_vez": "2026-12-12T14:39:43-03:00",
       "modpacks": [
+        "PJ",
         "VANILLA"
       ],
       "projeto_modrinth": "forge-config-api-port"
@@ -7303,6 +7378,7 @@
       "primeira_vez": "2026-11-29T20:15:01-03:00",
       "modpacks": [
         "INICIAL",
+        "PJ",
         "Principal",
         "VANILLA"
       ],
@@ -7340,6 +7416,7 @@
       "primeira_vez": "2026-11-29T20:15:01-03:00",
       "modpacks": [
         "INICIAL",
+        "PJ",
         "Principal",
         "VANILLA"
       ]
@@ -7426,6 +7503,7 @@
       "primeira_vez": "2026-11-29T20:15:01-03:00",
       "modpacks": [
         "INICIAL",
+        "PJ",
         "Principal",
         "VANILLA"
       ],
@@ -7498,6 +7576,7 @@
       ],
       "primeira_vez": "2026-11-30T14:58:21-03:00",
       "modpacks": [
+        "PJ",
         "VANILLA"
       ],
       "projeto_modrinth": "geckolib"
@@ -7661,6 +7740,7 @@
       ],
       "primeira_vez": "2026-12-03T12:51:59-03:00",
       "modpacks": [
+        "PJ",
         "VANILLA"
       ]
     },
@@ -7695,6 +7775,7 @@
       ],
       "primeira_vez": "2026-12-01T18:21:44-03:00",
       "modpacks": [
+        "PJ",
         "VANILLA"
       ],
       "projeto_modrinth": "guideme"
@@ -7766,6 +7847,7 @@
       ],
       "primeira_vez": "2026-12-14T01:47:21-03:00",
       "modpacks": [
+        "PJ",
         "VANILLA"
       ],
       "opcional": true,
@@ -7829,6 +7911,7 @@
       ],
       "primeira_vez": "2026-12-04T14:32:20-03:00",
       "modpacks": [
+        "PJ",
         "VANILLA"
       ]
     },
@@ -7919,6 +8002,7 @@
       ],
       "primeira_vez": "2026-12-07T23:14:43-03:00",
       "modpacks": [
+        "PJ",
         "VANILLA"
       ],
       "projeto_modrinth": "icys-better-horses"
@@ -7954,6 +8038,7 @@
       ],
       "primeira_vez": "2026-12-23T13:51:33-03:00",
       "modpacks": [
+        "PJ",
         "VANILLA"
       ],
       "projeto_modrinth": "illager-war-trireme",
@@ -8029,6 +8114,7 @@
       ],
       "primeira_vez": "2026-12-17T13:58:53-03:00",
       "modpacks": [
+        "PJ",
         "VANILLA"
       ],
       "projeto_modrinth": "illager-invasion",
@@ -8065,6 +8151,7 @@
       ],
       "primeira_vez": "2026-12-23T13:51:33-03:00",
       "modpacks": [
+        "PJ",
         "VANILLA"
       ],
       "projeto_modrinth": "illager-warship",
@@ -8109,6 +8196,7 @@
       ],
       "primeira_vez": "2026-11-30T23:18:56-03:00",
       "modpacks": [
+        "PJ",
         "VANILLA"
       ],
       "projeto_modrinth": "immediatelyfast"
@@ -8180,6 +8268,7 @@
       ],
       "primeira_vez": "2026-12-01T13:26:22-03:00",
       "modpacks": [
+        "PJ",
         "VANILLA"
       ],
       "projeto_modrinth": "immersive-gateways"
@@ -8260,6 +8349,7 @@
       ],
       "primeira_vez": "2026-12-17T13:58:53-03:00",
       "modpacks": [
+        "PJ",
         "VANILLA"
       ],
       "projeto_modrinth": "improved-village-placement",
@@ -8330,6 +8420,7 @@
       ],
       "primeira_vez": "2026-12-13T07:09:26-03:00",
       "modpacks": [
+        "PJ",
         "VANILLA"
       ],
       "projeto_modrinth": "iris",
@@ -8407,6 +8498,7 @@
       "primeira_vez": "2026-11-29T20:15:01-03:00",
       "modpacks": [
         "INICIAL",
+        "PJ",
         "Principal",
         "VANILLA"
       ],
@@ -8471,6 +8563,7 @@
       ],
       "primeira_vez": "2026-12-16T00:07:21-03:00",
       "modpacks": [
+        "PJ",
         "VANILLA"
       ]
     },
@@ -8593,6 +8686,7 @@
       ],
       "primeira_vez": "2026-11-30T23:18:56-03:00",
       "modpacks": [
+        "PJ",
         "VANILLA"
       ],
       "projeto_modrinth": "ixeris"
@@ -8621,6 +8715,7 @@
       ],
       "primeira_vez": "2026-12-01T17:40:23-03:00",
       "modpacks": [
+        "PJ",
         "VANILLA"
       ],
       "projeto_modrinth": "jade"
@@ -8640,6 +8735,7 @@
       "origem_url": "modrinth",
       "primeira_vez": "2026-12-01T05:49:46-03:00",
       "modpacks": [
+        "PJ",
         "VANILLA"
       ],
       "projeto_modrinth": "jakes-build-tools"
@@ -8700,6 +8796,7 @@
       ],
       "primeira_vez": "2026-11-30T23:40:21-03:00",
       "modpacks": [
+        "PJ",
         "VANILLA"
       ],
       "projeto_modrinth": "jasione"
@@ -8749,6 +8846,7 @@
       ],
       "primeira_vez": "2026-12-14T11:19:40-03:00",
       "modpacks": [
+        "PJ",
         "VANILLA"
       ],
       "projeto_modrinth": "jei",
@@ -8812,6 +8910,7 @@
       ],
       "primeira_vez": "2026-12-17T17:11:51-03:00",
       "modpacks": [
+        "PJ",
         "VANILLA"
       ],
       "projeto_modrinth": "keybindhider",
@@ -8957,6 +9056,7 @@
       ],
       "primeira_vez": "2026-12-01T17:40:23-03:00",
       "modpacks": [
+        "PJ",
         "VANILLA"
       ],
       "projeto_modrinth": "kotlin-lang-forge"
@@ -9188,6 +9288,7 @@
       ],
       "primeira_vez": "2026-12-17T15:03:21-03:00",
       "modpacks": [
+        "PJ",
         "VANILLA"
       ],
       "projeto_modrinth": "lambdynamiclights",
@@ -9231,6 +9332,7 @@
       ],
       "primeira_vez": "2026-12-04T14:29:40-03:00",
       "modpacks": [
+        "PJ",
         "VANILLA"
       ],
       "projeto_modrinth": "laser-bridges-and-doors"
@@ -9326,6 +9428,7 @@
       "primeira_vez": "2026-11-29T20:15:01-03:00",
       "modpacks": [
         "INICIAL",
+        "PJ",
         "Principal",
         "VANILLA"
       ],
@@ -9369,6 +9472,7 @@
       ],
       "primeira_vez": "2026-12-12T14:39:44-03:00",
       "modpacks": [
+        "PJ",
         "VANILLA"
       ],
       "projeto_modrinth": "liteminer"
@@ -9398,6 +9502,7 @@
       "primeira_vez": "2026-11-29T20:15:01-03:00",
       "modpacks": [
         "INICIAL",
+        "PJ",
         "Principal",
         "VANILLA"
       ],
@@ -9451,6 +9556,7 @@
       ],
       "primeira_vez": "2026-12-01T19:44:39-03:00",
       "modpacks": [
+        "PJ",
         "VANILLA"
       ],
       "projeto_modrinth": "lithostitched"
@@ -9591,6 +9697,7 @@
       ],
       "primeira_vez": "2026-12-01T18:53:45-03:00",
       "modpacks": [
+        "PJ",
         "VANILLA"
       ]
     },
@@ -9644,6 +9751,7 @@
       "primeira_vez": "2026-11-29T20:15:01-03:00",
       "modpacks": [
         "INICIAL",
+        "PJ",
         "Principal",
         "VANILLA"
       ],
@@ -9720,6 +9828,7 @@
       "origem_url": "modrinth",
       "primeira_vez": "2026-12-01T07:37:57-03:00",
       "modpacks": [
+        "PJ",
         "VANILLA"
       ],
       "projeto_modrinth": "mastercutter"
@@ -9863,6 +9972,7 @@
       "primeira_vez": "2026-11-29T20:15:01-03:00",
       "modpacks": [
         "INICIAL",
+        "PJ",
         "Principal",
         "VANILLA"
       ],
@@ -9948,6 +10058,7 @@
       ],
       "primeira_vez": "2026-12-01T18:55:21-03:00",
       "modpacks": [
+        "PJ",
         "VANILLA"
       ],
       "projeto_modrinth": "merequester"
@@ -9991,6 +10102,7 @@
       ],
       "primeira_vez": "2026-12-14T11:19:40-03:00",
       "modpacks": [
+        "PJ",
         "VANILLA"
       ],
       "projeto_modrinth": "mezzconfig",
@@ -10028,6 +10140,7 @@
       "primeira_vez": "2026-11-29T20:15:01-03:00",
       "modpacks": [
         "INICIAL",
+        "PJ",
         "Principal",
         "VANILLA"
       ],
@@ -10126,6 +10239,7 @@
       "primeira_vez": "2026-11-29T20:15:01-03:00",
       "modpacks": [
         "INICIAL",
+        "PJ",
         "Principal",
         "VANILLA"
       ],
@@ -10196,6 +10310,7 @@
       ],
       "primeira_vez": "2026-12-07T23:14:43-03:00",
       "modpacks": [
+        "PJ",
         "VANILLA"
       ],
       "projeto_modrinth": "modonomicon"
@@ -10281,6 +10396,7 @@
       "primeira_vez": "2026-11-29T20:14:59-03:00",
       "modpacks": [
         "INICIAL",
+        "PJ",
         "Principal",
         "VANILLA"
       ],
@@ -10311,6 +10427,7 @@
       "primeira_vez": "2026-11-29T20:14:59-03:00",
       "modpacks": [
         "INICIAL",
+        "PJ",
         "Principal",
         "VANILLA"
       ],
@@ -10341,6 +10458,7 @@
       "primeira_vez": "2026-11-29T20:14:59-03:00",
       "modpacks": [
         "INICIAL",
+        "PJ",
         "Principal",
         "VANILLA"
       ],
@@ -10371,6 +10489,7 @@
       "primeira_vez": "2026-11-29T20:14:59-03:00",
       "modpacks": [
         "INICIAL",
+        "PJ",
         "Principal",
         "VANILLA"
       ],
@@ -10482,6 +10601,7 @@
       "primeira_vez": "2026-11-29T20:14:59-03:00",
       "modpacks": [
         "INICIAL",
+        "PJ",
         "Principal",
         "VANILLA"
       ],
@@ -10511,6 +10631,7 @@
       ],
       "primeira_vez": "2026-12-01T17:40:23-03:00",
       "modpacks": [
+        "PJ",
         "VANILLA"
       ],
       "projeto_modrinth": "mtr-moogs-temples-reimagined"
@@ -10547,6 +10668,7 @@
       "primeira_vez": "2026-11-29T20:15:01-03:00",
       "modpacks": [
         "INICIAL",
+        "PJ",
         "Principal",
         "VANILLA"
       ],
@@ -10620,6 +10742,7 @@
       ],
       "primeira_vez": "2026-11-30T23:18:56-03:00",
       "modpacks": [
+        "PJ",
         "VANILLA"
       ],
       "projeto_modrinth": "moreculling"
@@ -10697,6 +10820,7 @@
       ],
       "primeira_vez": "2026-12-14T11:19:40-03:00",
       "modpacks": [
+        "PJ",
         "VANILLA"
       ],
       "projeto_modrinth": "myotus-lib",
@@ -10768,6 +10892,7 @@
       ],
       "primeira_vez": "2026-12-01T18:18:23-03:00",
       "modpacks": [
+        "PJ",
         "VANILLA"
       ],
       "projeto_modrinth": "mystian-apiary"
@@ -10820,6 +10945,7 @@
       "origem_url": "modrinth",
       "primeira_vez": "2026-12-10T06:42:43-03:00",
       "modpacks": [
+        "PJ",
         "VANILLA"
       ],
       "projeto_modrinth": "nneoenchant-addons-structure"
@@ -10840,6 +10966,7 @@
       "primeira_vez": "2026-11-29T20:14:59-03:00",
       "modpacks": [
         "INICIAL",
+        "PJ",
         "Principal",
         "VANILLA"
       ],
@@ -10898,6 +11025,7 @@
       "primeira_vez": "2026-11-29T20:14:59-03:00",
       "modpacks": [
         "INICIAL",
+        "PJ",
         "Principal",
         "VANILLA"
       ],
@@ -10970,6 +11098,7 @@
       ],
       "primeira_vez": "2026-11-30T14:58:22-03:00",
       "modpacks": [
+        "PJ",
         "VANILLA"
       ],
       "projeto_modrinth": "oritech"
@@ -11019,6 +11148,7 @@
       ],
       "primeira_vez": "2026-12-02T22:09:20-03:00",
       "modpacks": [
+        "PJ",
         "VANILLA"
       ]
     },
@@ -11054,6 +11184,7 @@
       "primeira_vez": "2026-11-29T20:15:01-03:00",
       "modpacks": [
         "INICIAL",
+        "PJ",
         "Principal",
         "VANILLA"
       ],
@@ -11140,6 +11271,7 @@
       ],
       "primeira_vez": "2026-12-01T19:19:22-03:00",
       "modpacks": [
+        "PJ",
         "VANILLA"
       ],
       "projeto_modrinth": "paragliders"
@@ -11203,6 +11335,7 @@
       ],
       "primeira_vez": "2026-12-01T18:55:21-03:00",
       "modpacks": [
+        "PJ",
         "VANILLA"
       ],
       "projeto_modrinth": "pipez"
@@ -11260,6 +11393,7 @@
       "primeira_vez": "2026-11-29T20:14:58-03:00",
       "modpacks": [
         "INICIAL",
+        "PJ",
         "Principal",
         "VANILLA"
       ]
@@ -11364,6 +11498,7 @@
       ],
       "primeira_vez": "2026-12-16T00:07:21-03:00",
       "modpacks": [
+        "PJ",
         "VANILLA"
       ]
     },
@@ -11432,6 +11567,7 @@
       ],
       "primeira_vez": "2026-12-14T21:23:32-03:00",
       "modpacks": [
+        "PJ",
         "VANILLA"
       ]
     },
@@ -11501,6 +11637,7 @@
       "primeira_vez": "2026-11-30T01:10:27-03:00",
       "modpacks": [
         "INICIAL",
+        "PJ",
         "VANILLA"
       ]
     },
@@ -11535,6 +11672,7 @@
       ],
       "primeira_vez": "2026-12-14T12:27:05-03:00",
       "modpacks": [
+        "PJ",
         "VANILLA"
       ]
     },
@@ -11574,6 +11712,7 @@
       ],
       "primeira_vez": "2026-12-08T19:21:21-03:00",
       "modpacks": [
+        "PJ",
         "VANILLA"
       ]
     },
@@ -11744,6 +11883,7 @@
       ],
       "primeira_vez": "2026-12-17T11:20:21-03:00",
       "modpacks": [
+        "PJ",
         "VANILLA"
       ]
     },
@@ -11776,6 +11916,7 @@
       ],
       "primeira_vez": "2026-11-30T09:31:21-03:00",
       "modpacks": [
+        "PJ",
         "VANILLA"
       ]
     },
@@ -11878,6 +12019,7 @@
       ],
       "primeira_vez": "2026-12-13T06:53:34-03:00",
       "modpacks": [
+        "PJ",
         "VANILLA"
       ],
       "opcional": false
@@ -11913,6 +12055,7 @@
       ],
       "primeira_vez": "2026-12-17T14:22:22-03:00",
       "modpacks": [
+        "PJ",
         "VANILLA"
       ]
     },
@@ -12015,6 +12158,7 @@
       ],
       "primeira_vez": "2026-12-14T13:31:30-03:00",
       "modpacks": [
+        "PJ",
         "VANILLA"
       ]
     },
@@ -12255,6 +12399,7 @@
       ],
       "primeira_vez": "2026-12-14T13:53:53-03:00",
       "modpacks": [
+        "PJ",
         "VANILLA"
       ]
     },
@@ -12425,6 +12570,7 @@
       ],
       "primeira_vez": "2026-12-21T22:30:32-03:00",
       "modpacks": [
+        "PJ",
         "VANILLA"
       ]
     },
@@ -12561,6 +12707,7 @@
       ],
       "primeira_vez": "2026-12-18T10:58:48-03:00",
       "modpacks": [
+        "PJ",
         "VANILLA"
       ]
     },
@@ -12588,6 +12735,7 @@
       ],
       "primeira_vez": "2026-12-14T21:23:33-03:00",
       "modpacks": [
+        "PJ",
         "VANILLA"
       ],
       "so_cliente": true
@@ -12623,6 +12771,7 @@
       ],
       "primeira_vez": "2026-12-14T01:20:29-03:00",
       "modpacks": [
+        "PJ",
         "VANILLA"
       ],
       "opcional": false
@@ -12688,6 +12837,7 @@
       ],
       "primeira_vez": "2026-12-18T17:28:51-03:00",
       "modpacks": [
+        "PJ",
         "VANILLA"
       ]
     },
@@ -12895,6 +13045,7 @@
       ],
       "primeira_vez": "2026-12-13T13:11:12-03:00",
       "modpacks": [
+        "PJ",
         "VANILLA"
       ],
       "opcional": false
@@ -13095,6 +13246,7 @@
       ],
       "primeira_vez": "2026-12-17T13:45:36-03:00",
       "modpacks": [
+        "PJ",
         "VANILLA"
       ],
       "opcional": false
@@ -13333,6 +13485,7 @@
       ],
       "primeira_vez": "2026-12-13T09:38:59-03:00",
       "modpacks": [
+        "PJ",
         "VANILLA"
       ]
     },
@@ -13385,6 +13538,7 @@
       ],
       "primeira_vez": "2026-12-14T14:19:21-03:00",
       "modpacks": [
+        "PJ",
         "VANILLA"
       ],
       "so_cliente": true
@@ -13509,6 +13663,7 @@
       ],
       "primeira_vez": "2026-12-14T01:31:53-03:00",
       "modpacks": [
+        "PJ",
         "VANILLA"
       ]
     },
@@ -13578,6 +13733,7 @@
       ],
       "primeira_vez": "2026-12-01T18:15:40-03:00",
       "modpacks": [
+        "PJ",
         "VANILLA"
       ]
     },
@@ -13613,6 +13769,7 @@
       "primeira_vez": "2026-11-29T20:14:59-03:00",
       "modpacks": [
         "INICIAL",
+        "PJ",
         "Principal",
         "VANILLA"
       ],
@@ -13675,6 +13832,7 @@
       ],
       "primeira_vez": "2026-12-01T13:26:22-03:00",
       "modpacks": [
+        "PJ",
         "VANILLA"
       ],
       "projeto_modrinth": "player-animation-library"
@@ -13780,6 +13938,7 @@
       "primeira_vez": "2026-11-29T20:14:59-03:00",
       "modpacks": [
         "INICIAL",
+        "PJ",
         "Principal",
         "VANILLA"
       ],
@@ -13865,6 +14024,7 @@
       ],
       "primeira_vez": "2026-12-17T11:32:52-03:00",
       "modpacks": [
+        "PJ",
         "VANILLA"
       ],
       "projeto_modrinth": "prickle",
@@ -14021,6 +14181,7 @@
       ],
       "primeira_vez": "2026-12-01T18:15:40-03:00",
       "modpacks": [
+        "PJ",
         "VANILLA"
       ]
     },
@@ -14091,6 +14252,7 @@
       "primeira_vez": "2026-11-29T20:15:02-03:00",
       "modpacks": [
         "INICIAL",
+        "PJ",
         "Principal",
         "VANILLA"
       ],
@@ -14131,6 +14293,7 @@
       "origem_url": "modrinth",
       "primeira_vez": "2026-11-30T23:18:56-03:00",
       "modpacks": [
+        "PJ",
         "VANILLA"
       ],
       "projeto_modrinth": "quick-pack"
@@ -14166,6 +14329,7 @@
       ],
       "primeira_vez": "2026-12-07T23:14:43-03:00",
       "modpacks": [
+        "PJ",
         "VANILLA"
       ],
       "projeto_modrinth": "quick-paths"
@@ -14201,6 +14365,7 @@
       ],
       "primeira_vez": "2026-11-30T23:18:56-03:00",
       "modpacks": [
+        "PJ",
         "VANILLA"
       ],
       "projeto_modrinth": "railoptimization"
@@ -14243,6 +14408,7 @@
       ],
       "primeira_vez": "2026-12-17T13:58:53-03:00",
       "modpacks": [
+        "PJ",
         "VANILLA"
       ],
       "projeto_modrinth": "random-village-names",
@@ -14337,6 +14503,7 @@
       "primeira_vez": "2026-11-29T20:15:02-03:00",
       "modpacks": [
         "INICIAL",
+        "PJ",
         "Principal",
         "VANILLA"
       ],
@@ -14394,6 +14561,7 @@
       ],
       "primeira_vez": "2026-12-03T12:51:59-03:00",
       "modpacks": [
+        "PJ",
         "VANILLA"
       ],
       "projeto_modrinth": "rechiseled-applied-energistics-2"
@@ -14444,6 +14612,7 @@
       "primeira_vez": "2026-11-29T20:15:02-03:00",
       "modpacks": [
         "INICIAL",
+        "PJ",
         "Principal",
         "VANILLA"
       ]
@@ -14474,6 +14643,7 @@
       "bloqueado": true,
       "modpacks": [
         "INICIAL",
+        "PJ",
         "Principal",
         "VANILLA"
       ],
@@ -14574,6 +14744,7 @@
       ],
       "primeira_vez": "2026-12-01T13:26:22-03:00",
       "modpacks": [
+        "PJ",
         "VANILLA"
       ],
       "projeto_modrinth": "resourceful-lib"
@@ -14814,6 +14985,7 @@
       ],
       "primeira_vez": "2026-12-14T17:19:22-03:00",
       "modpacks": [
+        "PJ",
         "VANILLA"
       ],
       "projeto_modrinth": "rp-renames",
@@ -14975,6 +15147,7 @@
       ],
       "primeira_vez": "2026-12-01T13:43:58-03:00",
       "modpacks": [
+        "PJ",
         "VANILLA"
       ],
       "projeto_modrinth": "searchables",
@@ -15033,6 +15206,7 @@
       "primeira_vez": "2026-11-29T20:15:03-03:00",
       "modpacks": [
         "INICIAL",
+        "PJ",
         "Principal",
         "VANILLA"
       ],
@@ -15145,6 +15319,7 @@
       "primeira_vez": "2026-11-29T20:15:03-03:00",
       "modpacks": [
         "INICIAL",
+        "PJ",
         "Principal",
         "VANILLA"
       ],
@@ -15188,6 +15363,7 @@
       ],
       "primeira_vez": "2026-12-14T21:23:32-03:00",
       "modpacks": [
+        "PJ",
         "VANILLA"
       ],
       "projeto_modrinth": "silent-gear"
@@ -15223,6 +15399,7 @@
       ],
       "primeira_vez": "2026-12-14T21:23:32-03:00",
       "modpacks": [
+        "PJ",
         "VANILLA"
       ],
       "projeto_modrinth": "silent-lib"
@@ -15306,6 +15483,7 @@
       ],
       "primeira_vez": "2026-12-17T15:07:58-03:00",
       "modpacks": [
+        "PJ",
         "VANILLA"
       ],
       "projeto_modrinth": "3dskinlayers",
@@ -15351,6 +15529,7 @@
       "primeira_vez": "2026-11-29T20:15:03-03:00",
       "modpacks": [
         "INICIAL",
+        "PJ",
         "Principal",
         "VANILLA"
       ],
@@ -15387,6 +15566,7 @@
       ],
       "primeira_vez": "2026-12-17T15:07:59-03:00",
       "modpacks": [
+        "PJ",
         "VANILLA"
       ],
       "projeto_modrinth": "smart-particles",
@@ -15434,6 +15614,7 @@
       ],
       "primeira_vez": "2026-11-30T23:18:57-03:00",
       "modpacks": [
+        "PJ",
         "VANILLA"
       ],
       "projeto_modrinth": "sodium"
@@ -15490,6 +15671,7 @@
       ],
       "primeira_vez": "2026-12-10T06:42:43-03:00",
       "modpacks": [
+        "PJ",
         "VANILLA"
       ],
       "projeto_modrinth": "sophisticated-backpackstorage-emerald-upgrade"
@@ -15659,6 +15841,7 @@
       ],
       "primeira_vez": "2026-12-18T21:24:47-03:00",
       "modpacks": [
+        "PJ",
         "VANILLA"
       ],
       "projeto_modrinth": "sophisticated-jei-index",
@@ -15745,6 +15928,7 @@
       ],
       "primeira_vez": "2026-12-01T05:49:46-03:00",
       "modpacks": [
+        "PJ",
         "VANILLA"
       ],
       "projeto_modrinth": "sophisticated-backpacks"
@@ -15830,6 +16014,7 @@
       ],
       "primeira_vez": "2026-12-01T05:49:46-03:00",
       "modpacks": [
+        "PJ",
         "VANILLA"
       ],
       "projeto_modrinth": "sophisticated-core"
@@ -15929,6 +16114,7 @@
       ],
       "primeira_vez": "2026-12-01T05:49:46-03:00",
       "modpacks": [
+        "PJ",
         "VANILLA"
       ],
       "projeto_modrinth": "sophisticated-storage"
@@ -15958,9 +16144,35 @@
       "primeira_vez": "2026-11-29T20:15:03-03:00",
       "modpacks": [
         "INICIAL",
+        "PJ",
         "Principal",
         "VANILLA"
       ],
+      "projeto_modrinth": "spark"
+    },
+    {
+      "nome": "spark-1.10.199-neoforge.jar",
+      "ids": [
+        "spark"
+      ],
+      "versao": "1.10.199",
+      "nome_exibicao": "spark",
+      "sha256": "306060cd888ee35ba9de72c4daa7a2a31c475a72f4812b3e3c15c7fc2472d35e",
+      "tamanho": 4993602,
+      "classificacao": "ambos",
+      "motivo_classificacao": "Modrinth: cliente optional, servidor optional",
+      "url": "https://cdn.modrinth.com/data/l6YH9Als/versions/u4Ha0T7H/spark-1.10.199-neoforge.jar",
+      "origem_url": "modrinth",
+      "deps": [
+        {
+          "de": "spark",
+          "modId": "neoforge",
+          "tipo": "required",
+          "lado": "BOTH",
+          "versao": "[20,)"
+        }
+      ],
+      "primeira_vez": "2026-12-30T18:04:21-03:00",
       "projeto_modrinth": "spark"
     },
     {
@@ -15994,6 +16206,7 @@
       ],
       "primeira_vez": "2026-12-01T19:19:22-03:00",
       "modpacks": [
+        "PJ",
         "VANILLA"
       ],
       "projeto_modrinth": "sparsestructures"
@@ -16256,6 +16469,7 @@
       "origem_url": "modrinth",
       "primeira_vez": "2026-12-01T19:19:22-03:00",
       "modpacks": [
+        "PJ",
         "VANILLA"
       ],
       "projeto_modrinth": "stellarity-lite"
@@ -16291,6 +16505,7 @@
       ],
       "primeira_vez": "2026-12-10T06:42:43-03:00",
       "modpacks": [
+        "PJ",
         "VANILLA"
       ],
       "projeto_modrinth": "structural-beyond"
@@ -16376,6 +16591,7 @@
       ],
       "primeira_vez": "2026-11-30T23:05:35-03:00",
       "modpacks": [
+        "PJ",
         "VANILLA"
       ],
       "projeto_modrinth": "structure-layout-optimizer"
@@ -16448,6 +16664,7 @@
       "primeira_vez": "2026-11-29T20:15:03-03:00",
       "modpacks": [
         "INICIAL",
+        "PJ",
         "Principal",
         "VANILLA"
       ],
@@ -16485,6 +16702,7 @@
       "primeira_vez": "2026-11-29T20:15:03-03:00",
       "modpacks": [
         "INICIAL",
+        "PJ",
         "Principal",
         "VANILLA"
       ],
@@ -16626,6 +16844,7 @@
       ],
       "primeira_vez": "2026-12-17T23:47:00-03:00",
       "modpacks": [
+        "PJ",
         "VANILLA"
       ],
       "projeto_modrinth": "toms-storage",
@@ -16646,6 +16865,7 @@
       "origem_url": "modrinth",
       "primeira_vez": "2026-12-01T07:37:57-03:00",
       "modpacks": [
+        "PJ",
         "VANILLA"
       ],
       "projeto_modrinth": "too-many-trials"
@@ -16724,6 +16944,7 @@
       ],
       "primeira_vez": "2026-12-17T19:42:22-03:00",
       "modpacks": [
+        "PJ",
         "VANILLA"
       ],
       "projeto_modrinth": "travelers-titles",
@@ -16785,6 +17006,7 @@
       "origem_url": "modrinth",
       "primeira_vez": "2026-12-01T18:55:21-03:00",
       "modpacks": [
+        "PJ",
         "VANILLA"
       ],
       "projeto_modrinth": "true-ending"
@@ -16864,6 +17086,7 @@
       ],
       "primeira_vez": "2026-12-17T13:58:53-03:00",
       "modpacks": [
+        "PJ",
         "VANILLA"
       ],
       "projeto_modrinth": "underwater-village",
@@ -16907,6 +17130,7 @@
       ],
       "primeira_vez": "2026-12-01T13:26:22-03:00",
       "modpacks": [
+        "PJ",
         "VANILLA"
       ],
       "projeto_modrinth": "universal-enchants"
@@ -16968,6 +17192,7 @@
       "origem_url": "modrinth",
       "primeira_vez": "2026-12-17T14:31:36-03:00",
       "modpacks": [
+        "PJ",
         "VANILLA"
       ],
       "projeto_modrinth": "village-horizons-plus"
@@ -17059,6 +17284,7 @@
       ],
       "primeira_vez": "2026-12-12T19:55:45-03:00",
       "modpacks": [
+        "PJ",
         "VANILLA"
       ],
       "projeto_modrinth": "villager-in-a-bucket"
@@ -17130,6 +17356,7 @@
       ],
       "primeira_vez": "2026-12-17T13:58:53-03:00",
       "modpacks": [
+        "PJ",
         "VANILLA"
       ],
       "projeto_modrinth": "villages-and-pillages",
@@ -17207,6 +17434,7 @@
       ],
       "primeira_vez": "2026-12-01T17:40:23-03:00",
       "modpacks": [
+        "PJ",
         "VANILLA"
       ],
       "projeto_modrinth": "visible-traders"
@@ -17306,6 +17534,7 @@
       ],
       "primeira_vez": "2026-12-01T13:26:22-03:00",
       "modpacks": [
+        "PJ",
         "VANILLA"
       ],
       "projeto_modrinth": "waystones"
@@ -17554,6 +17783,7 @@
       "primeira_vez": "2026-11-29T20:14:59-03:00",
       "modpacks": [
         "INICIAL",
+        "PJ",
         "Principal",
         "VANILLA"
       ],
@@ -17598,6 +17828,7 @@
       "primeira_vez": "2026-11-29T20:14:59-03:00",
       "modpacks": [
         "INICIAL",
+        "PJ",
         "Principal",
         "VANILLA"
       ],
@@ -17699,6 +17930,7 @@
       "primeira_vez": "2026-11-29T20:15:04-03:00",
       "modpacks": [
         "INICIAL",
+        "PJ",
         "Principal",
         "VANILLA"
       ],
