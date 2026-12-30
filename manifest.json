@@ -2,7 +2,7 @@
   "versao": "1.0.0",
   "minecraft": "26.1.2",
   "modloader": "neoforge",
-  "modpack": "VANILLA",
+  "modpack": "PJ",
   "resourcepacks": [
     {
       "nome": "Excalibur_V26.1_01.zip",
