@@ -954,6 +954,15 @@
       ]
     },
     {
+      "nome": "factoryline-1.54.2-neoforge-26.1.2.jar",
+      "tamanho": 41038508,
+      "sha256": "f0aa7e56f93c2b3243d484079a1fca722be3ea4ddf71ee10f0eca5966e65f8f9",
+      "url": "https://github.com/Guihe/pj-launcher-modpack/releases/download/biblioteca/factoryline-1.54.2-neoforge-26.1.2.jar",
+      "ids": [
+        "factoryline"
+      ]
+    },
+    {
       "nome": "FastFurnace-26.1.2-10.0.0.jar",
       "tamanho": 4547,
       "sha256": "c3fa81c5725a9ea7d33f5e925e1d458df5f8cb21c4301cab0e1d551cd0fc95bc",
@@ -1869,6 +1878,15 @@
       "url": "https://cdn.modrinth.com/data/LOpKHB2A/versions/TfAH91Gv/waystones-neoforge-26.1.2-26.1.2.18.jar",
       "ids": [
         "waystones"
+      ]
+    },
+    {
+      "nome": "wirelessautomate-3.3.2-mc26.1.2.jar",
+      "tamanho": 5688124,
+      "sha256": "592c24bbc6ae93f79ab7db955cb69a1c555b723a1780b9ce5f9de6d1224b9060",
+      "url": "https://edge.forgecdn.net/files/10784/909/wirelessautomate-3.3.2-mc26.1.2.jar",
+      "ids": [
+        "wirelessautomate"
       ]
     },
     {
