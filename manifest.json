@@ -1485,15 +1485,6 @@
       ]
     },
     {
-      "nome": "pjarmas-1.0.1.jar",
-      "tamanho": 24910,
-      "sha256": "4486be3d046a225a4513772f3f0338f6c35fd3a283bd6504c76bec6f60716188",
-      "url": "https://github.com/Guihe/pj-launcher-modpack/releases/download/biblioteca/pjarmas-1.0.1.jar",
-      "ids": [
-        "pjarmas"
-      ]
-    },
-    {
       "nome": "pjassistir-1.0.1.jar",
       "tamanho": 38862,
       "sha256": "70cbb8c0fce14ff8dc2b8e02c4fd9893dacbfd8745388cb78988d99509c233b5",
