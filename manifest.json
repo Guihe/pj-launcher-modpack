@@ -1197,15 +1197,6 @@
       ]
     },
     {
-      "nome": "liteminer-neoforge-3.5.0+26.1.2.jar",
-      "tamanho": 191708,
-      "sha256": "54183ce1181b861efed690adb0d8917b5df1b485b0f40ae97a31af7aaf464caa",
-      "url": "https://cdn.modrinth.com/data/VTnHoofC/versions/ITxoFQXj/liteminer-neoforge-3.5.0%2B26.1.2.jar",
-      "ids": [
-        "liteminer"
-      ]
-    },
-    {
       "nome": "lithium-neoforge-0.24.7+mc26.1.2.jar",
       "tamanho": 904051,
       "sha256": "814b1afb97522066b83d82d76ea8150e3de03a7e346593d3e4380368972f4337",
@@ -1410,15 +1401,6 @@
       "url": "https://raw.githubusercontent.com/Guihe/pj-launcher-modpack/main/mods/Chipped-5.0.0.jar",
       "ids": [
         "chipped"
-      ]
-    },
-    {
-      "nome": "pj_parry-0.1.1+26.1.2.jar",
-      "tamanho": 110308,
-      "sha256": "757957e426cfde0db21c83af2fdd9606f8fd08d660370a282572a29370d5449d",
-      "url": "https://github.com/Guihe/pj-launcher-modpack/releases/download/biblioteca/pj_parry-0.1.1%2B26.1.2.jar",
-      "ids": [
-        "pj_parry"
       ]
     },
     {
