@@ -30,15 +30,15 @@
     },
     {
       "nome": "PJ-Dark-Inventario.zip",
-      "url": "https://raw.githubusercontent.com/Guihe/pj-launcher-modpack/0f78f55a7bdaf8ad4b08d9c64bdd6793387f7c07/resourcepacks/PJ-Dark-Inventario.zip?v=cdbf99de58",
-      "sha256": "cdbf99de5829432f918391547a3a108f195372c55e4de489d7ab350cda8b3772",
-      "tamanho": 1235728
+      "url": "https://raw.githubusercontent.com/Guihe/pj-launcher-modpack/c3708f043b928493be7d64c70f1dad8948ea113d/resourcepacks/PJ-Dark-Inventario.zip?v=a4a2802c8e",
+      "sha256": "a4a2802c8e8b006bbbd22652b5fdaa4093e8b83fda95e2f93556aae3b9de0fb5",
+      "tamanho": 3193072
     },
     {
       "nome": "PJ-White-Inventario.zip",
-      "url": "https://raw.githubusercontent.com/Guihe/pj-launcher-modpack/500a26d58a50582351499d5c6a2571d8a8cb9e54/resourcepacks/PJ-White-Inventario.zip?v=33a7ab9f75",
-      "sha256": "33a7ab9f75419014da1151373cba988d6b0eb22f535b03ed20bcbd984abc6107",
-      "tamanho": 1250051
+      "url": "https://raw.githubusercontent.com/Guihe/pj-launcher-modpack/3f25443edb7050735d797ad39009b6733de8ebfd/resourcepacks/PJ-White-Inventario.zip?v=0e1aa9b7de",
+      "sha256": "0e1aa9b7de7c8787e1b86f58eedfd24255bf5757a96e2c15f8bfbe7e06cee3eb",
+      "tamanho": 3397275
     },
     {
       "nome": "FreshAnimations_v1.11.2_26.1+.zip",
