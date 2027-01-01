@@ -909,24 +909,6 @@
       ]
     },
     {
-      "nome": "enderio-9.0.7-alpha.jar",
-      "tamanho": 6584576,
-      "sha256": "8fdf5fa27ea709845a337965cfb3cd0a0bb7c8d19976ea514c5a3dee06a3a477",
-      "url": "https://cdn.modrinth.com/data/49ZofO4f/versions/N6zrKYgj/enderio-9.0.7-alpha.jar",
-      "ids": [
-        "enderio"
-      ]
-    },
-    {
-      "nome": "endrem-neoforge-26.1-6.2.0.jar",
-      "tamanho": 934854,
-      "sha256": "735da307e41677dfba8f9cc83ad6409292670b87cb8ec017e6f56c402d5f4459",
-      "url": "https://raw.githubusercontent.com/Guihe/pj-launcher-modpack/main/mods/endrem-neoforge-26.1-6.2.0.jar",
-      "ids": [
-        "endrem"
-      ]
-    },
-    {
       "nome": "energizedfurniture-26.1.2-0.2.0.jar",
       "tamanho": 61957,
       "sha256": "892f6a3f2e4ebb51f3ba3f8712da60ba3fba7eefaee27a016c479129dd18fea0",
@@ -972,15 +954,6 @@
       ]
     },
     {
-      "nome": "epic-structures-villages-standalone-1.0.1.jar",
-      "tamanho": 18137627,
-      "sha256": "6d6e6ebdfbd661adc451fc428ab403eead3d90fe24ebac28be539e357fd011e6",
-      "url": "https://cdn.modrinth.com/data/3PvUBn3u/versions/Xe0e9VBX/epic-structures-villages-standalone-edition-1.0.1.jar",
-      "ids": [
-        "mr_epic_structuresvillagesstandaloneedition"
-      ]
-    },
-    {
       "nome": "FastFurnace-26.1.2-10.0.0.jar",
       "tamanho": 4547,
       "sha256": "c3fa81c5725a9ea7d33f5e925e1d458df5f8cb21c4301cab0e1d551cd0fc95bc",
@@ -1005,15 +978,6 @@
       "url": "https://cdn.modrinth.com/data/uXXizFIs/versions/LtVvw4uS/ferritecore-9.0.0-neoforge.jar",
       "ids": [
         "ferritecore"
-      ]
-    },
-    {
-      "nome": "fishing-frontier-3.0.1.jar",
-      "tamanho": 969408,
-      "sha256": "1a0ceee414bf0d6657454938cba83a56d75ecf6096b9fc31bb70cefbc78e54f0",
-      "url": "https://cdn.modrinth.com/data/Jx0c12oz/versions/Qtpg0o8Z/fishing-frontier-3.0.1.jar",
-      "ids": [
-        "mr_fishing_frontier"
       ]
     },
     {
@@ -1134,15 +1098,6 @@
       ]
     },
     {
-      "nome": "immersive_gateways-neoforge-0.0.8.jar",
-      "tamanho": 516398,
-      "sha256": "189cc5faced7b2e600e6407c38166543f5a1007687a5d05fc9b3c2c246b05367",
-      "url": "https://cdn.modrinth.com/data/3hZmBMYA/versions/bI40UXjJ/immersive_gateways-neoforge-0.0.8.jar",
-      "ids": [
-        "immersive_gateways"
-      ]
-    },
-    {
       "nome": "iris-neoforge-1.11.4+mc26.1.2.jar",
       "tamanho": 2756643,
       "sha256": "32d672a890d3c74f75227abc7e7ef048bbb83a799bf46632f03f0583d4c22be5",
@@ -1185,15 +1140,6 @@
       "url": "https://cdn.modrinth.com/data/nvQzSEkH/versions/Pr1h4azo/Jade-mc26.1-NeoForge-26.1.12.jar",
       "ids": [
         "jade"
-      ]
-    },
-    {
-      "nome": "jakes-build-tools-v5.0.5.jar",
-      "tamanho": 1320666,
-      "sha256": "9c8c476948ca87bfd5d3cf7d6090e4bf29ef86e58b02a3592278c8aeea151ea0",
-      "url": "https://cdn.modrinth.com/data/DosZdmJF/versions/Au7C10ST/jakes-build-tools-v5.0.5.jar",
-      "ids": [
-        "mr_jakes_buildtools"
       ]
     },
     {
